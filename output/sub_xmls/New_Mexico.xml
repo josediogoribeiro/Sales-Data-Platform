@@ -1,0 +1,927 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>163</Row_ID>
+    <Order_ID>CA-2016-154508</Order_ID>
+    <Order_Date>16/11/2016</Order_Date>
+    <Ship_Date>20/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19900</Customer_ID>
+    <Customer_Name>Ruben Dartt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-EN-10001990</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Staple envelope</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>28.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>938</Row_ID>
+    <Order_ID>US-2017-111745</Order_ID>
+    <Order_Date>11/05/2017</Order_Date>
+    <Ship_Date>11/06/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RA-19885</Customer_ID>
+    <Customer_Name>Ruben Ausman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Farmington</City>
+    <State>New Mexico</State>
+    <Postal_Code>87401</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003911</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>159.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>54.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2094</Row_ID>
+    <Order_ID>CA-2015-149678</Order_ID>
+    <Order_Date>13/04/2015</Order_Date>
+    <Ship_Date>15/04/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AW-10840</Customer_ID>
+    <Customer_Name>Anthony Witt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Farmington</City>
+    <State>New Mexico</State>
+    <Postal_Code>87401</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-SU-10004498</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Martin-Yale Premier Letter Opener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.88</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2417</Row_ID>
+    <Order_ID>CA-2017-168655</Order_ID>
+    <Order_Date>10/12/2017</Order_Date>
+    <Ship_Date>10/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-18040</Customer_ID>
+    <Customer_Name>Michelle Lonsdale</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002842</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>WD My Passport Ultra 2TB Portable External Hard Drive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>595</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>95.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2418</Row_ID>
+    <Order_ID>CA-2017-168655</Order_ID>
+    <Order_Date>10/12/2017</Order_Date>
+    <Ship_Date>10/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-18040</Customer_ID>
+    <Customer_Name>Michelle Lonsdale</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002082</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Twin Loop Wire Binding Elements</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>79.87</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>29.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2437</Row_ID>
+    <Order_ID>CA-2017-140053</Order_ID>
+    <Order_Date>07/03/2017</Order_Date>
+    <Ship_Date>07/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CA-12265</Customer_ID>
+    <Customer_Name>Christina Anderson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Farmington</City>
+    <State>New Mexico</State>
+    <Postal_Code>87401</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003708</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tenex Traditional Chairmats for Medium Pile Carpet. Standard Lip. 36" x 48"</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>545.85</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>114.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2619</Row_ID>
+    <Order_ID>CA-2017-115931</Order_ID>
+    <Order_Date>22/12/2017</Order_Date>
+    <Ship_Date>26/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JM-15655</Customer_ID>
+    <Customer_Name>Jim Mitchum</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000369</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Design Ebony Sketching Pencil</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4.17</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.08</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2620</Row_ID>
+    <Order_ID>CA-2017-115931</Order_ID>
+    <Order_Date>22/12/2017</Order_Date>
+    <Ship_Date>26/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JM-15655</Customer_ID>
+    <Customer_Name>Jim Mitchum</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001300</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>iKross Bluetooth Portable Keyboard + Cell Phone Stand Holder + Brush for Apple iPhone 5S 5C 5. 4S 4</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>67.04</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>6.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2621</Row_ID>
+    <Order_ID>CA-2017-115931</Order_ID>
+    <Order_Date>22/12/2017</Order_Date>
+    <Ship_Date>26/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JM-15655</Customer_ID>
+    <Customer_Name>Jim Mitchum</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000876</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Eldon Simplefile Box Office</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>37.32</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2622</Row_ID>
+    <Order_ID>CA-2017-115931</Order_ID>
+    <Order_Date>22/12/2017</Order_Date>
+    <Ship_Date>26/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JM-15655</Customer_ID>
+    <Customer_Name>Jim Mitchum</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10001404</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 517</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2706</Row_ID>
+    <Order_ID>CA-2017-155873</Order_ID>
+    <Order_Date>16/06/2017</Order_Date>
+    <Ship_Date>21/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AB-10255</Customer_ID>
+    <Customer_Name>Alejandro Ballentine</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-SU-10001165</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acme Elite Stainless Steel Scissors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.34</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2707</Row_ID>
+    <Order_ID>CA-2017-155873</Order_ID>
+    <Order_Date>16/06/2017</Order_Date>
+    <Ship_Date>21/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AB-10255</Customer_ID>
+    <Customer_Name>Alejandro Ballentine</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001246</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 215</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2708</Row_ID>
+    <Order_ID>CA-2017-155873</Order_ID>
+    <Order_Date>16/06/2017</Order_Date>
+    <Ship_Date>21/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AB-10255</Customer_ID>
+    <Customer_Name>Alejandro Ballentine</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001815</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1885</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>192.16</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>92.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2735</Row_ID>
+    <Order_ID>CA-2015-129770</Order_ID>
+    <Order_Date>21/02/2015</Order_Date>
+    <Ship_Date>23/02/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JE-15715</Customer_ID>
+    <Customer_Name>Joe Elijah</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Cruces</City>
+    <State>New Mexico</State>
+    <Postal_Code>88001</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000249</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Easy-staple paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>49.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2803</Row_ID>
+    <Order_ID>CA-2017-143329</Order_ID>
+    <Order_Date>11/03/2017</Order_Date>
+    <Ship_Date>11/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DL-13330</Customer_ID>
+    <Customer_Name>Denise Leinenbach</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Cruces</City>
+    <State>New Mexico</State>
+    <Postal_Code>88001</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000629</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>9-3/4 Diameter Round Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>41.37</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3065</Row_ID>
+    <Order_ID>CA-2017-106859</Order_ID>
+    <Order_Date>13/03/2017</Order_Date>
+    <Ship_Date>18/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BF-11215</Customer_ID>
+    <Customer_Name>Benjamin Farhat</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000615</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>SimpliFile Personal File. Black Granite. 15w x 6-15/16d x 11-1/4h</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>90.8</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>25.42</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3066</Row_ID>
+    <Order_ID>CA-2017-106859</Order_ID>
+    <Order_Date>13/03/2017</Order_Date>
+    <Ship_Date>18/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BF-11215</Customer_ID>
+    <Customer_Name>Benjamin Farhat</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004531</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>OtterBox Commuter Series Case - iPhone 5 &amp; 5s</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>140.74</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>49.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3067</Row_ID>
+    <Order_ID>CA-2017-106859</Order_ID>
+    <Order_Date>13/03/2017</Order_Date>
+    <Ship_Date>18/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BF-11215</Customer_ID>
+    <Customer_Name>Benjamin Farhat</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004001</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech Wireless Headset H600 Over-The-Head Design</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>214.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>88.13</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3068</Row_ID>
+    <Order_ID>CA-2017-106859</Order_ID>
+    <Order_Date>13/03/2017</Order_Date>
+    <Ship_Date>18/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BF-11215</Customer_ID>
+    <Customer_Name>Benjamin Farhat</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001534</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 230</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.36</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3069</Row_ID>
+    <Order_ID>CA-2017-106859</Order_ID>
+    <Order_Date>13/03/2017</Order_Date>
+    <Ship_Date>18/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BF-11215</Customer_ID>
+    <Customer_Name>Benjamin Farhat</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001815</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1885</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>288.24</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>138.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3478</Row_ID>
+    <Order_ID>CA-2014-143385</Order_ID>
+    <Order_Date>31/08/2014</Order_Date>
+    <Ship_Date>31/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SJ-20500</Customer_ID>
+    <Customer_Name>Shirley Jackson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Santa Fe</City>
+    <State>New Mexico</State>
+    <Postal_Code>87505</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001635</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>KeyTronic KT400U2 - Keyboard - Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>92.52</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.5</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4320</Row_ID>
+    <Order_ID>CA-2014-152345</Order_ID>
+    <Order_Date>29/12/2014</Order_Date>
+    <Ship_Date>01/03/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>ST-20530</Customer_ID>
+    <Customer_Name>Shui Tom</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004897</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Mediabridge Sport Armband iPhone 5s</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>23.98</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-5.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4321</Row_ID>
+    <Order_ID>CA-2014-152345</Order_ID>
+    <Order_Date>29/12/2014</Order_Date>
+    <Ship_Date>01/03/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>ST-20530</Customer_ID>
+    <Customer_Name>Shui Tom</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10003123</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Bases and Tops For Staxonsteel/High-Stak Systems</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>33.29</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4428</Row_ID>
+    <Order_ID>US-2017-103226</Order_ID>
+    <Order_Date>22/09/2017</Order_Date>
+    <Ship_Date>28/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DW-13195</Customer_ID>
+    <Customer_Name>David Wiener</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002666</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Southworth 25% Cotton Linen-Finish Paper &amp; Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.18</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.23</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5115</Row_ID>
+    <Order_ID>CA-2016-150658</Order_ID>
+    <Order_Date>17/11/2016</Order_Date>
+    <Ship_Date>22/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MS-17365</Customer_ID>
+    <Customer_Name>Maribeth Schnelling</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004140</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Non-Stick Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.78</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.37</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5412</Row_ID>
+    <Order_ID>CA-2017-166856</Order_ID>
+    <Order_Date>18/09/2017</Order_Date>
+    <Ship_Date>22/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TS-21505</Customer_ID>
+    <Customer_Name>Tony Sayre</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Clovis</City>
+    <State>New Mexico</State>
+    <Postal_Code>88101</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002012</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Easy Flow II Sheet Lifters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.08</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5413</Row_ID>
+    <Order_ID>CA-2017-166856</Order_ID>
+    <Order_Date>18/09/2017</Order_Date>
+    <Ship_Date>22/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TS-21505</Customer_ID>
+    <Customer_Name>Tony Sayre</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Clovis</City>
+    <State>New Mexico</State>
+    <Postal_Code>88101</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004992</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Kingston Digital DataTraveler 64GB USB 2.0</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>101.34</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.11</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6709</Row_ID>
+    <Order_ID>CA-2015-123141</Order_ID>
+    <Order_Date>14/11/2015</Order_Date>
+    <Ship_Date>19/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GZ-14470</Customer_ID>
+    <Customer_Name>Gary Zandusky</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Rio Rancho</City>
+    <State>New Mexico</State>
+    <Postal_Code>87124</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004287</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>SAFCO Arco Folding Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>883.84</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>99.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6710</Row_ID>
+    <Order_ID>CA-2015-123141</Order_ID>
+    <Order_Date>14/11/2015</Order_Date>
+    <Ship_Date>19/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GZ-14470</Customer_ID>
+    <Customer_Name>Gary Zandusky</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Rio Rancho</City>
+    <State>New Mexico</State>
+    <Postal_Code>87124</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001891</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Deluxe Office Fabric Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>230.35</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>20.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8098</Row_ID>
+    <Order_ID>CA-2017-122798</Order_ID>
+    <Order_Date>28/12/2017</Order_Date>
+    <Ship_Date>01/01/2018</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SV-20935</Customer_ID>
+    <Customer_Name>Susan Vittorini</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10003058</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Eldon Mobile Mega Data Cart  Mega Stackable  Add-On Trays</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>118.25</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>34.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8099</Row_ID>
+    <Order_ID>CA-2017-122798</Order_ID>
+    <Order_Date>28/12/2017</Order_Date>
+    <Ship_Date>01/01/2018</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SV-20935</Customer_ID>
+    <Customer_Name>Susan Vittorini</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004239</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1953</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4.28</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.93</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8464</Row_ID>
+    <Order_ID>CA-2014-100881</Order_ID>
+    <Order_Date>28/03/2014</Order_Date>
+    <Ship_Date>28/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DR-12940</Customer_ID>
+    <Customer_Name>Daniel Raglin</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003273</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>AT&amp;T TR1909W</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>302.38</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>22.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9016</Row_ID>
+    <Order_ID>CA-2016-131639</Order_ID>
+    <Order_Date>17/12/2016</Order_Date>
+    <Ship_Date>23/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NS-18640</Customer_ID>
+    <Customer_Name>Noel Staavos</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001636</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Plastic and Wire Spiral Binding Combs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.49</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>4.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9017</Row_ID>
+    <Order_ID>CA-2016-131639</Order_ID>
+    <Order_Date>17/12/2016</Order_Date>
+    <Ship_Date>23/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NS-18640</Customer_ID>
+    <Customer_Name>Noel Staavos</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Carlsbad</City>
+    <State>New Mexico</State>
+    <Postal_Code>88220</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000948</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Laser Imprintable Binding System Covers. Desert Sand</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.42</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.85</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9127</Row_ID>
+    <Order_ID>CA-2015-157028</Order_ID>
+    <Order_Date>28/11/2015</Order_Date>
+    <Ship_Date>28/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MA-17995</Customer_ID>
+    <Customer_Name>Michelle Arnett</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Las Cruces</City>
+    <State>New Mexico</State>
+    <Postal_Code>88001</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004441</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>BIC Brite Liner Highlighters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.28</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.48</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9275</Row_ID>
+    <Order_ID>US-2014-134054</Order_ID>
+    <Order_Date>10/10/2014</Order_Date>
+    <Ship_Date>10/10/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>FC-14335</Customer_ID>
+    <Customer_Name>Fred Chung</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Albuquerque</City>
+    <State>New Mexico</State>
+    <Postal_Code>87105</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000937</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Dixon Ticonderoga Core-Lock Colored Pencils. 48-Color Set</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>255.85</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>112.57</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9306</Row_ID>
+    <Order_ID>CA-2015-137603</Order_ID>
+    <Order_Date>19/09/2015</Order_Date>
+    <Ship_Date>24/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MH-17290</Customer_ID>
+    <Customer_Name>Marc Harrigan</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Santa Fe</City>
+    <State>New Mexico</State>
+    <Postal_Code>87505</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001972</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 323</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.18</Profit>
+    </Record>
+  </SalesData>

@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>7895</Row_ID>
+    <Order_ID>CA-2017-124744</Order_ID>
+    <Order_Date>21/06/2017</Order_Date>
+    <Ship_Date>25/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EH-14125</Customer_ID>
+    <Customer_Name>Eugene Hildebrand</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Wheeling</City>
+    <State>West Virginia</State>
+    <Postal_Code>26003</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002852</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Standard Transparent Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>82.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>40.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7896</Row_ID>
+    <Order_ID>CA-2017-124744</Order_ID>
+    <Order_Date>21/06/2017</Order_Date>
+    <Ship_Date>25/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EH-14125</Customer_ID>
+    <Customer_Name>Eugene Hildebrand</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Wheeling</City>
+    <State>West Virginia</State>
+    <Postal_Code>26003</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000145</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Zipper Ring Binder Pockets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.24</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.06</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7897</Row_ID>
+    <Order_ID>CA-2017-124744</Order_ID>
+    <Order_Date>21/06/2017</Order_Date>
+    <Ship_Date>25/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EH-14125</Customer_ID>
+    <Customer_Name>Eugene Hildebrand</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Wheeling</City>
+    <State>West Virginia</State>
+    <Postal_Code>26003</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001970</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1908</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>447.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>219.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9487</Row_ID>
+    <Order_ID>CA-2017-130505</Order_ID>
+    <Order_Date>10/12/2017</Order_Date>
+    <Ship_Date>10/12/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>NF-18385</Customer_ID>
+    <Customer_Name>Natalie Fritzler</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wheeling</City>
+    <State>West Virginia</State>
+    <Postal_Code>26003</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-TA-10001932</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Chromcraft 48" x 96" Racetrack Double Pedestal Table</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>673.34</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.3</Discount>
+    <Profit>-76.95</Profit>
+    </Record>
+  </SalesData>

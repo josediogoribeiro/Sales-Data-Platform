@@ -1,0 +1,752 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>112</Row_ID>
+    <Order_ID>CA-2016-128867</Order_ID>
+    <Order_Date>11/03/2016</Order_Date>
+    <Ship_Date>11/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CL-12565</Customer_ID>
+    <Customer_Name>Clay Ludtke</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Urbandale</City>
+    <State>Iowa</State>
+    <Postal_Code>50322</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000380</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Hunt PowerHouse Electric Pencil Sharpener. Blue</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>75.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>113</Row_ID>
+    <Order_ID>CA-2016-128867</Order_ID>
+    <Order_Date>11/03/2016</Order_Date>
+    <Ship_Date>11/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CL-12565</Customer_ID>
+    <Customer_Name>Clay Ludtke</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Urbandale</City>
+    <State>Iowa</State>
+    <Postal_Code>50322</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003981</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Durable Plastic 1" Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.24</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>771</Row_ID>
+    <Order_ID>CA-2017-104220</Order_ID>
+    <Order_Date>30/01/2017</Order_Date>
+    <Ship_Date>02/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BV-11245</Customer_ID>
+    <Customer_Name>Benjamin Venier</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001036</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Cardinal EasyOpen D-Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.28</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.14</Profit>
+    </Record>
+  <Record>
+    <Row_ID>772</Row_ID>
+    <Order_ID>CA-2017-104220</Order_ID>
+    <Order_Date>30/01/2017</Order_Date>
+    <Ship_Date>02/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BV-11245</Customer_ID>
+    <Customer_Name>Benjamin Venier</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004614</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>AT&amp;T 841000 Phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>207</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>51.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>773</Row_ID>
+    <Order_ID>CA-2017-104220</Order_ID>
+    <Order_Date>30/01/2017</Order_Date>
+    <Ship_Date>02/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BV-11245</Customer_ID>
+    <Customer_Name>Benjamin Venier</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000301</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Instant Report Kit</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>32.35</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>774</Row_ID>
+    <Order_ID>CA-2017-104220</Order_ID>
+    <Order_Date>30/01/2017</Order_Date>
+    <Ship_Date>02/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BV-11245</Customer_ID>
+    <Customer_Name>Benjamin Venier</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003910</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>DXL Angle-View Binders with Locking Rings by Samsill</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.71</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>775</Row_ID>
+    <Order_ID>CA-2017-104220</Order_ID>
+    <Order_Date>30/01/2017</Order_Date>
+    <Ship_Date>02/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BV-11245</Customer_ID>
+    <Customer_Name>Benjamin Venier</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004648</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston 19500 Mighty Mite Electric Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>40.3</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>776</Row_ID>
+    <Order_ID>CA-2017-104220</Order_ID>
+    <Order_Date>30/01/2017</Order_Date>
+    <Ship_Date>02/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BV-11245</Customer_ID>
+    <Customer_Name>Benjamin Venier</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002597</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>C-Line Magnetic Cubicle Keepers. Clear Polypropylene</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.58</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1009</Row_ID>
+    <Order_ID>US-2017-106705</Order_ID>
+    <Order_Date>26/12/2017</Order_Date>
+    <Ship_Date>01/01/2018</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PO-18850</Customer_ID>
+    <Customer_Name>Patrick O'Brill</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Iowa</State>
+    <Postal_Code>52601</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001509</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Recycled Desk Saver Line "While You Were Out" Book. 5 1/2" X 4"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>44.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>20.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1087</Row_ID>
+    <Order_ID>CA-2016-167584</Order_ID>
+    <Order_Date>08/12/2016</Order_Date>
+    <Ship_Date>08/12/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>LC-16870</Customer_ID>
+    <Customer_Name>Lena Cacioppo</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000029</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 224</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.48</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.11</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1281</Row_ID>
+    <Order_ID>CA-2016-160815</Order_ID>
+    <Order_Date>09/05/2016</Order_Date>
+    <Ship_Date>09/06/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TR-21325</Customer_ID>
+    <Customer_Name>Toby Ritter</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Cedar Rapids</City>
+    <State>Iowa</State>
+    <Postal_Code>52402</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003505</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Geemarc AmpliPOWER60</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>278.4</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>80.74</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3426</Row_ID>
+    <Order_ID>CA-2015-153381</Order_ID>
+    <Order_Date>24/09/2015</Order_Date>
+    <Ship_Date>28/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DE-13255</Customer_ID>
+    <Customer_Name>Deanra Eno</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Dubuque</City>
+    <State>Iowa</State>
+    <Postal_Code>52001</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001525</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco Pressboard Covers with Storage Hooks. 14 7/8" x 11". Executive Red</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>15.24</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.86</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3427</Row_ID>
+    <Order_ID>CA-2015-153381</Order_ID>
+    <Order_Date>24/09/2015</Order_Date>
+    <Ship_Date>28/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DE-13255</Customer_ID>
+    <Customer_Name>Deanra Eno</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Dubuque</City>
+    <State>Iowa</State>
+    <Postal_Code>52001</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000988</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Olson Stacker Stools</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1408.1</Sales>
+    <Quantity>10</Quantity>
+    <Discount>0</Discount>
+    <Profit>394.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3522</Row_ID>
+    <Order_ID>CA-2016-114482</Order_ID>
+    <Order_Date>21/11/2016</Order_Date>
+    <Ship_Date>25/11/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DM-13345</Customer_ID>
+    <Customer_Name>Denise Monton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003845</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1987</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>40.46</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.83</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3523</Row_ID>
+    <Order_ID>CA-2016-114482</Order_ID>
+    <Order_Date>21/11/2016</Order_Date>
+    <Ship_Date>25/11/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DM-13345</Customer_ID>
+    <Customer_Name>Denise Monton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001580</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Logitech Mobile Speakerphone P710e - speaker phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>404.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>109.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4190</Row_ID>
+    <Order_ID>CA-2016-157714</Order_ID>
+    <Order_Date>26/09/2016</Order_Date>
+    <Ship_Date>26/09/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CS-12175</Customer_ID>
+    <Customer_Name>Charles Sheldon</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Iowa City</City>
+    <State>Iowa</State>
+    <Postal_Code>52240</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004022</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Hammermill Color Copier Paper (28Lb. and 96 Bright)</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.5</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4227</Row_ID>
+    <Order_ID>CA-2017-120327</Order_ID>
+    <Order_Date>11/11/2017</Order_Date>
+    <Ship_Date>16/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>WB-21850</Customer_ID>
+    <Customer_Name>William Brown</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Urbandale</City>
+    <State>Iowa</State>
+    <Postal_Code>50322</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-FA-10004854</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Vinyl Coated Wire Paper Clips in Organizer Box. 800/Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5948</Row_ID>
+    <Order_ID>CA-2015-115924</Order_ID>
+    <Order_Date>14/09/2015</Order_Date>
+    <Ship_Date>18/09/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BE-11455</Customer_ID>
+    <Customer_Name>Brad Eason</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004040</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Impact Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6231</Row_ID>
+    <Order_ID>CA-2017-127656</Order_ID>
+    <Order_Date>07/11/2017</Order_Date>
+    <Ship_Date>07/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NW-18400</Customer_ID>
+    <Customer_Name>Natalie Webber</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Waterloo</City>
+    <State>Iowa</State>
+    <Postal_Code>50701</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001166</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Staples in misc. colors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>30.32</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7840</Row_ID>
+    <Order_ID>US-2014-137869</Order_ID>
+    <Order_Date>28/03/2014</Order_Date>
+    <Ship_Date>28/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CV-12295</Customer_ID>
+    <Customer_Name>Christina VanderZanden</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10001509</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Poly String Tie Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.12</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7841</Row_ID>
+    <Order_ID>US-2014-137869</Order_ID>
+    <Order_Date>28/03/2014</Order_Date>
+    <Ship_Date>28/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CV-12295</Customer_ID>
+    <Customer_Name>Christina VanderZanden</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Des Moines</City>
+    <State>Iowa</State>
+    <Postal_Code>50315</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-TA-10003954</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Hon 94000 Series Round Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1184.72</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>106.62</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8001</Row_ID>
+    <Order_ID>US-2015-151407</Order_ID>
+    <Order_Date>11/08/2015</Order_Date>
+    <Ship_Date>11/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19585</Customer_ID>
+    <Customer_Name>Rob Dowd</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dubuque</City>
+    <State>Iowa</State>
+    <Postal_Code>52001</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003885</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Cisco SPA508G</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>263.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>76.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8416</Row_ID>
+    <Order_ID>CA-2017-107265</Order_ID>
+    <Order_Date>04/06/2017</Order_Date>
+    <Ship_Date>04/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17755</Customer_ID>
+    <Customer_Name>Max Ludwig</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Marion</City>
+    <State>Iowa</State>
+    <Postal_Code>52302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000474</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Easy-staple paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>106.32</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>49.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9210</Row_ID>
+    <Order_ID>CA-2017-142776</Order_ID>
+    <Order_Date>12/11/2017</Order_Date>
+    <Ship_Date>14/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RS-19870</Customer_ID>
+    <Customer_Name>Roy Skaria</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Iowa</State>
+    <Postal_Code>52601</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003160</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Pastel Pink Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.28</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9211</Row_ID>
+    <Order_ID>CA-2017-142776</Order_ID>
+    <Order_Date>12/11/2017</Order_Date>
+    <Ship_Date>14/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RS-19870</Customer_ID>
+    <Customer_Name>Roy Skaria</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Iowa</State>
+    <Postal_Code>52601</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002012</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Easy Flow II Sheet Lifters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.4</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9251</Row_ID>
+    <Order_ID>CA-2016-105354</Order_ID>
+    <Order_Date>12/02/2016</Order_Date>
+    <Ship_Date>12/06/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PW-19030</Customer_ID>
+    <Customer_Name>Pauline Webber</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Marion</City>
+    <State>Iowa</State>
+    <Postal_Code>52302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001107</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC White Gloss Covers. Plain Front</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>115.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>54.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9915</Row_ID>
+    <Order_ID>CA-2017-160927</Order_ID>
+    <Order_Date>29/01/2017</Order_Date>
+    <Ship_Date>31/01/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TM-21010</Customer_ID>
+    <Customer_Name>Tamara Manning</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Marion</City>
+    <State>Iowa</State>
+    <Postal_Code>52302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003848</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1997</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9916</Row_ID>
+    <Order_ID>CA-2017-160927</Order_ID>
+    <Order_Date>29/01/2017</Order_Date>
+    <Ship_Date>31/01/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TM-21010</Customer_ID>
+    <Customer_Name>Tamara Manning</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Marion</City>
+    <State>Iowa</State>
+    <Postal_Code>52302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000176</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1887</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>94.85</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>45.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9917</Row_ID>
+    <Order_ID>CA-2017-160927</Order_ID>
+    <Order_Date>29/01/2017</Order_Date>
+    <Ship_Date>31/01/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TM-21010</Customer_ID>
+    <Customer_Name>Tamara Manning</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Marion</City>
+    <State>Iowa</State>
+    <Postal_Code>52302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001590</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Tenex Personal Project File with Scoop Front Design. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.48</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.5</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9918</Row_ID>
+    <Order_ID>CA-2017-160927</Order_ID>
+    <Order_Date>29/01/2017</Order_Date>
+    <Ship_Date>31/01/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TM-21010</Customer_ID>
+    <Customer_Name>Tamara Manning</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Marion</City>
+    <State>Iowa</State>
+    <Postal_Code>52302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000010</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Value U-Channel Document Frames. Easel Back</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.91</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.62</Profit>
+    </Record>
+  </SalesData>

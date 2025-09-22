@@ -1,0 +1,23 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="src.games.jogoGalo.simulator.games" />
+          <option value="src.games.game_simulator.games" />
+          <option value="src.games.jogoGalo.players.minimax.games" />
+          <option value="src.games.TicTacToe.simulator.games" />
+          <option value="src.games.TicTacToe.players.random.games" />
+          <option value="src.games.TicTacToe.players.greedy.games" />
+          <option value="src.games.TicTacToe.player.games" />
+          <option value="src.games.TicTacToe.players.minimax.games" />
+          <option value="src.games.TicTacToe.players.human.games" />
+          <option value="src.games.TicTacToe.Player.games" />
+          <option value="src.games.TicTacToe.Simulator.games" />
+          <option value="src.games.TicTacToe.State.State" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

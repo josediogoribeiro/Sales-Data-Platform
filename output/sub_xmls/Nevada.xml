@@ -1,0 +1,977 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>395</Row_ID>
+    <Order_ID>CA-2017-102946</Order_ID>
+    <Order_Date>30/06/2017</Order_Date>
+    <Ship_Date>30/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>VP-21730</Customer_ID>
+    <Customer_Name>Victor Preis</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004492</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Tuf-Vin Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>75.79</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>25.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1153</Row_ID>
+    <Order_ID>CA-2017-160395</Order_ID>
+    <Order_Date>31/12/2016</Order_Date>
+    <Ship_Date>01/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KL-16555</Customer_ID>
+    <Customer_Name>Kelly Lampkin</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Reno</City>
+    <State>Nevada</State>
+    <Postal_Code>89502</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003759</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Crayola Anti Dust Chalk. 12/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>3.64</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.64</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1154</Row_ID>
+    <Order_ID>CA-2017-160395</Order_ID>
+    <Order_Date>31/12/2016</Order_Date>
+    <Ship_Date>01/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KL-16555</Customer_ID>
+    <Customer_Name>Kelly Lampkin</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Reno</City>
+    <State>Nevada</State>
+    <Postal_Code>89502</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003984</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Lock-Up Easel 'Spel-Binder'</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>159.77</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>53.92</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1517</Row_ID>
+    <Order_ID>CA-2017-148446</Order_ID>
+    <Order_Date>12/10/2017</Order_Date>
+    <Ship_Date>14/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MC-17845</Customer_ID>
+    <Customer_Name>Michael Chen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-TA-10004256</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Bretford “Just In Time” Height-Adjustable Multi-Task Work Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1669.6</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>116.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1672</Row_ID>
+    <Order_ID>CA-2016-107615</Order_ID>
+    <Order_Date>22/03/2016</Order_Date>
+    <Ship_Date>25/03/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RB-19645</Customer_ID>
+    <Customer_Name>Robert Barroso</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001013</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech ClearChat Comfort/USB Headset H390</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>58.58</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1867</Row_ID>
+    <Order_ID>CA-2017-118857</Order_ID>
+    <Order_Date>15/04/2017</Order_Date>
+    <Ship_Date>18/04/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10075</Customer_ID>
+    <Customer_Name>Adam Hart</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Nevada</State>
+    <Postal_Code>89015</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004460</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Howard Miller 12" Round Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>196.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>70.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2419</Row_ID>
+    <Order_ID>CA-2016-107202</Order_ID>
+    <Order_Date>21/05/2016</Order_Date>
+    <Ship_Date>28/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LC-16930</Customer_ID>
+    <Customer_Name>Linda Cazamias</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Sparks</City>
+    <State>Nevada</State>
+    <Postal_Code>89431</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-MA-10000112</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Machines</Sub-Category>
+    <Product_Name>Panasonic KX MB2061 Multifunction Printer</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2396.4</Sales>
+    <Quantity>10</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>179.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3369</Row_ID>
+    <Order_ID>CA-2015-115511</Order_ID>
+    <Order_Date>21/11/2015</Order_Date>
+    <Ship_Date>25/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NW-18400</Customer_ID>
+    <Customer_Name>Natalie Webber</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-BO-10002598</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Hon Metal Bookcases. Putty</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>141.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>41.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3370</Row_ID>
+    <Order_ID>CA-2015-115511</Order_ID>
+    <Order_Date>21/11/2015</Order_Date>
+    <Ship_Date>25/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NW-18400</Customer_ID>
+    <Customer_Name>Natalie Webber</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002225</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Square Ring Data Binders. Rigid 75 Pt. Covers. 11" x 14-7/8"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>66.05</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>23.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3838</Row_ID>
+    <Order_ID>CA-2014-126760</Order_ID>
+    <Order_Date>26/07/2014</Order_Date>
+    <Ship_Date>26/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16720</Customer_ID>
+    <Customer_Name>Kunst Miller</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001363</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Apple iPhone 5S</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>911.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>114</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3839</Row_ID>
+    <Order_ID>CA-2014-126760</Order_ID>
+    <Order_Date>26/07/2014</Order_Date>
+    <Ship_Date>26/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16720</Customer_ID>
+    <Customer_Name>Kunst Miller</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10003312</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon 2090 “Pillow Soft” Series Mid Back Swivel/Tilt Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>674.35</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-109.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3840</Row_ID>
+    <Order_ID>CA-2014-126760</Order_ID>
+    <Order_Date>26/07/2014</Order_Date>
+    <Ship_Date>26/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16720</Customer_ID>
+    <Customer_Name>Kunst Miller</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004018</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tensor Computer Mounted Lamp</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>134.01</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>36.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3841</Row_ID>
+    <Order_ID>CA-2014-126760</Order_ID>
+    <Order_Date>26/07/2014</Order_Date>
+    <Ship_Date>26/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16720</Customer_ID>
+    <Customer_Name>Kunst Miller</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004814</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech Illuminated Ultrathin Keyboard with Backlighting</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>170.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>70.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4955</Row_ID>
+    <Order_ID>CA-2014-160262</Order_ID>
+    <Order_Date>06/09/2014</Order_Date>
+    <Ship_Date>06/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TS-21205</Customer_ID>
+    <Customer_Name>Thomas Seio</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002335</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>DIXON Oriole Pencils</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.06</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4956</Row_ID>
+    <Order_ID>CA-2014-160262</Order_ID>
+    <Order_Date>06/09/2014</Order_Date>
+    <Ship_Date>06/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TS-21205</Customer_ID>
+    <Customer_Name>Thomas Seio</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003641</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1909</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>79.14</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>36.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4957</Row_ID>
+    <Order_ID>CA-2014-160262</Order_ID>
+    <Order_Date>06/09/2014</Order_Date>
+    <Ship_Date>06/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TS-21205</Customer_ID>
+    <Customer_Name>Thomas Seio</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002685</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Executive Impressions 13-1/2" Indoor/Outdoor Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>37.4</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.21</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5453</Row_ID>
+    <Order_ID>CA-2016-140613</Order_ID>
+    <Order_Date>22/07/2016</Order_Date>
+    <Ship_Date>29/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KN-16705</Customer_ID>
+    <Customer_Name>Kristina Nunn</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Sparks</City>
+    <State>Nevada</State>
+    <Postal_Code>89431</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-SU-10004261</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Fiskars 8" Scissors. 2/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>86.2</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5559</Row_ID>
+    <Order_ID>US-2015-114741</Order_ID>
+    <Order_Date>12/06/2015</Order_Date>
+    <Ship_Date>12/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IL-15100</Customer_ID>
+    <Customer_Name>Ivan Liston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000048</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 20</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.48</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.11</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5560</Row_ID>
+    <Order_ID>US-2015-114741</Order_ID>
+    <Order_Date>12/06/2015</Order_Date>
+    <Ship_Date>12/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IL-15100</Customer_ID>
+    <Customer_Name>Ivan Liston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000078</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Tennsco 6- and 18-Compartment Lockers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1325.85</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>238.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5561</Row_ID>
+    <Order_ID>US-2015-114741</Order_ID>
+    <Order_Date>12/06/2015</Order_Date>
+    <Ship_Date>12/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IL-15100</Customer_ID>
+    <Customer_Name>Ivan Liston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10004853</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 483</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6996</Row_ID>
+    <Order_ID>CA-2015-166800</Order_ID>
+    <Order_Date>19/11/2015</Order_Date>
+    <Ship_Date>26/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AG-10300</Customer_ID>
+    <Customer_Name>Aleksandra Gannaway</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AP-10004868</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Hoover Commercial Soft Guard Upright Vacuum And Disposable Filtration Bags</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>31.08</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7089</Row_ID>
+    <Order_ID>CA-2015-105844</Order_ID>
+    <Order_Date>25/10/2015</Order_Date>
+    <Ship_Date>27/10/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JF-15415</Customer_ID>
+    <Customer_Name>Jennifer Ferguson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Sparks</City>
+    <State>Nevada</State>
+    <Postal_Code>89431</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001955</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 319</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>79.36</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.81</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7115</Row_ID>
+    <Order_ID>US-2016-102239</Order_ID>
+    <Order_Date>05/05/2016</Order_Date>
+    <Ship_Date>05/06/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>LW-16990</Customer_ID>
+    <Customer_Name>Lindsay Williams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Nevada</State>
+    <Postal_Code>89015</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-TA-10003392</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Global Adaptabilities Conference Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1685.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>320.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7116</Row_ID>
+    <Order_ID>US-2016-102239</Order_ID>
+    <Order_Date>05/05/2016</Order_Date>
+    <Ship_Date>05/06/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>LW-16990</Customer_ID>
+    <Customer_Name>Lindsay Williams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Nevada</State>
+    <Postal_Code>89015</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001890</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Poly Binder Pockets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.73</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7655</Row_ID>
+    <Order_ID>CA-2015-107685</Order_ID>
+    <Order_Date>30/11/2015</Order_Date>
+    <Ship_Date>30/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JM-15865</Customer_ID>
+    <Customer_Name>John Murray</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002813</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Contemporary Wood Frame with Silver Metal Mat. Desktop. 11 x 14 Size</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>80.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>29.15</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7656</Row_ID>
+    <Order_ID>CA-2015-107685</Order_ID>
+    <Order_Date>30/11/2015</Order_Date>
+    <Ship_Date>30/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JM-15865</Customer_ID>
+    <Customer_Name>John Murray</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003848</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1997</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7794</Row_ID>
+    <Order_ID>CA-2015-127481</Order_ID>
+    <Order_Date>12/12/2015</Order_Date>
+    <Ship_Date>15/12/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JD-15895</Customer_ID>
+    <Customer_Name>Jonathan Doherty</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002036</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1930</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>32.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7795</Row_ID>
+    <Order_ID>CA-2015-127481</Order_ID>
+    <Order_Date>12/12/2015</Order_Date>
+    <Ship_Date>15/12/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JD-15895</Customer_ID>
+    <Customer_Name>Jonathan Doherty</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002377</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1916</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>97.88</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>48.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7817</Row_ID>
+    <Order_ID>CA-2016-138478</Order_ID>
+    <Order_Date>21/10/2016</Order_Date>
+    <Ship_Date>26/10/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DP-13390</Customer_ID>
+    <Customer_Name>Dennis Pardue</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002240</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Panasonic KP-150 Electric Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>113.22</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>29.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7818</Row_ID>
+    <Order_ID>CA-2016-138478</Order_ID>
+    <Order_Date>21/10/2016</Order_Date>
+    <Ship_Date>26/10/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DP-13390</Customer_ID>
+    <Customer_Name>Dennis Pardue</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001801</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 193</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>35.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7819</Row_ID>
+    <Order_ID>CA-2016-138478</Order_ID>
+    <Order_Date>21/10/2016</Order_Date>
+    <Ship_Date>26/10/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DP-13390</Customer_ID>
+    <Customer_Name>Dennis Pardue</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001120</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico EPK-21 Electric Binding System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4535.98</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>1644.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8437</Row_ID>
+    <Order_ID>CA-2015-151470</Order_ID>
+    <Order_Date>20/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AM-10705</Customer_ID>
+    <Customer_Name>Anne McFarland</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004040</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Impact Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.58</Sales>
+    <Quantity>11</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>16.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8603</Row_ID>
+    <Order_ID>US-2014-133949</Order_ID>
+    <Order_Date>31/12/2014</Order_Date>
+    <Ship_Date>31/12/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>JL-15175</Customer_ID>
+    <Customer_Name>James Lanier</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Reno</City>
+    <State>Nevada</State>
+    <Postal_Code>89502</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004908</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Panasonic KX TS3282W Corded phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>475.94</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>59.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8706</Row_ID>
+    <Order_ID>US-2014-132745</Order_ID>
+    <Order_Date>10/01/2014</Order_Date>
+    <Ship_Date>10/05/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NF-18475</Customer_ID>
+    <Customer_Name>Neil Französisch</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Reno</City>
+    <State>Nevada</State>
+    <Postal_Code>89502</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-FA-10000254</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Sterling Rubber Bands by Alliance</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4.71</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>0</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9143</Row_ID>
+    <Order_ID>US-2017-166688</Order_ID>
+    <Order_Date>20/05/2017</Order_Date>
+    <Ship_Date>26/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19480</Customer_ID>
+    <Customer_Name>Rick Duston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004040</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Impact Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.29</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9144</Row_ID>
+    <Order_ID>US-2017-166688</Order_ID>
+    <Order_Date>20/05/2017</Order_Date>
+    <Ship_Date>26/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19480</Customer_ID>
+    <Customer_Name>Rick Duston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004094</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Motorola L703CM</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1123.13</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>70.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9145</Row_ID>
+    <Order_ID>US-2017-166688</Order_ID>
+    <Order_Date>20/05/2017</Order_Date>
+    <Ship_Date>26/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19480</Customer_ID>
+    <Customer_Name>Rick Duston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AP-10000358</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Fellowes Basic Home/Office Series Surge Protectors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>64.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9156</Row_ID>
+    <Order_ID>CA-2014-102645</Order_ID>
+    <Order_Date>23/01/2014</Order_Date>
+    <Ship_Date>28/01/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IM-15055</Customer_ID>
+    <Customer_Name>Ionia McGrath</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89115</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001804</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 195</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>40.08</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9267</Row_ID>
+    <Order_ID>CA-2014-125759</Order_ID>
+    <Order_Date>02/08/2014</Order_Date>
+    <Ship_Date>02/09/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>NM-18445</Customer_ID>
+    <Customer_Name>Nathan Mautz</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>North Las Vegas</City>
+    <State>Nevada</State>
+    <Postal_Code>89031</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002111</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Master Caster Door Stop. Large Brown</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.53</Profit>
+    </Record>
+  </SalesData>

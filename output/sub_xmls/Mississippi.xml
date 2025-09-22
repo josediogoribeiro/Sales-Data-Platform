@@ -1,0 +1,1327 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>425</Row_ID>
+    <Order_ID>CA-2017-155705</Order_ID>
+    <Order_Date>21/08/2017</Order_Date>
+    <Ship_Date>23/08/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>NF-18385</Customer_ID>
+    <Customer_Name>Natalie Fritzler</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000015</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Multipurpose Stacking Arm Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>866.4</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>225.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>686</Row_ID>
+    <Order_ID>CA-2014-157784</Order_ID>
+    <Order_Date>07/05/2014</Order_Date>
+    <Ship_Date>07/08/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>MC-17845</Customer_ID>
+    <Customer_Name>Michael Chen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003911</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>479.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>163.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>687</Row_ID>
+    <Order_ID>CA-2014-157784</Order_ID>
+    <Order_Date>07/05/2014</Order_Date>
+    <Ship_Date>07/08/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>MC-17845</Customer_ID>
+    <Customer_Name>Michael Chen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-LA-10001934</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 516</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.62</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>688</Row_ID>
+    <Order_ID>CA-2014-157784</Order_ID>
+    <Order_Date>07/05/2014</Order_Date>
+    <Ship_Date>07/08/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>MC-17845</Customer_ID>
+    <Customer_Name>Michael Chen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000304</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1995</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>853</Row_ID>
+    <Order_ID>CA-2016-113747</Order_ID>
+    <Order_Date>28/05/2016</Order_Date>
+    <Ship_Date>28/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>VD-21670</Customer_ID>
+    <Customer_Name>Valerie Dominguez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003373</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston School Pro Electric Pencil Sharpener. 1670</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>185.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>50.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>956</Row_ID>
+    <Order_ID>CA-2017-119305</Order_ID>
+    <Order_Date>30/11/2017</Order_Date>
+    <Ship_Date>30/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SW-20275</Customer_ID>
+    <Customer_Name>Scott Williamson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000604</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Home/Office Personal File Carts</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>173.8</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>43.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1245</Row_ID>
+    <Order_ID>CA-2017-133641</Order_ID>
+    <Order_Date>14/05/2017</Order_Date>
+    <Ship_Date>21/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EJ-14155</Customer_ID>
+    <Customer_Name>Eva Jacobs</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Gulfport</City>
+    <State>Mississippi</State>
+    <Postal_Code>39503</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-EN-10004955</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Fashion Color Clasp Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>48.69</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.86</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2096</Row_ID>
+    <Order_ID>US-2016-146570</Order_ID>
+    <Order_Date>15/05/2016</Order_Date>
+    <Ship_Date>20/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SN-20710</Customer_ID>
+    <Customer_Name>Steve Nguyen</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001718</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC DocuBind P50 Personal Binding Machine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>511.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>240.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2097</Row_ID>
+    <Order_ID>US-2016-146570</Order_ID>
+    <Order_Date>15/05/2016</Order_Date>
+    <Ship_Date>20/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SN-20710</Customer_ID>
+    <Customer_Name>Steve Nguyen</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004602</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston KS Multi-Size Manual Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>91.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>25.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2098</Row_ID>
+    <Order_ID>US-2016-146570</Order_ID>
+    <Order_Date>15/05/2016</Order_Date>
+    <Ship_Date>20/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SN-20710</Customer_ID>
+    <Customer_Name>Steve Nguyen</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003856</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 344</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.34</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2277</Row_ID>
+    <Order_ID>CA-2014-104283</Order_ID>
+    <Order_Date>27/06/2014</Order_Date>
+    <Ship_Date>27/06/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LM-17065</Customer_ID>
+    <Customer_Name>Liz MacKendrick</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Southaven</City>
+    <State>Mississippi</State>
+    <Postal_Code>38671</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004337</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>SAFCO Commercial Wire Shelving. 72h</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>306.2</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>0</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2278</Row_ID>
+    <Order_ID>CA-2014-104283</Order_ID>
+    <Order_Date>27/06/2014</Order_Date>
+    <Ship_Date>27/06/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LM-17065</Customer_ID>
+    <Customer_Name>Liz MacKendrick</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Southaven</City>
+    <State>Mississippi</State>
+    <Postal_Code>38671</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-TA-10001039</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>KI Adjustable-Height Table</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>85.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2279</Row_ID>
+    <Order_ID>CA-2014-104283</Order_ID>
+    <Order_Date>27/06/2014</Order_Date>
+    <Ship_Date>27/06/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LM-17065</Customer_ID>
+    <Customer_Name>Liz MacKendrick</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Southaven</City>
+    <State>Mississippi</State>
+    <Postal_Code>38671</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000109</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Sony Micro Vault Click 16 GB USB 2.0 Flash Drive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>223.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>53.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3196</Row_ID>
+    <Order_ID>CA-2016-169026</Order_ID>
+    <Order_Date>08/08/2016</Order_Date>
+    <Ship_Date>13/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CM-12655</Customer_ID>
+    <Customer_Name>Corinna Mitchell</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-FA-10001883</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Alliance Super-Size Bands. Assorted Sizes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>23.34</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.23</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3312</Row_ID>
+    <Order_ID>CA-2016-162747</Order_ID>
+    <Order_Date>20/03/2016</Order_Date>
+    <Ship_Date>25/03/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AH-10030</Customer_ID>
+    <Customer_Name>Aaron Hawkins</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Gulfport</City>
+    <State>Mississippi</State>
+    <Postal_Code>39503</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003691</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Image Series Desk Accessories. Ebony</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>86.45</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>38.04</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3469</Row_ID>
+    <Order_ID>CA-2016-146143</Order_ID>
+    <Order_Date>14/12/2016</Order_Date>
+    <Ship_Date>19/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MC-17845</Customer_ID>
+    <Customer_Name>Michael Chen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002045</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Executive Impressions 14"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>133.38</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>58.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3516</Row_ID>
+    <Order_ID>CA-2016-168536</Order_ID>
+    <Order_Date>20/12/2016</Order_Date>
+    <Ship_Date>24/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20800</Customer_ID>
+    <Customer_Name>Stuart Calhoun</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002323</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>SanDisk Ultra 32 GB MicroSDHC Class 10 Memory Card</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>66.3</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.62</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3526</Row_ID>
+    <Order_ID>CA-2017-148922</Order_ID>
+    <Order_Date>12/10/2017</Order_Date>
+    <Ship_Date>15/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SU-20665</Customer_ID>
+    <Customer_Name>Stephanie Ulpright</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001838</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Razer Tiamat Over Ear 7.1 Surround Sound PC Gaming Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>599.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>257.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3527</Row_ID>
+    <Order_ID>CA-2017-148922</Order_ID>
+    <Order_Date>12/10/2017</Order_Date>
+    <Ship_Date>15/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SU-20665</Customer_ID>
+    <Customer_Name>Stephanie Ulpright</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000148</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Cyber Acoustics AC-202b Speech Recognition Stereo Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>38.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3528</Row_ID>
+    <Order_ID>CA-2017-148922</Order_ID>
+    <Order_Date>12/10/2017</Order_Date>
+    <Ship_Date>15/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SU-20665</Customer_ID>
+    <Customer_Name>Stephanie Ulpright</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003476</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Metallic Poly Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3579</Row_ID>
+    <Order_ID>CA-2016-104157</Order_ID>
+    <Order_Date>25/07/2016</Order_Date>
+    <Ship_Date>29/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MT-17815</Customer_ID>
+    <Customer_Name>Meg Tillman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000321</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Akro Stacking Bins</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.89</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3580</Row_ID>
+    <Order_ID>CA-2016-104157</Order_ID>
+    <Order_Date>25/07/2016</Order_Date>
+    <Ship_Date>29/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MT-17815</Customer_ID>
+    <Customer_Name>Meg Tillman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004665</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Advantus Motivational Note Cards</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>65.5</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>32.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3581</Row_ID>
+    <Order_ID>CA-2016-104157</Order_ID>
+    <Order_Date>25/07/2016</Order_Date>
+    <Ship_Date>29/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MT-17815</Customer_ID>
+    <Customer_Name>Meg Tillman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-TA-10004915</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Office Impressions End Table. 20-1/2"H x 24"W x 20"D</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2430.08</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>388.81</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3721</Row_ID>
+    <Order_ID>CA-2016-151155</Order_ID>
+    <Order_Date>20/12/2016</Order_Date>
+    <Ship_Date>24/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AB-10255</Customer_ID>
+    <Customer_Name>Alejandro Ballentine</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001918</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>C-Line Cubicle Keepers Polyproplyene Holder With Velcro Backings</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3722</Row_ID>
+    <Order_ID>CA-2016-151155</Order_ID>
+    <Order_Date>20/12/2016</Order_Date>
+    <Ship_Date>24/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AB-10255</Customer_ID>
+    <Customer_Name>Alejandro Ballentine</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003910</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>DXL Angle-View Binders with Locking Rings by Samsill</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>15.42</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4581</Row_ID>
+    <Order_ID>CA-2015-164427</Order_ID>
+    <Order_Date>31/07/2015</Order_Date>
+    <Ship_Date>31/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AR-10405</Customer_ID>
+    <Customer_Name>Allen Rosenblatt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Hattiesburg</City>
+    <State>Mississippi</State>
+    <Postal_Code>39401</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004469</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Microsoft Sculpt Comfort Mouse</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>239.7</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>105.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4612</Row_ID>
+    <Order_ID>CA-2016-109407</Order_ID>
+    <Order_Date>24/01/2016</Order_Date>
+    <Ship_Date>26/01/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HG-14965</Customer_ID>
+    <Customer_Name>Henry Goldwyn</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Gulfport</City>
+    <State>Mississippi</State>
+    <Postal_Code>39503</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000285</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>XtraLife ClearVue Slant-D Ring Binders by Cardinal</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>31.36</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5005</Row_ID>
+    <Order_ID>CA-2014-156006</Order_ID>
+    <Order_Date>30/04/2014</Order_Date>
+    <Ship_Date>30/04/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TM-21010</Customer_ID>
+    <Customer_Name>Tamara Manning</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002550</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell 4.7GB DVD-RW 3/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>47.79</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5557</Row_ID>
+    <Order_ID>CA-2015-125066</Order_ID>
+    <Order_Date>14/12/2015</Order_Date>
+    <Ship_Date>18/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KD-16495</Customer_ID>
+    <Customer_Name>Keith Dawkins</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003829</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Stackable Trays</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.16</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5558</Row_ID>
+    <Order_ID>CA-2015-125066</Order_ID>
+    <Order_Date>14/12/2015</Order_Date>
+    <Ship_Date>18/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KD-16495</Customer_ID>
+    <Customer_Name>Keith Dawkins</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003582</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston Electric Pencil Sharpener. Model 1818. Charcoal Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>56.3</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5949</Row_ID>
+    <Order_ID>CA-2017-161046</Order_ID>
+    <Order_Date>03/05/2017</Order_Date>
+    <Ship_Date>03/05/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Southaven</City>
+    <State>Mississippi</State>
+    <Postal_Code>38671</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003862</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Laser &amp; Ink Jet Business Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>42.68</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5950</Row_ID>
+    <Order_ID>CA-2017-161046</Order_ID>
+    <Order_Date>03/05/2017</Order_Date>
+    <Ship_Date>03/05/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Southaven</City>
+    <State>Mississippi</State>
+    <Postal_Code>38671</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004571</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech G700s Rechargeable Gaming Mouse</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>299.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>125.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5951</Row_ID>
+    <Order_ID>CA-2017-161046</Order_ID>
+    <Order_Date>03/05/2017</Order_Date>
+    <Ship_Date>03/05/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Southaven</City>
+    <State>Mississippi</State>
+    <Postal_Code>38671</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10000891</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Kensington 7 Outlet MasterPiece HOMEOFFICE Power Control Center</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>262.24</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>78.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5952</Row_ID>
+    <Order_ID>CA-2017-161046</Order_ID>
+    <Order_Date>03/05/2017</Order_Date>
+    <Ship_Date>03/05/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Southaven</City>
+    <State>Mississippi</State>
+    <Postal_Code>38671</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002026</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Recycled Linen-Style Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>234.36</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>112.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5985</Row_ID>
+    <Order_ID>CA-2016-163776</Order_ID>
+    <Order_Date>19/07/2016</Order_Date>
+    <Ship_Date>25/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JS-16030</Customer_ID>
+    <Customer_Name>Joy Smith</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hattiesburg</City>
+    <State>Mississippi</State>
+    <Postal_Code>39401</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001185</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Advantus Employee of the Month Certificate Frame. 11 x 13-1/2</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>185.58</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>76.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5986</Row_ID>
+    <Order_ID>CA-2016-163776</Order_ID>
+    <Order_Date>19/07/2016</Order_Date>
+    <Ship_Date>25/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JS-16030</Customer_ID>
+    <Customer_Name>Joy Smith</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hattiesburg</City>
+    <State>Mississippi</State>
+    <Postal_Code>39401</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003007</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Premium Transparent Presentation Covers. No Pattern/Clear. 8 1/2" x 11"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>77.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>35.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5987</Row_ID>
+    <Order_ID>CA-2016-163776</Order_ID>
+    <Order_Date>19/07/2016</Order_Date>
+    <Ship_Date>25/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JS-16030</Customer_ID>
+    <Customer_Name>Joy Smith</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hattiesburg</City>
+    <State>Mississippi</State>
+    <Postal_Code>39401</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002485</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Rogers Deluxe File Chest</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>87.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5988</Row_ID>
+    <Order_ID>CA-2016-163776</Order_ID>
+    <Order_Date>19/07/2016</Order_Date>
+    <Ship_Date>25/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JS-16030</Customer_ID>
+    <Customer_Name>Joy Smith</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hattiesburg</City>
+    <State>Mississippi</State>
+    <Postal_Code>39401</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001033</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1893</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>245.94</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>120.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5989</Row_ID>
+    <Order_ID>CA-2016-163776</Order_ID>
+    <Order_Date>19/07/2016</Order_Date>
+    <Ship_Date>25/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JS-16030</Customer_ID>
+    <Customer_Name>Joy Smith</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hattiesburg</City>
+    <State>Mississippi</State>
+    <Postal_Code>39401</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000404</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Printable Repositionable Plastic Tabs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.6</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.04</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5990</Row_ID>
+    <Order_ID>CA-2016-163776</Order_ID>
+    <Order_Date>19/07/2016</Order_Date>
+    <Ship_Date>25/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JS-16030</Customer_ID>
+    <Customer_Name>Joy Smith</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hattiesburg</City>
+    <State>Mississippi</State>
+    <Postal_Code>39401</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-BO-10003546</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Hon 4-Shelf Metal Bookcases</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>504.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>126.23</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7428</Row_ID>
+    <Order_ID>US-2014-164763</Order_ID>
+    <Order_Date>17/03/2014</Order_Date>
+    <Ship_Date>21/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MH-17440</Customer_ID>
+    <Customer_Name>Mark Haberlin</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000605</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco Pressboard Covers with Storage Hooks. 9 1/2" x 11". Executive Red</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>11.43</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.37</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7429</Row_ID>
+    <Order_ID>US-2014-164763</Order_ID>
+    <Order_Date>17/03/2014</Order_Date>
+    <Ship_Date>21/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MH-17440</Customer_ID>
+    <Customer_Name>Mark Haberlin</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000309</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Twin Loop Wire Binding Elements. 9/16" Spine. Black</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>30.44</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.92</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7430</Row_ID>
+    <Order_ID>US-2014-164763</Order_ID>
+    <Order_Date>17/03/2014</Order_Date>
+    <Ship_Date>21/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MH-17440</Customer_ID>
+    <Customer_Name>Mark Haberlin</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003349</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1957</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>12.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7431</Row_ID>
+    <Order_ID>US-2014-164763</Order_ID>
+    <Order_Date>17/03/2014</Order_Date>
+    <Ship_Date>21/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MH-17440</Customer_ID>
+    <Customer_Name>Mark Haberlin</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003063</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>EcoTones Memo Sheets</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>16</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7432</Row_ID>
+    <Order_ID>US-2014-164763</Order_ID>
+    <Order_Date>17/03/2014</Order_Date>
+    <Ship_Date>21/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MH-17440</Customer_ID>
+    <Customer_Name>Mark Haberlin</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10003971</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 6 Outlet Metallic Surge Strip</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>32.67</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7855</Row_ID>
+    <Order_ID>CA-2017-135587</Order_ID>
+    <Order_Date>12/07/2017</Order_Date>
+    <Ship_Date>12/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BH-11710</Customer_ID>
+    <Customer_Name>Brosina Hoffman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hattiesburg</City>
+    <State>Mississippi</State>
+    <Postal_Code>39401</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10004540</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Eureka The Boss Lite 10-Amp Upright Vacuum. Blue</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>320.64</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>89.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7856</Row_ID>
+    <Order_ID>CA-2017-135587</Order_ID>
+    <Order_Date>12/07/2017</Order_Date>
+    <Ship_Date>12/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BH-11710</Customer_ID>
+    <Customer_Name>Brosina Hoffman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hattiesburg</City>
+    <State>Mississippi</State>
+    <Postal_Code>39401</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001266</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Micro Travel Drive 8 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>52</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7978</Row_ID>
+    <Order_ID>CA-2014-166051</Order_ID>
+    <Order_Date>31/05/2014</Order_Date>
+    <Ship_Date>31/05/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-15625</Customer_ID>
+    <Customer_Name>Jim Karlsson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002680</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Samsung Galaxy Note 3</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>659.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>197.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7979</Row_ID>
+    <Order_ID>CA-2014-166051</Order_ID>
+    <Order_Date>31/05/2014</Order_Date>
+    <Ship_Date>31/05/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-15625</Customer_ID>
+    <Customer_Name>Jim Karlsson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002538</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Grandstream GXP1160 VoIP phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>113.73</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>32.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8172</Row_ID>
+    <Order_ID>CA-2016-146150</Order_ID>
+    <Order_Date>14/02/2016</Order_Date>
+    <Ship_Date>19/02/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>FM-14380</Customer_ID>
+    <Customer_Name>Fred McMath</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002240</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Panasonic KP-150 Electric Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>264.18</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>68.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9169</Row_ID>
+    <Order_ID>CA-2016-140571</Order_ID>
+    <Order_Date>15/03/2016</Order_Date>
+    <Ship_Date>19/03/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SJ-20125</Customer_ID>
+    <Customer_Name>Sanjit Jacobs</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001954</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1964</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>319.76</Sales>
+    <Quantity>14</Quantity>
+    <Discount>0</Discount>
+    <Profit>147.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9170</Row_ID>
+    <Order_ID>CA-2016-140571</Order_ID>
+    <Order_Date>15/03/2016</Order_Date>
+    <Ship_Date>19/03/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SJ-20125</Customer_ID>
+    <Customer_Name>Sanjit Jacobs</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001954</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1964</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.01</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9612</Row_ID>
+    <Order_ID>CA-2017-144365</Order_ID>
+    <Order_Date>24/10/2017</Order_Date>
+    <Ship_Date>30/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CS-11950</Customer_ID>
+    <Customer_Name>Carlos Soltero</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Jackson</City>
+    <State>Mississippi</State>
+    <Postal_Code>39212</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-FA-10000735</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Staples</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.68</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.26</Profit>
+    </Record>
+  </SalesData>

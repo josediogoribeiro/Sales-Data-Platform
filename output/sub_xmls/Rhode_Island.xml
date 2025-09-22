@@ -1,0 +1,1402 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>396</Row_ID>
+    <Order_ID>CA-2017-165603</Order_ID>
+    <Order_Date>17/10/2017</Order_Date>
+    <Ship_Date>19/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SS-20140</Customer_ID>
+    <Customer_Name>Saphhira Shifley</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Warwick</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2886</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000798</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>2300 Heavy-Duty Transfer File Systems by Perma</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>49.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>397</Row_ID>
+    <Order_ID>CA-2017-165603</Order_ID>
+    <Order_Date>17/10/2017</Order_Date>
+    <Ship_Date>19/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SS-20140</Customer_ID>
+    <Customer_Name>Saphhira Shifley</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Warwick</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2886</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002552</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1958</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1286</Row_ID>
+    <Order_ID>CA-2016-119445</Order_ID>
+    <Order_Date>26/06/2016</Order_Date>
+    <Ship_Date>26/06/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GM-14500</Customer_ID>
+    <Customer_Name>Gene McClure</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000617</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Woodgrain Magazine Files by Perma</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.04</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1440</Row_ID>
+    <Order_ID>CA-2017-122735</Order_ID>
+    <Order_Date>04/12/2017</Order_Date>
+    <Ship_Date>04/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BD-11320</Customer_ID>
+    <Customer_Name>Bill Donatelli</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004364</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Storex Dura Pro Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.7</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.37</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1441</Row_ID>
+    <Order_ID>CA-2017-122735</Order_ID>
+    <Order_Date>04/12/2017</Order_Date>
+    <Ship_Date>04/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BD-11320</Customer_ID>
+    <Customer_Name>Bill Donatelli</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001712</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1948</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>39.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2021</Row_ID>
+    <Order_ID>CA-2016-168354</Order_ID>
+    <Order_Date>19/09/2016</Order_Date>
+    <Ship_Date>21/09/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RH-19510</Customer_ID>
+    <Customer_Name>Rick Huthwaite</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001490</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Hot File 7-Pocket. Floor Stand</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1606.23</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>481.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2022</Row_ID>
+    <Order_ID>CA-2016-168354</Order_ID>
+    <Order_Date>19/09/2016</Order_Date>
+    <Ship_Date>21/09/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RH-19510</Customer_ID>
+    <Customer_Name>Rick Huthwaite</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002377</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Adams Telephone Message Book W/Dividers/Space For Phone Numbers. 5 1/4"X8 1/2". 200/Messages</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.04</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2023</Row_ID>
+    <Order_ID>CA-2016-168354</Order_ID>
+    <Order_Date>19/09/2016</Order_Date>
+    <Ship_Date>21/09/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RH-19510</Customer_ID>
+    <Customer_Name>Rick Huthwaite</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004826</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>JM Magazine Binder</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>49.53</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2024</Row_ID>
+    <Order_ID>CA-2016-168354</Order_ID>
+    <Order_Date>19/09/2016</Order_Date>
+    <Ship_Date>21/09/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RH-19510</Customer_ID>
+    <Customer_Name>Rick Huthwaite</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004675</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Lifetime Advantage Folding Chairs. 4/Carton</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>872.32</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>244.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2371</Row_ID>
+    <Order_ID>CA-2017-155152</Order_ID>
+    <Order_Date>07/07/2017</Order_Date>
+    <Ship_Date>07/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MP-17965</Customer_ID>
+    <Customer_Name>Michael Paige</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Warwick</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2886</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004353</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Hypercom P1300 Pinpad</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>252</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>93.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3102</Row_ID>
+    <Order_ID>CA-2017-119578</Order_ID>
+    <Order_Date>22/12/2017</Order_Date>
+    <Ship_Date>27/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JG-15310</Customer_ID>
+    <Customer_Name>Jason Gross</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-SU-10003505</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Premier Electric Letter Opener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>695.16</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>34.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3103</Row_ID>
+    <Order_ID>CA-2017-119578</Order_ID>
+    <Order_Date>22/12/2017</Order_Date>
+    <Ship_Date>27/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JG-15310</Customer_ID>
+    <Customer_Name>Jason Gross</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-BO-10003660</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Bush Cubix Collection Bookcases. Fully Assembled</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>220.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>50.83</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3990</Row_ID>
+    <Order_ID>CA-2014-122588</Order_ID>
+    <Order_Date>25/11/2014</Order_Date>
+    <Ship_Date>27/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AR-10540</Customer_ID>
+    <Customer_Name>Andy Reiter</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Woonsocket</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2895</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001095</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Black Cherry Wood-Tone Poster Frame</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>52.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>20.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4204</Row_ID>
+    <Order_ID>CA-2014-145387</Order_ID>
+    <Order_Date>31/10/2014</Order_Date>
+    <Ship_Date>31/10/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AM-10705</Customer_ID>
+    <Customer_Name>Anne McFarland</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001683</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Lumber Crayons</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>49.25</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4205</Row_ID>
+    <Order_ID>CA-2014-145387</Order_ID>
+    <Order_Date>31/10/2014</Order_Date>
+    <Ship_Date>31/10/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AM-10705</Customer_ID>
+    <Customer_Name>Anne McFarland</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002195</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>RSVP Cards &amp; Envelopes. Blank White. 8-1/2" X 11". 24 Cards/25 Envelopes/Set</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.16</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4206</Row_ID>
+    <Order_ID>CA-2014-145387</Order_ID>
+    <Order_Date>31/10/2014</Order_Date>
+    <Ship_Date>31/10/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AM-10705</Customer_ID>
+    <Customer_Name>Anne McFarland</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002364</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Expressions Wood Desk Accessories. Oak</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4207</Row_ID>
+    <Order_ID>CA-2014-145387</Order_ID>
+    <Order_Date>31/10/2014</Order_Date>
+    <Ship_Date>31/10/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AM-10705</Customer_ID>
+    <Customer_Name>Anne McFarland</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004001</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Recycled VeloBinder Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.08</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4208</Row_ID>
+    <Order_ID>CA-2014-145387</Order_ID>
+    <Order_Date>31/10/2014</Order_Date>
+    <Ship_Date>31/10/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AM-10705</Customer_ID>
+    <Customer_Name>Anne McFarland</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000023</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Wave Desk Accessories</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.67</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4209</Row_ID>
+    <Order_ID>CA-2014-145387</Order_ID>
+    <Order_Date>31/10/2014</Order_Date>
+    <Ship_Date>31/10/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AM-10705</Customer_ID>
+    <Customer_Name>Anne McFarland</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-CH-10002320</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Pagoda Stacking Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1604.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>481.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4210</Row_ID>
+    <Order_ID>CA-2014-145387</Order_ID>
+    <Order_Date>31/10/2014</Order_Date>
+    <Ship_Date>31/10/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AM-10705</Customer_ID>
+    <Customer_Name>Anne McFarland</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-TA-10003238</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Chromcraft Bull-Nose Wood 48" x 96" Rectangular Conference Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>385.69</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.3</Discount>
+    <Profit>-60.61</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4361</Row_ID>
+    <Order_ID>CA-2016-127642</Order_ID>
+    <Order_Date>21/05/2016</Order_Date>
+    <Ship_Date>23/05/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CP-12340</Customer_ID>
+    <Customer_Name>Christine Phan</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Warwick</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2886</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000565</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Easy-staple paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>111.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>54.86</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4540</Row_ID>
+    <Order_ID>CA-2015-104129</Order_ID>
+    <Order_Date>27/02/2015</Order_Date>
+    <Ship_Date>27/02/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ES-14080</Customer_ID>
+    <Customer_Name>Erin Smith</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003800</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>i.Sound Portable Power - 8000 mAh</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>105.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.06</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4541</Row_ID>
+    <Order_ID>CA-2015-104129</Order_ID>
+    <Order_Date>27/02/2015</Order_Date>
+    <Ship_Date>27/02/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ES-14080</Customer_ID>
+    <Customer_Name>Erin Smith</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-TA-10004152</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Barricks 18" x 48" Non-Folding Utility Table with Bottom Storage Shelf</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>493.92</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.3</Discount>
+    <Profit>-28.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4967</Row_ID>
+    <Order_ID>CA-2015-122406</Order_ID>
+    <Order_Date>08/02/2015</Order_Date>
+    <Ship_Date>08/05/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BE-11455</Customer_ID>
+    <Customer_Name>Brad Eason</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001527</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics MX500i Earset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>128.85</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4968</Row_ID>
+    <Order_ID>CA-2015-122406</Order_ID>
+    <Order_Date>08/02/2015</Order_Date>
+    <Ship_Date>08/05/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BE-11455</Customer_ID>
+    <Customer_Name>Brad Eason</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001307</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Important Message Pads. 50 4-1/4 x 5-1/2 Forms per Pad</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.4</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4969</Row_ID>
+    <Order_ID>CA-2015-122406</Order_ID>
+    <Order_Date>08/02/2015</Order_Date>
+    <Ship_Date>08/05/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BE-11455</Customer_ID>
+    <Customer_Name>Brad Eason</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004571</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech G700s Rechargeable Gaming Mouse</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>199.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>83.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4970</Row_ID>
+    <Order_ID>CA-2015-122406</Order_ID>
+    <Order_Date>08/02/2015</Order_Date>
+    <Ship_Date>08/05/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BE-11455</Customer_ID>
+    <Customer_Name>Brad Eason</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001973</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Office Star Flex Back Scooter Chair with White Frame</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>110.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.54</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5093</Row_ID>
+    <Order_ID>CA-2015-119102</Order_ID>
+    <Order_Date>23/05/2015</Order_Date>
+    <Ship_Date>27/05/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16690</Customer_ID>
+    <Customer_Name>Kristen Hastings</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Woonsocket</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2895</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004507</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Advantus Rolling Storage Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>51.45</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5182</Row_ID>
+    <Order_ID>CA-2017-108749</Order_ID>
+    <Order_Date>09/12/2017</Order_Date>
+    <Ship_Date>09/12/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>DJ-13510</Customer_ID>
+    <Customer_Name>Don Jones</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Woonsocket</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2895</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003797</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 209</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.36</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5183</Row_ID>
+    <Order_ID>CA-2017-108749</Order_ID>
+    <Order_Date>09/12/2017</Order_Date>
+    <Ship_Date>09/12/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>DJ-13510</Customer_ID>
+    <Customer_Name>Don Jones</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Woonsocket</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2895</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003707</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Aluminum Screw Posts</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.78</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5888</Row_ID>
+    <Order_ID>CA-2017-151596</Order_ID>
+    <Order_Date>10/08/2017</Order_Date>
+    <Ship_Date>10/11/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>BP-11050</Customer_ID>
+    <Customer_Name>Barry Pond</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001837</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>SAFCO Mobile Desk Side File. Wire Frame</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>42.76</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6024</Row_ID>
+    <Order_ID>US-2017-128832</Order_ID>
+    <Order_Date>24/04/2017</Order_Date>
+    <Ship_Date>27/04/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>LS-16945</Customer_ID>
+    <Customer_Name>Linda Southworth</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004855</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>V7 USB Numeric Keypad</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>69.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.9</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6468</Row_ID>
+    <Order_ID>CA-2016-163804</Order_ID>
+    <Order_Date>12/02/2016</Order_Date>
+    <Ship_Date>12/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13270</Customer_ID>
+    <Customer_Name>Deborah Brumfield</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000142</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Deluxe Rollaway Locking File with Drawer</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2079.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>582.23</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6469</Row_ID>
+    <Order_ID>CA-2016-163804</Order_ID>
+    <Order_Date>12/02/2016</Order_Date>
+    <Ship_Date>12/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13270</Customer_ID>
+    <Customer_Name>Deborah Brumfield</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000441</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>VTech DS6151</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>629.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>176.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6470</Row_ID>
+    <Order_ID>CA-2016-163804</Order_ID>
+    <Order_Date>12/02/2016</Order_Date>
+    <Ship_Date>12/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13270</Customer_ID>
+    <Customer_Name>Deborah Brumfield</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004864</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon 500 Class Desk Accessories</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>72.42</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.9</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6528</Row_ID>
+    <Order_ID>CA-2016-157791</Order_ID>
+    <Order_Date>23/12/2016</Order_Date>
+    <Ship_Date>28/12/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CA-11965</Customer_ID>
+    <Customer_Name>Carol Adams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Warwick</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2886</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-CO-10002095</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Hewlett Packard 610 Color Digital Copier / Printer</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1999.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>899.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7166</Row_ID>
+    <Order_ID>CA-2016-158610</Order_ID>
+    <Order_Date>19/09/2016</Order_Date>
+    <Ship_Date>22/09/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CK-12595</Customer_ID>
+    <Customer_Name>Clytie Kelty</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000604</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Home/Office Personal File Carts</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>69.52</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7604</Row_ID>
+    <Order_ID>CA-2016-152520</Order_ID>
+    <Order_Date>07/08/2016</Order_Date>
+    <Ship_Date>07/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TH-21115</Customer_ID>
+    <Customer_Name>Thea Hudgings</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000289</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 213</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7666</Row_ID>
+    <Order_ID>US-2016-140158</Order_ID>
+    <Order_Date>10/04/2016</Order_Date>
+    <Ship_Date>10/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DR-12940</Customer_ID>
+    <Customer_Name>Daniel Raglin</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000977</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Plastic Spiral Binding Combs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>30.4</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7667</Row_ID>
+    <Order_ID>US-2016-140158</Order_ID>
+    <Order_Date>10/04/2016</Order_Date>
+    <Ship_Date>10/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DR-12940</Customer_ID>
+    <Customer_Name>Daniel Raglin</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-CO-10001449</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Hewlett Packard LaserJet 3310 Copier</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5399.91</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>2591.96</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7668</Row_ID>
+    <Order_ID>US-2016-140158</Order_ID>
+    <Order_Date>10/04/2016</Order_Date>
+    <Ship_Date>10/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DR-12940</Customer_ID>
+    <Customer_Name>Daniel Raglin</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000136</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Letter Size File</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>119.1</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>34.54</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7678</Row_ID>
+    <Order_ID>CA-2014-133592</Order_ID>
+    <Order_Date>31/12/2014</Order_Date>
+    <Ship_Date>01/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16375</Customer_ID>
+    <Customer_Name>Katherine Murray</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003228</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1917</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>195.64</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>91.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7679</Row_ID>
+    <Order_ID>CA-2014-133592</Order_ID>
+    <Order_Date>31/12/2014</Order_Date>
+    <Ship_Date>01/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16375</Customer_ID>
+    <Customer_Name>Katherine Murray</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002586</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1970</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.02</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7680</Row_ID>
+    <Order_ID>CA-2014-133592</Order_ID>
+    <Order_Date>31/12/2014</Order_Date>
+    <Ship_Date>01/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16375</Customer_ID>
+    <Customer_Name>Katherine Murray</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002049</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Plantronics Savi W720 Multi-Device Wireless Headset System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1687.8</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>742.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7681</Row_ID>
+    <Order_ID>CA-2014-133592</Order_ID>
+    <Order_Date>31/12/2014</Order_Date>
+    <Ship_Date>01/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16375</Customer_ID>
+    <Customer_Name>Katherine Murray</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-BO-10000362</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Sauder Inglewood Library Bookcases</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>341.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>78.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7682</Row_ID>
+    <Order_ID>CA-2014-133592</Order_ID>
+    <Order_Date>31/12/2014</Order_Date>
+    <Ship_Date>01/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16375</Customer_ID>
+    <Customer_Name>Katherine Murray</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004218</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Fabric Manager's Chair. Dark Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>605.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>151.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7821</Row_ID>
+    <Order_ID>CA-2017-152436</Order_ID>
+    <Order_Date>12/08/2017</Order_Date>
+    <Ship_Date>12/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CW-11905</Customer_ID>
+    <Customer_Name>Carl Weiss</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000036</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Recycled Data-Pak for Archival Bound Computer Printouts. 12-1/2 x 12-1/2 x 16</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>592.74</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>160.04</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8446</Row_ID>
+    <Order_ID>CA-2017-125451</Order_ID>
+    <Order_Date>23/10/2017</Order_Date>
+    <Ship_Date>24/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10075</Customer_ID>
+    <Customer_Name>Adam Hart</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-TA-10001039</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>KI Adjustable-Height Table</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>240.74</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.3</Discount>
+    <Profit>-13.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8447</Row_ID>
+    <Order_ID>CA-2017-125451</Order_ID>
+    <Order_Date>23/10/2017</Order_Date>
+    <Ship_Date>24/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10075</Customer_ID>
+    <Customer_Name>Adam Hart</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004963</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon 400 Class Desk Accessories. Black Carbon</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>35</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8448</Row_ID>
+    <Order_ID>CA-2017-125451</Order_ID>
+    <Order_Date>23/10/2017</Order_Date>
+    <Ship_Date>24/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10075</Customer_ID>
+    <Customer_Name>Adam Hart</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000277</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Deflect-o DuraMat Antistatic Studded Beveled Mat for Medium Pile Carpeting</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>210.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>50.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8449</Row_ID>
+    <Order_ID>CA-2017-125451</Order_ID>
+    <Order_Date>23/10/2017</Order_Date>
+    <Ship_Date>24/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10075</Customer_ID>
+    <Customer_Name>Adam Hart</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-TA-10004915</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Office Impressions End Table. 20-1/2"H x 24"W x 20"D</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>637.9</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.3</Discount>
+    <Profit>-127.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8450</Row_ID>
+    <Order_ID>CA-2017-125451</Order_ID>
+    <Order_Date>23/10/2017</Order_Date>
+    <Ship_Date>24/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10075</Customer_ID>
+    <Customer_Name>Adam Hart</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003724</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Wirebound Message Book. 4 per Page</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>43.44</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8451</Row_ID>
+    <Order_ID>CA-2017-125451</Order_ID>
+    <Order_Date>23/10/2017</Order_Date>
+    <Ship_Date>24/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10075</Customer_ID>
+    <Customer_Name>Adam Hart</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002906</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Hoover Replacement Belt for Commercial Guardsman Heavy-Duty Upright Vacuum</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2.22</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9539</Row_ID>
+    <Order_ID>US-2017-169488</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>09/09/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AA-10375</Customer_ID>
+    <Customer_Name>Allen Armold</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002659</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Avoid Verbal Orders Carbonless Minifold Book</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9540</Row_ID>
+    <Order_ID>US-2017-169488</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>09/09/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AA-10375</Customer_ID>
+    <Customer_Name>Allen Armold</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Providence</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2908</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000157</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 191</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>39.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9937</Row_ID>
+    <Order_ID>CA-2017-132955</Order_ID>
+    <Order_Date>24/06/2017</Order_Date>
+    <Ship_Date>28/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20575</Customer_ID>
+    <Customer_Name>Sonia Cooley</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Cranston</City>
+    <State>Rhode Island</State>
+    <Postal_Code>2920</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002735</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Prestige Therm-A-Bind Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>102.93</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>48.38</Profit>
+    </Record>
+  </SalesData>

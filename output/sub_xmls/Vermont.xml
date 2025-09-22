@@ -1,0 +1,277 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>2235</Row_ID>
+    <Order_ID>CA-2017-104066</Order_ID>
+    <Order_Date>12/05/2017</Order_Date>
+    <Ship_Date>12/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>QJ-19255</Customer_ID>
+    <Customer_Name>Quincy Jones</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001013</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech ClearChat Comfort/USB Headset H390</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>205.03</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>67.66</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5275</Row_ID>
+    <Order_ID>CA-2015-162887</Order_ID>
+    <Order_Date>11/07/2015</Order_Date>
+    <Ship_Date>11/09/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SV-20785</Customer_ID>
+    <Customer_Name>Stewart Visinsky</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000595</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Safco Contoured Stacking Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>715.2</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>178.8</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8799</Row_ID>
+    <Order_ID>US-2016-150140</Order_ID>
+    <Order_Date>04/06/2016</Order_Date>
+    <Ship_Date>04/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>VM-21685</Customer_ID>
+    <Customer_Name>Valerie Mitchum</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002555</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Nortel Meridian M5316 Digital phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1294.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>336.64</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9147</Row_ID>
+    <Order_ID>US-2016-165505</Order_ID>
+    <Order_Date>23/01/2016</Order_Date>
+    <Ship_Date>27/01/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002926</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech Wireless Marathon Mouse M705</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>99.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>42.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9148</Row_ID>
+    <Order_ID>US-2016-165505</Order_ID>
+    <Order_Date>23/01/2016</Order_Date>
+    <Ship_Date>27/01/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003477</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>4009 Highlighters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.04</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9149</Row_ID>
+    <Order_ID>US-2016-165505</Order_ID>
+    <Order_Date>23/01/2016</Order_Date>
+    <Ship_Date>27/01/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001526</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Iceberg Mobile Mega Data/Printer Cart</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1564.29</Sales>
+    <Quantity>13</Quantity>
+    <Discount>0</Discount>
+    <Profit>406.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9387</Row_ID>
+    <Order_ID>US-2017-127292</Order_ID>
+    <Order_Date>19/01/2017</Order_Date>
+    <Ship_Date>23/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RM-19375</Customer_ID>
+    <Customer_Name>Raymond Messe</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000157</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 191</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>79.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>37.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9388</Row_ID>
+    <Order_ID>US-2017-127292</Order_ID>
+    <Order_Date>19/01/2017</Order_Date>
+    <Ship_Date>23/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RM-19375</Customer_ID>
+    <Customer_Name>Raymond Messe</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001970</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1881</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.28</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9389</Row_ID>
+    <Order_ID>US-2017-127292</Order_ID>
+    <Order_Date>19/01/2017</Order_Date>
+    <Ship_Date>23/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RM-19375</Customer_ID>
+    <Customer_Name>Raymond Messe</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AP-10000828</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Avanti 4.4 Cu. Ft. Refrigerator</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>542.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>152.02</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9390</Row_ID>
+    <Order_ID>US-2017-127292</Order_ID>
+    <Order_Date>19/01/2017</Order_Date>
+    <Ship_Date>23/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RM-19375</Customer_ID>
+    <Customer_Name>Raymond Messe</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-EN-10001509</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Poly String Tie Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2.04</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.96</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9742</Row_ID>
+    <Order_ID>CA-2015-117086</Order_ID>
+    <Order_Date>11/08/2015</Order_Date>
+    <Ship_Date>11/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>QJ-19255</Customer_ID>
+    <Customer_Name>Quincy Jones</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Burlington</City>
+    <State>Vermont</State>
+    <Postal_Code>5408</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-BO-10004834</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Riverside Palais Royal Lawyers Bookcase. Royale Cherry Finish</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4404.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>1013.13</Profit>
+    </Record>
+  </SalesData>

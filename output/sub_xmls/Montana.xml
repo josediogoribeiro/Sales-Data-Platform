@@ -1,0 +1,377 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>516</Row_ID>
+    <Order_ID>CA-2017-127432</Order_ID>
+    <Order_Date>22/01/2017</Order_Date>
+    <Ship_Date>27/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AD-10180</Customer_ID>
+    <Customer_Name>Alan Dominguez</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Great Falls</City>
+    <State>Montana</State>
+    <Postal_Code>59405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-CO-10003236</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Canon Image Class D660 Copier</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2999.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>1379.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>517</Row_ID>
+    <Order_ID>CA-2017-127432</Order_ID>
+    <Order_Date>22/01/2017</Order_Date>
+    <Ship_Date>27/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AD-10180</Customer_ID>
+    <Customer_Name>Alan Dominguez</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Great Falls</City>
+    <State>Montana</State>
+    <Postal_Code>59405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004507</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Advantus Rolling Storage Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>51.45</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>518</Row_ID>
+    <Order_ID>CA-2017-127432</Order_ID>
+    <Order_Date>22/01/2017</Order_Date>
+    <Ship_Date>27/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AD-10180</Customer_ID>
+    <Customer_Name>Alan Dominguez</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Great Falls</City>
+    <State>Montana</State>
+    <Postal_Code>59405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001667</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Great White Multi-Use Recycled Paper (20Lb. and 84 Bright)</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>519</Row_ID>
+    <Order_ID>CA-2017-127432</Order_ID>
+    <Order_Date>22/01/2017</Order_Date>
+    <Ship_Date>27/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AD-10180</Customer_ID>
+    <Customer_Name>Alan Dominguez</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Great Falls</City>
+    <State>Montana</State>
+    <Postal_Code>59405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004459</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Tennsco Single-Tier Lockers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1126.02</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>56.3</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1896</Row_ID>
+    <Order_ID>CA-2015-109197</Order_ID>
+    <Order_Date>31/12/2015</Order_Date>
+    <Ship_Date>01/04/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JO-15280</Customer_ID>
+    <Customer_Name>Jas O'Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Missoula</City>
+    <State>Montana</State>
+    <Postal_Code>59801</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004632</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Hi-Tech Manual Binding System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>487.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>152.5</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2037</Row_ID>
+    <Order_ID>CA-2015-119214</Order_ID>
+    <Order_Date>23/01/2015</Order_Date>
+    <Ship_Date>27/01/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CW-11905</Customer_ID>
+    <Customer_Name>Carl Weiss</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Bozeman</City>
+    <State>Montana</State>
+    <Postal_Code>59715</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002893</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Wirebound Service Call Books. 5 1/2" x 4"</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>29.04</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2038</Row_ID>
+    <Order_ID>CA-2015-119214</Order_ID>
+    <Order_Date>23/01/2015</Order_Date>
+    <Ship_Date>27/01/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CW-11905</Customer_ID>
+    <Customer_Name>Carl Weiss</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Bozeman</City>
+    <State>Montana</State>
+    <Postal_Code>59715</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003077</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 500</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>14.62</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3028</Row_ID>
+    <Order_ID>CA-2014-106719</Order_ID>
+    <Order_Date>24/08/2014</Order_Date>
+    <Ship_Date>24/08/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>RB-19645</Customer_ID>
+    <Customer_Name>Robert Barroso</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Billings</City>
+    <State>Montana</State>
+    <Postal_Code>59102</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002799</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>SlimView Poly Binder. 3/8"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.29</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>2.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5152</Row_ID>
+    <Order_ID>CA-2017-169929</Order_ID>
+    <Order_Date>25/09/2017</Order_Date>
+    <Ship_Date>28/09/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>LS-17200</Customer_ID>
+    <Customer_Name>Luke Schmidt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Helena</City>
+    <State>Montana</State>
+    <Postal_Code>59601</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002352</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Iris Project Case</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>39.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.37</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5589</Row_ID>
+    <Order_ID>CA-2014-168158</Order_ID>
+    <Order_Date>19/07/2014</Order_Date>
+    <Ship_Date>24/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Great Falls</City>
+    <State>Montana</State>
+    <Postal_Code>59405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001759</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco Pressboard Covers with Storage Hooks. 14 7/8" x 11". Dark Blue</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.1</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>2.21</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7275</Row_ID>
+    <Order_ID>CA-2015-144519</Order_ID>
+    <Order_Date>13/11/2015</Order_Date>
+    <Ship_Date>17/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AW-10930</Customer_ID>
+    <Customer_Name>Arthur Wiediger</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Helena</City>
+    <State>Montana</State>
+    <Postal_Code>59601</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004908</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Panasonic KX TS3282W Corded phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>339.96</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>42.5</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7276</Row_ID>
+    <Order_ID>CA-2015-144519</Order_ID>
+    <Order_Date>13/11/2015</Order_Date>
+    <Ship_Date>17/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AW-10930</Customer_ID>
+    <Customer_Name>Arthur Wiediger</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Helena</City>
+    <State>Montana</State>
+    <Postal_Code>59601</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000794</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Stackable Tray. Side-Load. Legal. Smoke</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>63.98</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8358</Row_ID>
+    <Order_ID>CA-2014-110555</Order_ID>
+    <Order_Date>04/11/2014</Order_Date>
+    <Ship_Date>04/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MM-18055</Customer_ID>
+    <Customer_Name>Michelle Moray</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Great Falls</City>
+    <State>Montana</State>
+    <Postal_Code>59405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000876</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Eldon Simplefile Box Office</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>87.08</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>24.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8359</Row_ID>
+    <Order_ID>CA-2014-110555</Order_ID>
+    <Order_Date>04/11/2014</Order_Date>
+    <Ship_Date>04/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MM-18055</Customer_ID>
+    <Customer_Name>Michelle Moray</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Great Falls</City>
+    <State>Montana</State>
+    <Postal_Code>59405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000586</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>AT&amp;T SB67148 SynJ</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>105.58</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>9.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8360</Row_ID>
+    <Order_ID>CA-2014-110555</Order_ID>
+    <Order_Date>04/11/2014</Order_Date>
+    <Ship_Date>04/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MM-18055</Customer_ID>
+    <Customer_Name>Michelle Moray</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Great Falls</City>
+    <State>Montana</State>
+    <Postal_Code>59405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003399</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Mini Travel Drive 64 GB USB 2.0 Flash Drive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>217.44</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>91.32</Profit>
+    </Record>
+  </SalesData>

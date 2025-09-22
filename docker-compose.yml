@@ -1,0 +1,89 @@
+version: "3.8"
+
+services:
+  grpc-sales-server:
+    build: .
+    container_name: grpc-sales-server
+    ports:
+      - "50051:50051"
+    volumes:
+      - sales-data:/app/output
+    environment:
+      - RUNNING_IN_DOCKER=true
+      - GRPC_SERVER_PORT=50051
+      - MAX_WORKERS=10
+      - MEDIA_PATH=/app/output/sales.xml
+      - DBNAME=mydatabase
+      - DBUSERNAME=myuser
+      - DBPASSWORD=mypassword
+      - DBHOST=db
+      - DBPORT=5432
+    depends_on:
+      - db
+
+
+  rest-api:
+    build: ./rest_api_server
+    container_name: rest_api_server
+    ports:
+      - "8000:8000"
+    environment:
+      - DBNAME=mydatabase
+      - DBUSERNAME=myuser
+      - DBPASSWORD=mypassword
+      - DBHOST=db
+      - DBPORT=5432
+      - GRPC_HOST=grpc-sales-server
+      - GRPC_PORT=50051
+    depends_on:
+      - grpc-sales-server
+      - db
+
+
+
+  graphqlapi:
+    build: ./graphql_api
+    container_name: graphql_api
+    command: python manage.py runserver 0.0.0.0:8001
+    ports:
+      - "8001:8001"
+    environment:
+      - DBNAME=mydatabase
+      - DBUSERNAME=myuser
+      - DBPASSWORD=mypassword
+      - DBHOST=db
+      - DBPORT=5432
+    depends_on:
+      - db
+
+
+
+  frontend:
+    build: ./is-frontend-template
+    container_name: frontend
+    ports:
+      - "3000:3000"
+    environment:
+       NODE_ENV: production
+    depends_on:
+      - graphqlapi
+      - rest-api
+
+  db:
+    image: postgres:latest
+    container_name: postgres-db
+    environment:
+      POSTGRES_USER: myuser
+      POSTGRES_PASSWORD: mypassword
+      POSTGRES_DB: mydatabase
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+
+volumes:
+  sales-data:
+  pgdata:
+
+

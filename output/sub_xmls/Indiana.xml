@@ -1,0 +1,3727 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>50</Row_ID>
+    <Order_ID>CA-2015-115742</Order_ID>
+    <Order_Date>18/04/2015</Order_Date>
+    <Ship_Date>22/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DP-13000</Customer_ID>
+    <Customer_Name>Darren Powers</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>New Albany</City>
+    <State>Indiana</State>
+    <Postal_Code>47150</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004410</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>C-Line Peel &amp; Stick Add-On Filing Pockets. 8-3/4 x 5-1/8. 10/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>38.22</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.96</Profit>
+    </Record>
+  <Record>
+    <Row_ID>51</Row_ID>
+    <Order_ID>CA-2015-115742</Order_ID>
+    <Order_Date>18/04/2015</Order_Date>
+    <Ship_Date>22/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DP-13000</Customer_ID>
+    <Customer_Name>Darren Powers</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>New Albany</City>
+    <State>Indiana</State>
+    <Postal_Code>47150</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10002762</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 485</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>75.18</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>35.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>52</Row_ID>
+    <Order_ID>CA-2015-115742</Order_ID>
+    <Order_Date>18/04/2015</Order_Date>
+    <Ship_Date>22/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DP-13000</Customer_ID>
+    <Customer_Name>Darren Powers</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>New Albany</City>
+    <State>Indiana</State>
+    <Postal_Code>47150</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001706</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Longer-Life Soft White Bulbs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.16</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.96</Profit>
+    </Record>
+  <Record>
+    <Row_ID>53</Row_ID>
+    <Order_ID>CA-2015-115742</Order_ID>
+    <Order_Date>18/04/2015</Order_Date>
+    <Ship_Date>22/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DP-13000</Customer_ID>
+    <Customer_Name>Darren Powers</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>New Albany</City>
+    <State>Indiana</State>
+    <Postal_Code>47150</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10003061</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Leather Task Chair. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>89.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>447</Row_ID>
+    <Order_ID>CA-2017-154214</Order_ID>
+    <Order_Date>20/03/2017</Order_Date>
+    <Ship_Date>25/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TB-21595</Customer_ID>
+    <Customer_Name>Troy Blackwell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000206</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>GE General Purpose. Extra Long Life. Showcase &amp; Floodlight Incandescent Bulbs</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>2.91</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.37</Profit>
+    </Record>
+  <Record>
+    <Row_ID>646</Row_ID>
+    <Order_ID>CA-2017-126221</Order_ID>
+    <Order_Date>30/12/2017</Order_Date>
+    <Ship_Date>01/05/2018</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CC-12430</Customer_ID>
+    <Customer_Name>Chuck Clark</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002457</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Eureka The Boss Plus 12-Amp Hard Box Upright Vacuum. Red</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>209.3</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>56.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>674</Row_ID>
+    <Order_ID>CA-2017-130351</Order_ID>
+    <Order_Date>12/05/2017</Order_Date>
+    <Ship_Date>12/08/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RB-19570</Customer_ID>
+    <Customer_Name>Rob Beeghly</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10004532</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Kensington 6 Outlet Guardian Standard Surge Protector</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>61.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>675</Row_ID>
+    <Order_ID>CA-2017-130351</Order_ID>
+    <Order_Date>12/05/2017</Order_Date>
+    <Ship_Date>12/08/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RB-19570</Customer_ID>
+    <Customer_Name>Rob Beeghly</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002137</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Southworth 100% Résumé Paper. 24lb.</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>38.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>676</Row_ID>
+    <Order_ID>CA-2017-130351</Order_ID>
+    <Order_Date>12/05/2017</Order_Date>
+    <Ship_Date>12/08/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RB-19570</Customer_ID>
+    <Customer_Name>Rob Beeghly</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003832</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Imation 16GB Mini TravelDrive USB 2.0 Flash Drive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>99.39</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>40.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>980</Row_ID>
+    <Order_ID>CA-2015-157035</Order_ID>
+    <Order_Date>12/09/2015</Order_Date>
+    <Ship_Date>12/12/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>KB-16600</Customer_ID>
+    <Customer_Name>Ken Brennan</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004156</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 188</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.02</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1077</Row_ID>
+    <Order_ID>CA-2016-161781</Order_ID>
+    <Order_Date>29/09/2016</Order_Date>
+    <Ship_Date>30/09/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CC-12100</Customer_ID>
+    <Customer_Name>Chad Cunningham</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000255</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 328</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>40.88</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1128</Row_ID>
+    <Order_ID>CA-2015-105970</Order_ID>
+    <Order_Date>03/02/2015</Order_Date>
+    <Ship_Date>03/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PA-19060</Customer_ID>
+    <Customer_Name>Pete Armstrong</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003156</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>50 Colored Long Pencils</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.16</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.64</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1129</Row_ID>
+    <Order_ID>CA-2015-105970</Order_ID>
+    <Order_Date>03/02/2015</Order_Date>
+    <Ship_Date>03/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PA-19060</Customer_ID>
+    <Customer_Name>Pete Armstrong</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10001532</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Brown Kraft Recycled Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>101.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>50.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1137</Row_ID>
+    <Order_ID>CA-2016-152170</Order_ID>
+    <Order_Date>11/12/2016</Order_Date>
+    <Ship_Date>11/12/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FH-14275</Customer_ID>
+    <Customer_Name>Frank Hawley</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>La Porte</City>
+    <State>Indiana</State>
+    <Postal_Code>46350</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10002831</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Tyvek  Top-Opening Peel &amp; Seel  Envelopes. Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>287.52</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>129.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1138</Row_ID>
+    <Order_ID>CA-2016-152170</Order_ID>
+    <Order_Date>11/12/2016</Order_Date>
+    <Ship_Date>11/12/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FH-14275</Customer_ID>
+    <Customer_Name>Frank Hawley</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>La Porte</City>
+    <State>Indiana</State>
+    <Postal_Code>46350</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002350</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin F9H710-06 7 Outlet SurgeMaster Surge Protector</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>37.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1139</Row_ID>
+    <Order_ID>CA-2016-152170</Order_ID>
+    <Order_Date>11/12/2016</Order_Date>
+    <Ship_Date>11/12/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FH-14275</Customer_ID>
+    <Customer_Name>Frank Hawley</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>La Porte</City>
+    <State>Indiana</State>
+    <Postal_Code>46350</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001763</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1896</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1140</Row_ID>
+    <Order_ID>CA-2016-152170</Order_ID>
+    <Order_Date>11/12/2016</Order_Date>
+    <Ship_Date>11/12/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FH-14275</Customer_ID>
+    <Customer_Name>Frank Hawley</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>La Porte</City>
+    <State>Indiana</State>
+    <Postal_Code>46350</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003394</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 332</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>20.58</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1141</Row_ID>
+    <Order_ID>CA-2016-152170</Order_ID>
+    <Order_Date>11/12/2016</Order_Date>
+    <Ship_Date>11/12/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FH-14275</Customer_ID>
+    <Customer_Name>Frank Hawley</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>La Porte</City>
+    <State>Indiana</State>
+    <Postal_Code>46350</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002072</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Cardinal Slant-D Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.38</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1264</Row_ID>
+    <Order_ID>CA-2016-155992</Order_ID>
+    <Order_Date>10/01/2016</Order_Date>
+    <Ship_Date>10/02/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CC-12220</Customer_ID>
+    <Customer_Name>Chris Cortes</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>La Porte</City>
+    <State>Indiana</State>
+    <Postal_Code>46350</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000215</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics Cordless Phone Headset with In-line Volume - M214C</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>69.9</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1265</Row_ID>
+    <Order_ID>CA-2016-155992</Order_ID>
+    <Order_Date>10/01/2016</Order_Date>
+    <Ship_Date>10/02/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CC-12220</Customer_ID>
+    <Customer_Name>Chris Cortes</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>La Porte</City>
+    <State>Indiana</State>
+    <Postal_Code>46350</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003724</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Westinghouse Clip-On Gooseneck Lamps</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>41.85</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1691</Row_ID>
+    <Order_ID>CA-2017-129833</Order_ID>
+    <Order_Date>12/09/2017</Order_Date>
+    <Ship_Date>15/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HF-14995</Customer_ID>
+    <Customer_Name>Herbert Flentye</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000575</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Wirebound Message Books. Four 2 3/4 x 5 White Forms per Page</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1692</Row_ID>
+    <Order_ID>CA-2017-129833</Order_ID>
+    <Order_Date>12/09/2017</Order_Date>
+    <Ship_Date>15/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HF-14995</Customer_ID>
+    <Customer_Name>Herbert Flentye</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004182</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Economy Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1850</Row_ID>
+    <Order_ID>CA-2015-160472</Order_ID>
+    <Order_Date>20/07/2015</Order_Date>
+    <Ship_Date>25/07/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RK-19300</Customer_ID>
+    <Customer_Name>Ralph Kennedy</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>South Bend</City>
+    <State>Indiana</State>
+    <Postal_Code>46614</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000464</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Multi-Use Personal File Cart and Caster Set. Three Stacking Bins</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.76</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1851</Row_ID>
+    <Order_ID>CA-2015-160472</Order_ID>
+    <Order_Date>20/07/2015</Order_Date>
+    <Ship_Date>25/07/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RK-19300</Customer_ID>
+    <Customer_Name>Ralph Kennedy</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>South Bend</City>
+    <State>Indiana</State>
+    <Postal_Code>46614</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002253</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Imation Bio 8GB USB Flash Drive Imation Corp</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>831.2</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>124.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1852</Row_ID>
+    <Order_ID>CA-2015-160472</Order_ID>
+    <Order_Date>20/07/2015</Order_Date>
+    <Ship_Date>25/07/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RK-19300</Customer_ID>
+    <Customer_Name>Ralph Kennedy</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>South Bend</City>
+    <State>Indiana</State>
+    <Postal_Code>46614</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000528</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1981</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>26.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1853</Row_ID>
+    <Order_ID>CA-2015-160472</Order_ID>
+    <Order_Date>20/07/2015</Order_Date>
+    <Ship_Date>25/07/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RK-19300</Customer_ID>
+    <Customer_Name>Ralph Kennedy</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>South Bend</City>
+    <State>Indiana</State>
+    <Postal_Code>46614</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10000483</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>White Envelopes. White Envelopes with Clear Poly Window</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>106.75</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>49.11</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1854</Row_ID>
+    <Order_ID>CA-2015-160472</Order_ID>
+    <Order_Date>20/07/2015</Order_Date>
+    <Ship_Date>25/07/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RK-19300</Customer_ID>
+    <Customer_Name>Ralph Kennedy</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>South Bend</City>
+    <State>Indiana</State>
+    <Postal_Code>46614</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003129</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Tops White Computer Printout Paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>97.82</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>45.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1855</Row_ID>
+    <Order_ID>CA-2015-160472</Order_ID>
+    <Order_Date>20/07/2015</Order_Date>
+    <Ship_Date>25/07/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RK-19300</Customer_ID>
+    <Customer_Name>Ralph Kennedy</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>South Bend</City>
+    <State>Indiana</State>
+    <Postal_Code>46614</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10003442</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Eldon Portable Mobile Manager</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>141.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>38.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1906</Row_ID>
+    <Order_ID>CA-2017-154410</Order_ID>
+    <Order_Date>21/10/2017</Order_Date>
+    <Ship_Date>24/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>MD-17860</Customer_ID>
+    <Customer_Name>Michael Dominguez</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002743</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>SAFCO Boltless Steel Shelving</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>909.12</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2055</Row_ID>
+    <Order_ID>CA-2016-136434</Order_ID>
+    <Order_Date>12/01/2016</Order_Date>
+    <Ship_Date>12/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19480</Customer_ID>
+    <Customer_Name>Rick Duston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001196</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Cubicle Frames - 8x10</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.31</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2188</Row_ID>
+    <Order_ID>CA-2017-143063</Order_ID>
+    <Order_Date>08/10/2017</Order_Date>
+    <Ship_Date>08/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IL-15100</Customer_ID>
+    <Customer_Name>Ivan Liston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003134</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Staple envelope</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>70.08</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>35.04</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2189</Row_ID>
+    <Order_ID>CA-2017-143063</Order_ID>
+    <Order_Date>08/10/2017</Order_Date>
+    <Ship_Date>08/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IL-15100</Customer_ID>
+    <Customer_Name>Ivan Liston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003708</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tenex Traditional Chairmats for Medium Pile Carpet. Standard Lip. 36" x 48"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>121.3</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>25.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2190</Row_ID>
+    <Order_ID>CA-2017-143063</Order_ID>
+    <Order_Date>08/10/2017</Order_Date>
+    <Ship_Date>08/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IL-15100</Customer_ID>
+    <Customer_Name>Ivan Liston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003645</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Aastra 57i VoIP phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1454.49</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>378.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2232</Row_ID>
+    <Order_ID>CA-2017-157091</Order_ID>
+    <Order_Date>26/06/2017</Order_Date>
+    <Ship_Date>26/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13405</Customer_ID>
+    <Customer_Name>Denny Blanton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>La Porte</City>
+    <State>Indiana</State>
+    <Postal_Code>46350</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000293</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Antistatic Chair Mats for Low to Medium Pile Carpets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>526.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>31.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2236</Row_ID>
+    <Order_ID>CA-2015-145849</Order_ID>
+    <Order_Date>15/09/2015</Order_Date>
+    <Ship_Date>17/09/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CT-11995</Customer_ID>
+    <Customer_Name>Carol Triggs</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000025</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Stor/Drawer Steel Plus Storage Drawers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>190.86</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2237</Row_ID>
+    <Order_ID>CA-2015-145849</Order_ID>
+    <Order_Date>15/09/2015</Order_Date>
+    <Ship_Date>17/09/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CT-11995</Customer_ID>
+    <Customer_Name>Carol Triggs</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000817</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Manco Dry-Lighter Erasable Highlighter</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.32</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2284</Row_ID>
+    <Order_ID>CA-2015-153108</Order_ID>
+    <Order_Date>03/05/2015</Order_Date>
+    <Ship_Date>03/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SF-20200</Customer_ID>
+    <Customer_Name>Sarah Foster</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>New Castle</City>
+    <State>Indiana</State>
+    <Postal_Code>47362</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001552</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>I Need's 3d Hello Kitty Hybrid Silicone Case Cover for HTC One X 4g with 3d Hello Kitty Stylus Pen Green/pink</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>23.92</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2285</Row_ID>
+    <Order_ID>CA-2015-153108</Order_ID>
+    <Order_Date>03/05/2015</Order_Date>
+    <Ship_Date>03/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SF-20200</Customer_ID>
+    <Customer_Name>Sarah Foster</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>New Castle</City>
+    <State>Indiana</State>
+    <Postal_Code>47362</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002222</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Staple holder</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>60.69</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2333</Row_ID>
+    <Order_ID>CA-2017-169285</Order_ID>
+    <Order_Date>21/03/2017</Order_Date>
+    <Ship_Date>25/03/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004071</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Eaton Premium Continuous-Feed Paper. 25% Cotton. Letter Size. White. 1000 Shts/Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>277.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>133.15</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2334</Row_ID>
+    <Order_ID>CA-2017-169285</Order_ID>
+    <Order_Date>21/03/2017</Order_Date>
+    <Ship_Date>25/03/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004971</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 196</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.78</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.83</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2496</Row_ID>
+    <Order_ID>CA-2014-136644</Order_ID>
+    <Order_Date>16/06/2014</Order_Date>
+    <Ship_Date>22/06/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20575</Customer_ID>
+    <Customer_Name>Sonia Cooley</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Mishawaka</City>
+    <State>Indiana</State>
+    <Postal_Code>46544</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000225</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Geo Office Task Chair. Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>647.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>32.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2574</Row_ID>
+    <Order_ID>CA-2017-145128</Order_ID>
+    <Order_Date>07/09/2017</Order_Date>
+    <Ship_Date>07/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SM-20320</Customer_ID>
+    <Customer_Name>Sean Miller</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000293</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Antistatic Chair Mats for Low to Medium Pile Carpets</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>526.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>31.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2595</Row_ID>
+    <Order_ID>CA-2017-149048</Order_ID>
+    <Order_Date>13/05/2017</Order_Date>
+    <Ship_Date>17/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BM-11650</Customer_ID>
+    <Customer_Name>Brian Moss</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003296</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Tyvek Side-Opening Peel &amp; Seel Expanding Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>180.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>81.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2596</Row_ID>
+    <Order_ID>CA-2017-149048</Order_ID>
+    <Order_Date>13/05/2017</Order_Date>
+    <Ship_Date>17/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BM-11650</Customer_ID>
+    <Customer_Name>Brian Moss</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004632</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Hi-Tech Manual Binding System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>914.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>411.74</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2597</Row_ID>
+    <Order_ID>CA-2017-149048</Order_ID>
+    <Order_Date>13/05/2017</Order_Date>
+    <Ship_Date>17/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BM-11650</Customer_ID>
+    <Customer_Name>Brian Moss</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002310</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics Calisto P620-M USB Wireless Speakerphone System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>587.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>158.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2598</Row_ID>
+    <Order_ID>CA-2017-149048</Order_ID>
+    <Order_Date>13/05/2017</Order_Date>
+    <Ship_Date>17/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BM-11650</Customer_ID>
+    <Customer_Name>Brian Moss</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000078</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Tennsco 6- and 18-Compartment Lockers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>530.34</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>95.46</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2599</Row_ID>
+    <Order_ID>CA-2017-149048</Order_ID>
+    <Order_Date>13/05/2017</Order_Date>
+    <Ship_Date>17/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BM-11650</Customer_ID>
+    <Customer_Name>Brian Moss</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001752</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Hammermill CopyPlus Copy Paper (20Lb. and 84 Bright)</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2852</Row_ID>
+    <Order_ID>CA-2017-107342</Order_ID>
+    <Order_Date>17/12/2017</Order_Date>
+    <Ship_Date>22/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>VF-21715</Customer_ID>
+    <Customer_Name>Vicky Freymann</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001745</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Wirebound Message Books. 2 7/8" x 5". 3 Forms per Page</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>28.16</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2915</Row_ID>
+    <Order_ID>CA-2015-134747</Order_ID>
+    <Order_Date>10/12/2015</Order_Date>
+    <Ship_Date>10/12/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DL-12925</Customer_ID>
+    <Customer_Name>Daniel Lacy</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Noblesville</City>
+    <State>Indiana</State>
+    <Postal_Code>46060</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002890</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>AT&amp;T 17929 Lendline Telephone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>135.72</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>35.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2916</Row_ID>
+    <Order_ID>CA-2015-134747</Order_ID>
+    <Order_Date>10/12/2015</Order_Date>
+    <Ship_Date>10/12/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DL-12925</Customer_ID>
+    <Customer_Name>Daniel Lacy</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Noblesville</City>
+    <State>Indiana</State>
+    <Postal_Code>46060</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001308</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Standard Plastic Binding Systems' Combs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2917</Row_ID>
+    <Order_ID>CA-2015-134747</Order_ID>
+    <Order_Date>10/12/2015</Order_Date>
+    <Ship_Date>10/12/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DL-12925</Customer_ID>
+    <Customer_Name>Daniel Lacy</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Noblesville</City>
+    <State>Indiana</State>
+    <Postal_Code>46060</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001750</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Samsung Rugby III</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>263.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>71.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3213</Row_ID>
+    <Order_ID>CA-2014-142314</Order_ID>
+    <Order_Date>23/12/2014</Order_Date>
+    <Ship_Date>28/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SF-20200</Customer_ID>
+    <Customer_Name>Sarah Foster</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002350</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin F9H710-06 7 Outlet SurgeMaster Surge Protector</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>207.24</Sales>
+    <Quantity>11</Quantity>
+    <Discount>0</Discount>
+    <Profit>58.03</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3396</Row_ID>
+    <Order_ID>US-2017-148362</Order_ID>
+    <Order_Date>07/01/2017</Order_Date>
+    <Ship_Date>07/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KF-16285</Customer_ID>
+    <Customer_Name>Karen Ferguson</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001128</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Carina Mini System Audio Rack. Model AR050B</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>443.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3397</Row_ID>
+    <Order_ID>US-2017-148362</Order_ID>
+    <Order_Date>07/01/2017</Order_Date>
+    <Ship_Date>07/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KF-16285</Customer_ID>
+    <Customer_Name>Karen Ferguson</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003656</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Fellowes PB200 Plastic Comb Binding Machine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>169.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>78.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3398</Row_ID>
+    <Order_ID>US-2017-148362</Order_ID>
+    <Order_Date>07/01/2017</Order_Date>
+    <Ship_Date>07/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KF-16285</Customer_ID>
+    <Customer_Name>Karen Ferguson</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003441</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 226</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3531</Row_ID>
+    <Order_ID>US-2016-152835</Order_ID>
+    <Order_Date>19/05/2016</Order_Date>
+    <Ship_Date>23/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RP-19855</Customer_ID>
+    <Customer_Name>Roy Phan</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003056</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 341</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.21</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3655</Row_ID>
+    <Order_ID>CA-2017-133004</Order_ID>
+    <Order_Date>31/08/2017</Order_Date>
+    <Ship_Date>31/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AJ-10945</Customer_ID>
+    <Customer_Name>Ashley Jarboe</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002439</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Tripp Lite Isotel 8 Ultra 8 Outlet Metal Surge</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>638.73</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>166.07</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3720</Row_ID>
+    <Order_ID>CA-2016-105900</Order_ID>
+    <Order_Date>17/09/2016</Order_Date>
+    <Ship_Date>23/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BS-11590</Customer_ID>
+    <Customer_Name>Brendan Sweed</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002656</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Sanford Liquid Accent Highlighters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3867</Row_ID>
+    <Order_ID>CA-2017-146360</Order_ID>
+    <Order_Date>23/04/2017</Order_Date>
+    <Ship_Date>25/04/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SC-20305</Customer_ID>
+    <Customer_Name>Sean Christensen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003590</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>TRENDnet 56K USB 2.0 Phone. Internet and Fax Modem</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>155.34</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>55.92</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3887</Row_ID>
+    <Order_ID>CA-2016-167759</Order_ID>
+    <Order_Date>03/03/2016</Order_Date>
+    <Ship_Date>03/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CC-12670</Customer_ID>
+    <Customer_Name>Craig Carreira</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Bloomington</City>
+    <State>Indiana</State>
+    <Postal_Code>47401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003171</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics Encore H101 Dual Earpieces Headset</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>134.85</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>37.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3940</Row_ID>
+    <Order_ID>US-2016-143448</Order_ID>
+    <Order_Date>12/10/2016</Order_Date>
+    <Ship_Date>12/10/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>MH-17455</Customer_ID>
+    <Customer_Name>Mark Hamilton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Greenwood</City>
+    <State>Indiana</State>
+    <Postal_Code>46142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10003379</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Commerce Series High-Back Swivel/Tilt Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1424.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>356.23</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4073</Row_ID>
+    <Order_ID>CA-2015-156104</Order_ID>
+    <Order_Date>12/06/2015</Order_Date>
+    <Ship_Date>12/08/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>NP-18685</Customer_ID>
+    <Customer_Name>Nora Pelletier</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-CO-10002095</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Hewlett Packard 610 Color Digital Copier / Printer</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>999.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>449.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4215</Row_ID>
+    <Order_ID>CA-2016-164637</Order_ID>
+    <Order_Date>03/04/2016</Order_Date>
+    <Ship_Date>03/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19480</Customer_ID>
+    <Customer_Name>Rick Duston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Mishawaka</City>
+    <State>Indiana</State>
+    <Postal_Code>46544</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003876</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Green Canvas Binder for 8-1/2" x 14" Sheets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>128.4</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>64.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4229</Row_ID>
+    <Order_ID>CA-2016-113803</Order_ID>
+    <Order_Date>24/03/2016</Order_Date>
+    <Ship_Date>26/03/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>VG-21805</Customer_ID>
+    <Customer_Name>Vivek Grady</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001994</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Ink Jet Note and Greeting Cards. 8-1/2" x 5-1/2" Card Size</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.48</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.34</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4283</Row_ID>
+    <Order_ID>CA-2014-103100</Order_ID>
+    <Order_Date>20/12/2014</Order_Date>
+    <Ship_Date>23/12/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AB-10105</Customer_ID>
+    <Customer_Name>Adrian Barton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003720</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 487</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>3.69</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4284</Row_ID>
+    <Order_ID>CA-2014-103100</Order_ID>
+    <Order_Date>20/12/2014</Order_Date>
+    <Ship_Date>23/12/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AB-10105</Customer_ID>
+    <Customer_Name>Adrian Barton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004600</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Ibimaster 300 Manual Binding System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1103.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>496.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4341</Row_ID>
+    <Order_ID>US-2014-129609</Order_ID>
+    <Order_Date>22/03/2014</Order_Date>
+    <Ship_Date>22/03/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>VM-21835</Customer_ID>
+    <Customer_Name>Vivian Mathis</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portage</City>
+    <State>Indiana</State>
+    <Postal_Code>46368</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003478</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Avery Hi-Liter EverBold Pen Style Fluorescent Highlighters. 4/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.28</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4370</Row_ID>
+    <Order_ID>US-2016-165078</Order_ID>
+    <Order_Date>11/05/2016</Order_Date>
+    <Ship_Date>11/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MA-17995</Customer_ID>
+    <Customer_Name>Michelle Arnett</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001989</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Premium Transparent Presentation Covers by GBC</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>104.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>50.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4371</Row_ID>
+    <Order_ID>US-2016-165078</Order_ID>
+    <Order_Date>11/05/2016</Order_Date>
+    <Ship_Date>11/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MA-17995</Customer_ID>
+    <Customer_Name>Michelle Arnett</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002987</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Prismacolor Color Pencil Set</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>39.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4372</Row_ID>
+    <Order_ID>US-2016-165078</Order_ID>
+    <Order_Date>11/05/2016</Order_Date>
+    <Ship_Date>11/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MA-17995</Customer_ID>
+    <Customer_Name>Michelle Arnett</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10000414</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 503</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>51.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>24.84</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4373</Row_ID>
+    <Order_ID>US-2017-169320</Order_ID>
+    <Order_Date>23/07/2017</Order_Date>
+    <Ship_Date>25/07/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>LH-16900</Customer_ID>
+    <Customer_Name>Lena Hernandez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Elkhart</City>
+    <State>Indiana</State>
+    <Postal_Code>46514</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003602</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Quartet Omega Colored Chalk. 12/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4374</Row_ID>
+    <Order_ID>US-2017-169320</Order_ID>
+    <Order_Date>23/07/2017</Order_Date>
+    <Ship_Date>25/07/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>LH-16900</Customer_ID>
+    <Customer_Name>Lena Hernandez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Elkhart</City>
+    <State>Indiana</State>
+    <Postal_Code>46514</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002550</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex 25GB 6X Branded Blu-Ray Recordable Disc. 30/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>159.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4407</Row_ID>
+    <Order_ID>CA-2016-100041</Order_ID>
+    <Order_Date>20/11/2016</Order_Date>
+    <Ship_Date>25/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BF-10975</Customer_ID>
+    <Customer_Name>Barbara Fisher</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001622</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Ampad Poly Cover Wirebound Steno Book. 6" x 9" Assorted Colors. Gregg Ruled</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.08</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4408</Row_ID>
+    <Order_ID>CA-2016-100041</Order_ID>
+    <Order_Date>20/11/2016</Order_Date>
+    <Ship_Date>25/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BF-10975</Customer_ID>
+    <Customer_Name>Barbara Fisher</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000418</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 189</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>314.55</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>150.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4409</Row_ID>
+    <Order_ID>CA-2016-100041</Order_ID>
+    <Order_Date>20/11/2016</Order_Date>
+    <Ship_Date>25/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BF-10975</Customer_ID>
+    <Customer_Name>Barbara Fisher</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000343</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Pressboard Covers with Storage Hooks. 9 1/2" x 11". Light Blue</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4.91</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.31</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4445</Row_ID>
+    <Order_ID>US-2014-147704</Order_ID>
+    <Order_Date>16/11/2014</Order_Date>
+    <Ship_Date>21/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SR-20740</Customer_ID>
+    <Customer_Name>Steven Roelle</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Bloomington</City>
+    <State>Indiana</State>
+    <Postal_Code>47401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10004483</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>#10 White Business Envelopes.4 1/8 x 9 1/2</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>78.35</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>36.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4446</Row_ID>
+    <Order_ID>US-2014-147704</Order_ID>
+    <Order_Date>16/11/2014</Order_Date>
+    <Ship_Date>21/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SR-20740</Customer_ID>
+    <Customer_Name>Steven Roelle</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Bloomington</City>
+    <State>Indiana</State>
+    <Postal_Code>47401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003270</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1954</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>31.68</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4447</Row_ID>
+    <Order_ID>US-2014-147704</Order_ID>
+    <Order_Date>16/11/2014</Order_Date>
+    <Ship_Date>21/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SR-20740</Customer_ID>
+    <Customer_Name>Steven Roelle</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Bloomington</City>
+    <State>Indiana</State>
+    <Postal_Code>47401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001634</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Active Use Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4448</Row_ID>
+    <Order_ID>US-2014-147704</Order_ID>
+    <Order_Date>16/11/2014</Order_Date>
+    <Ship_Date>21/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SR-20740</Customer_ID>
+    <Customer_Name>Steven Roelle</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Bloomington</City>
+    <State>Indiana</State>
+    <Postal_Code>47401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000675</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>File Shuttle II and Handi-File. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>169.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>42.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4521</Row_ID>
+    <Order_ID>CA-2014-109491</Order_ID>
+    <Order_Date>20/02/2014</Order_Date>
+    <Ship_Date>26/02/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LC-16930</Customer_ID>
+    <Customer_Name>Linda Cazamias</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001284</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Enermax Briskie RF Wireless Keyboard and Mouse Combo</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>62.31</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4522</Row_ID>
+    <Order_ID>CA-2014-109491</Order_ID>
+    <Order_Date>20/02/2014</Order_Date>
+    <Ship_Date>26/02/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LC-16930</Customer_ID>
+    <Customer_Name>Linda Cazamias</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000221</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Master Caster Door Stop. Brown</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>20.32</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.91</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4688</Row_ID>
+    <Order_ID>CA-2016-101987</Order_ID>
+    <Order_Date>24/06/2016</Order_Date>
+    <Ship_Date>30/06/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HL-15040</Customer_ID>
+    <Customer_Name>Hunter Lopez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001305</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Panasonic KX TS208W Corded phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>440.91</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>123.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4944</Row_ID>
+    <Order_ID>CA-2017-106782</Order_ID>
+    <Order_Date>21/12/2017</Order_Date>
+    <Ship_Date>27/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LP-17095</Customer_ID>
+    <Customer_Name>Liz Preis</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004459</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Tennsco Single-Tier Lockers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>375.34</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5006</Row_ID>
+    <Order_ID>CA-2015-158659</Order_ID>
+    <Order_Date>11/10/2015</Order_Date>
+    <Ship_Date>14/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SC-20695</Customer_ID>
+    <Customer_Name>Steve Chapman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10003306</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Letter Size Cart</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>714.3</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>207.15</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5188</Row_ID>
+    <Order_ID>CA-2015-115567</Order_ID>
+    <Order_Date>13/09/2015</Order_Date>
+    <Ship_Date>18/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ZC-21910</Customer_ID>
+    <Customer_Name>Zuschuss Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001314</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Case Logic 2.4GHz Wireless Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>199.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5189</Row_ID>
+    <Order_ID>CA-2015-115567</Order_ID>
+    <Order_Date>13/09/2015</Order_Date>
+    <Ship_Date>18/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ZC-21910</Customer_ID>
+    <Customer_Name>Zuschuss Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000015</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Multipurpose Stacking Arm Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1516.2</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>394.21</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5236</Row_ID>
+    <Order_ID>CA-2016-111143</Order_ID>
+    <Order_Date>19/11/2016</Order_Date>
+    <Ship_Date>22/11/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TT-21265</Customer_ID>
+    <Customer_Name>Tim Taslimi</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001947</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Acco 6 Outlet Guardian Premium Plus Surge Suppressor</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>54.96</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5720</Row_ID>
+    <Order_ID>CA-2017-126550</Order_ID>
+    <Order_Date>29/03/2017</Order_Date>
+    <Ship_Date>29/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RD-19720</Customer_ID>
+    <Customer_Name>Roger Demir</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001031</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Adjustable Personal File Tote</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>81.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5830</Row_ID>
+    <Order_ID>CA-2016-122063</Order_ID>
+    <Order_Date>12/03/2016</Order_Date>
+    <Ship_Date>12/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MM-17920</Customer_ID>
+    <Customer_Name>Michael Moore</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-TA-10004575</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Hon 5100 Series Wood Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>581.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>104.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5831</Row_ID>
+    <Order_ID>CA-2016-122063</Order_ID>
+    <Order_Date>12/03/2016</Order_Date>
+    <Ship_Date>12/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MM-17920</Customer_ID>
+    <Customer_Name>Michael Moore</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004754</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Stack Chair with Arms. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5872</Row_ID>
+    <Order_ID>CA-2016-154235</Order_ID>
+    <Order_Date>24/09/2016</Order_Date>
+    <Ship_Date>28/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19900</Customer_ID>
+    <Customer_Name>Ruben Dartt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Bloomington</City>
+    <State>Indiana</State>
+    <Postal_Code>47401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004006</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Deflect-o DuraMat Lighweight. Studded. Beveled Mat for Low Pile Carpeting</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>127.95</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5898</Row_ID>
+    <Order_ID>CA-2016-167682</Order_ID>
+    <Order_Date>04/03/2016</Order_Date>
+    <Ship_Date>04/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ZD-21925</Customer_ID>
+    <Customer_Name>Zuschuss Donatelli</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003799</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Seth Thomas 13 1/2" Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>71.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.05</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5899</Row_ID>
+    <Order_ID>CA-2016-167682</Order_ID>
+    <Order_Date>04/03/2016</Order_Date>
+    <Ship_Date>04/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ZD-21925</Customer_ID>
+    <Customer_Name>Zuschuss Donatelli</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000673</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics Voyager Pro HD - Bluetooth Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>259.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>124.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6198</Row_ID>
+    <Order_ID>CA-2015-149909</Order_ID>
+    <Order_Date>13/11/2015</Order_Date>
+    <Ship_Date>17/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RA-19915</Customer_ID>
+    <Customer_Name>Russell Applegate</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000726</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Black Print Carbonless Snap-Off Rapid Letter. 8 1/2" x 7"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>63.77</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>28.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6199</Row_ID>
+    <Order_ID>CA-2015-149909</Order_ID>
+    <Order_Date>13/11/2015</Order_Date>
+    <Ship_Date>17/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RA-19915</Customer_ID>
+    <Customer_Name>Russell Applegate</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001536</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Spigen Samsung Galaxy S5 Case Wallet</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>50.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6200</Row_ID>
+    <Order_ID>CA-2015-149909</Order_ID>
+    <Order_Date>13/11/2015</Order_Date>
+    <Ship_Date>17/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RA-19915</Customer_ID>
+    <Customer_Name>Russell Applegate</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001790</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1910</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>96.08</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>46.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6248</Row_ID>
+    <Order_ID>CA-2017-121580</Order_ID>
+    <Order_Date>29/05/2017</Order_Date>
+    <Ship_Date>29/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17410</Customer_ID>
+    <Customer_Name>Maris LaWare</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000632</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Satellite Sectional Post Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>43.41</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6249</Row_ID>
+    <Order_ID>CA-2017-121580</Order_ID>
+    <Order_Date>29/05/2017</Order_Date>
+    <Ship_Date>29/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17410</Customer_ID>
+    <Customer_Name>Maris LaWare</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003981</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Wave Desk Accessories</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.24</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.62</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6250</Row_ID>
+    <Order_ID>CA-2017-121580</Order_ID>
+    <Order_Date>29/05/2017</Order_Date>
+    <Ship_Date>29/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17410</Customer_ID>
+    <Customer_Name>Maris LaWare</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001564</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Hoover Commercial Lightweight Upright Vacuum with E-Z Empty Dirt Cup</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>465.16</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>120.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6251</Row_ID>
+    <Order_ID>CA-2017-121580</Order_ID>
+    <Order_Date>29/05/2017</Order_Date>
+    <Ship_Date>29/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17410</Customer_ID>
+    <Customer_Name>Maris LaWare</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004082</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Adams Telephone Message Book w/Frequently-Called Numbers Space. 400 Messages per Book</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6260</Row_ID>
+    <Order_ID>CA-2015-150441</Order_ID>
+    <Order_Date>13/08/2015</Order_Date>
+    <Ship_Date>17/08/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RA-19285</Customer_ID>
+    <Customer_Name>Ralph Arnett</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003529</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Round Ring Poly Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.36</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.57</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6595</Row_ID>
+    <Order_ID>CA-2015-146290</Order_ID>
+    <Order_Date>05/04/2015</Order_Date>
+    <Ship_Date>05/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SV-20815</Customer_ID>
+    <Customer_Name>Stuart Van</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001897</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Model L Table or Wall-Mount Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>125.93</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>35.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6641</Row_ID>
+    <Order_ID>CA-2017-128328</Order_ID>
+    <Order_Date>08/05/2017</Order_Date>
+    <Ship_Date>08/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PO-18865</Customer_ID>
+    <Customer_Name>Patrick O'Donnell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001989</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Premium Transparent Presentation Covers by GBC</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>125.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>60.42</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6642</Row_ID>
+    <Order_ID>CA-2017-128328</Order_ID>
+    <Order_Date>08/05/2017</Order_Date>
+    <Ship_Date>08/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PO-18865</Customer_ID>
+    <Customer_Name>Patrick O'Donnell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001714</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech MX Performance Wireless Mouse</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>79.78</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>29.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6643</Row_ID>
+    <Order_ID>CA-2017-128328</Order_ID>
+    <Order_Date>08/05/2017</Order_Date>
+    <Ship_Date>08/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PO-18865</Customer_ID>
+    <Customer_Name>Patrick O'Donnell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003498</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 475</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>133.2</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>66.6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6675</Row_ID>
+    <Order_ID>CA-2015-109337</Order_ID>
+    <Order_Date>21/11/2015</Order_Date>
+    <Ship_Date>23/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DL-13330</Customer_ID>
+    <Customer_Name>Denise Leinenbach</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003759</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Crayola Anti Dust Chalk. 12/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.92</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.91</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6676</Row_ID>
+    <Order_ID>CA-2015-109337</Order_ID>
+    <Order_Date>21/11/2015</Order_Date>
+    <Ship_Date>23/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DL-13330</Customer_ID>
+    <Customer_Name>Denise Leinenbach</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-MA-10002930</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Machines</Sub-Category>
+    <Product_Name>Ricoh - Ink Collector Unit for GX3000 Series Printers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>83.9</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6677</Row_ID>
+    <Order_ID>CA-2015-109337</Order_ID>
+    <Order_Date>21/11/2015</Order_Date>
+    <Ship_Date>23/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DL-13330</Customer_ID>
+    <Customer_Name>Denise Leinenbach</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10004052</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Hoover Replacement Belts For Soft Guard &amp; Commercial Ltweight Upright Vacs. 2/Pk</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.14</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6678</Row_ID>
+    <Order_ID>CA-2015-109337</Order_ID>
+    <Order_Date>21/11/2015</Order_Date>
+    <Ship_Date>23/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DL-13330</Customer_ID>
+    <Customer_Name>Denise Leinenbach</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000990</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Imation Bio 2GB USB Flash Drive Imation Corp</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>393.54</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>165.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6728</Row_ID>
+    <Order_ID>CA-2017-145443</Order_ID>
+    <Order_Date>08/10/2017</Order_Date>
+    <Ship_Date>08/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SC-20695</Customer_ID>
+    <Customer_Name>Steve Chapman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003302</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1906</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>177.2</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>83.28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6826</Row_ID>
+    <Order_ID>CA-2016-118689</Order_ID>
+    <Order_Date>10/02/2016</Order_Date>
+    <Ship_Date>10/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TC-20980</Customer_ID>
+    <Customer_Name>Tamara Chand</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001558</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Acco Perma 4000 Stacking Storage Drawers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>32.48</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6827</Row_ID>
+    <Order_ID>CA-2016-118689</Order_ID>
+    <Order_Date>10/02/2016</Order_Date>
+    <Ship_Date>10/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TC-20980</Customer_ID>
+    <Customer_Name>Tamara Chand</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-CO-10004722</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Canon imageCLASS 2200 Advanced Copier</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17499.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>8399.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6828</Row_ID>
+    <Order_ID>CA-2016-118689</Order_ID>
+    <Order_Date>10/02/2016</Order_Date>
+    <Ship_Date>10/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TC-20980</Customer_ID>
+    <Customer_Name>Tamara Chand</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004600</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Ibimaster 300 Manual Binding System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>735.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>331.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6829</Row_ID>
+    <Order_ID>CA-2016-118689</Order_ID>
+    <Order_Date>10/02/2016</Order_Date>
+    <Ship_Date>10/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TC-20980</Customer_ID>
+    <Customer_Name>Tamara Chand</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003712</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco Pressboard Covers with Storage Hooks. 14 7/8" x 11". Light Blue</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.37</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.84</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6830</Row_ID>
+    <Order_ID>CA-2016-118689</Order_ID>
+    <Order_Date>10/02/2016</Order_Date>
+    <Ship_Date>10/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TC-20980</Customer_ID>
+    <Customer_Name>Tamara Chand</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001958</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Stanley Bostitch Contemporary Electric Pencil Sharpeners</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7132</Row_ID>
+    <Order_ID>CA-2017-141439</Order_ID>
+    <Order_Date>26/11/2017</Order_Date>
+    <Ship_Date>26/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TT-21460</Customer_ID>
+    <Customer_Name>Tonja Turnell</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-TA-10001039</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>KI Adjustable-Height Table</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>257.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>67.06</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7133</Row_ID>
+    <Order_ID>CA-2017-141439</Order_ID>
+    <Order_Date>26/11/2017</Order_Date>
+    <Ship_Date>26/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TT-21460</Customer_ID>
+    <Customer_Name>Tonja Turnell</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002624</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Samsung Galaxy S4 Mini</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1879.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>545.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7134</Row_ID>
+    <Order_ID>CA-2017-141439</Order_ID>
+    <Order_Date>26/11/2017</Order_Date>
+    <Ship_Date>26/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TT-21460</Customer_ID>
+    <Customer_Name>Tonja Turnell</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001473</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Wood Document Frame</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.46</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7135</Row_ID>
+    <Order_ID>CA-2017-141439</Order_ID>
+    <Order_Date>26/11/2017</Order_Date>
+    <Ship_Date>26/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TT-21460</Customer_ID>
+    <Customer_Name>Tonja Turnell</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001819</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Innergie mMini Combo Duo USB Travel Charging Kit</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>89.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>43.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7136</Row_ID>
+    <Order_ID>CA-2017-141439</Order_ID>
+    <Order_Date>26/11/2017</Order_Date>
+    <Ship_Date>26/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TT-21460</Customer_ID>
+    <Customer_Name>Tonja Turnell</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004287</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>SAFCO Arco Folding Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>828.6</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>240.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7557</Row_ID>
+    <Order_ID>CA-2017-159506</Order_ID>
+    <Order_Date>27/11/2017</Order_Date>
+    <Ship_Date>27/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JR-16210</Customer_ID>
+    <Customer_Name>Justin Ritter</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003641</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1909</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>158.28</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>72.81</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7558</Row_ID>
+    <Order_ID>CA-2017-159506</Order_ID>
+    <Order_Date>27/11/2017</Order_Date>
+    <Ship_Date>27/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JR-16210</Customer_ID>
+    <Customer_Name>Justin Ritter</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004519</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC DocuBind P100 Manual Binding Machine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>497.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>224.07</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8469</Row_ID>
+    <Order_ID>US-2016-164196</Order_ID>
+    <Order_Date>11/11/2016</Order_Date>
+    <Ship_Date>17/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AS-10285</Customer_ID>
+    <Customer_Name>Alejandro Savely</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Noblesville</City>
+    <State>Indiana</State>
+    <Postal_Code>46060</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-TA-10001950</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Balt Solid Wood Round Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2678.94</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>241.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8742</Row_ID>
+    <Order_ID>CA-2015-113222</Order_ID>
+    <Order_Date>11/09/2015</Order_Date>
+    <Ship_Date>11/09/2015</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>AG-10765</Customer_ID>
+    <Customer_Name>Anthony Garverick</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001890</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Poly Binder Pockets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.74</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8830</Row_ID>
+    <Order_ID>CA-2014-109680</Order_ID>
+    <Order_Date>10/06/2014</Order_Date>
+    <Ship_Date>10/09/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>VP-21760</Customer_ID>
+    <Customer_Name>Victoria Pisteka</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001932</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Staxonsteel Drawer Files</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>386.34</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>54.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9072</Row_ID>
+    <Order_ID>CA-2015-136105</Order_ID>
+    <Order_Date>06/12/2015</Order_Date>
+    <Ship_Date>06/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SZ-20035</Customer_ID>
+    <Customer_Name>Sam Zeldin</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002444</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Recycled Eldon Regeneration Jumbo File</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9098</Row_ID>
+    <Order_ID>US-2014-158365</Order_ID>
+    <Order_Date>04/12/2014</Order_Date>
+    <Ship_Date>04/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SV-20785</Customer_ID>
+    <Customer_Name>Stewart Visinsky</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Bloomington</City>
+    <State>Indiana</State>
+    <Postal_Code>47401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000289</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 213</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>32.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9446</Row_ID>
+    <Order_ID>CA-2015-168277</Order_ID>
+    <Order_Date>29/05/2015</Order_Date>
+    <Ship_Date>29/05/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KB-16315</Customer_ID>
+    <Customer_Name>Karl Braun</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10004484</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 476</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.39</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9447</Row_ID>
+    <Order_ID>CA-2016-158617</Order_ID>
+    <Order_Date>22/09/2016</Order_Date>
+    <Ship_Date>28/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AC-10660</Customer_ID>
+    <Customer_Name>Anna Chung</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lawrence</City>
+    <State>Indiana</State>
+    <Postal_Code>46226</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002245</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1895</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>35.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.15</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9498</Row_ID>
+    <Order_ID>CA-2017-118213</Order_ID>
+    <Order_Date>11/05/2017</Order_Date>
+    <Ship_Date>11/07/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AB-10060</Customer_ID>
+    <Customer_Name>Adam Bellavance</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Greenwood</City>
+    <State>Indiana</State>
+    <Postal_Code>46142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002615</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Ampad Gold Fibre Wirebound Steno Books. 6" x 9". Gregg Ruled</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4.41</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.03</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9499</Row_ID>
+    <Order_ID>CA-2017-118213</Order_ID>
+    <Order_Date>11/05/2017</Order_Date>
+    <Ship_Date>11/07/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AB-10060</Customer_ID>
+    <Customer_Name>Adam Bellavance</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Greenwood</City>
+    <State>Indiana</State>
+    <Postal_Code>46142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000565</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Easy-staple paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>167.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>82.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9500</Row_ID>
+    <Order_ID>CA-2017-118213</Order_ID>
+    <Order_Date>11/05/2017</Order_Date>
+    <Ship_Date>11/07/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AB-10060</Customer_ID>
+    <Customer_Name>Adam Bellavance</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Greenwood</City>
+    <State>Indiana</State>
+    <Postal_Code>46142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003673</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Strathmore Photo Mount Cards</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>67.8</Sales>
+    <Quantity>10</Quantity>
+    <Discount>0</Discount>
+    <Profit>31.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9546</Row_ID>
+    <Order_ID>CA-2014-166590</Order_ID>
+    <Order_Date>29/10/2014</Order_Date>
+    <Ship_Date>29/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NC-18625</Customer_ID>
+    <Customer_Name>Noah Childs</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003433</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell 4.7GB DVD+R 5/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9547</Row_ID>
+    <Order_ID>CA-2014-166590</Order_ID>
+    <Order_Date>29/10/2014</Order_Date>
+    <Ship_Date>29/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NC-18625</Customer_ID>
+    <Customer_Name>Noah Childs</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbus</City>
+    <State>Indiana</State>
+    <Postal_Code>47201</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000482</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Snap-A-Way Black Print Carbonless Ruled Speed Letter. Triplicate</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>75.88</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>35.66</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9677</Row_ID>
+    <Order_ID>US-2014-120175</Order_ID>
+    <Order_Date>28/11/2014</Order_Date>
+    <Ship_Date>28/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MC-17635</Customer_ID>
+    <Customer_Name>Matthew Clasen</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003862</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Laser &amp; Ink Jet Business Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>64.02</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>29.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9859</Row_ID>
+    <Order_ID>CA-2017-113278</Order_ID>
+    <Order_Date>14/01/2017</Order_Date>
+    <Ship_Date>20/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HR-14770</Customer_ID>
+    <Customer_Name>Hallie Redmond</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001590</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Tenex Personal Project File with Scoop Front Design. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>67.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9860</Row_ID>
+    <Order_ID>CA-2017-113278</Order_ID>
+    <Order_Date>14/01/2017</Order_Date>
+    <Ship_Date>20/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HR-14770</Customer_ID>
+    <Customer_Name>Hallie Redmond</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-FA-10003472</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Bagged Rubber Bands</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2.52</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9861</Row_ID>
+    <Order_ID>CA-2017-113278</Order_ID>
+    <Order_Date>14/01/2017</Order_Date>
+    <Ship_Date>20/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HR-14770</Customer_ID>
+    <Customer_Name>Hallie Redmond</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000169</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>ARKON Windshield Dashboard Air Vent Car Mount Holder</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>67.8</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9862</Row_ID>
+    <Order_ID>CA-2017-113278</Order_ID>
+    <Order_Date>14/01/2017</Order_Date>
+    <Ship_Date>20/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HR-14770</Customer_ID>
+    <Customer_Name>Hallie Redmond</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002562</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Staple magnet</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9863</Row_ID>
+    <Order_ID>CA-2017-113278</Order_ID>
+    <Order_Date>14/01/2017</Order_Date>
+    <Ship_Date>20/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HR-14770</Customer_ID>
+    <Customer_Name>Hallie Redmond</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001445</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Imation USB 2.0 Swivel Flash Drive USB flash drive - 4 GB - Pink</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9864</Row_ID>
+    <Order_ID>CA-2017-113278</Order_ID>
+    <Order_Date>14/01/2017</Order_Date>
+    <Ship_Date>20/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HR-14770</Customer_ID>
+    <Customer_Name>Hallie Redmond</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004156</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 188</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.34</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9865</Row_ID>
+    <Order_ID>CA-2017-113278</Order_ID>
+    <Order_Date>14/01/2017</Order_Date>
+    <Ship_Date>20/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HR-14770</Customer_ID>
+    <Customer_Name>Hallie Redmond</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004469</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Microsoft Sculpt Comfort Mouse</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>159.8</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>70.31</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9866</Row_ID>
+    <Order_ID>CA-2017-113278</Order_ID>
+    <Order_Date>14/01/2017</Order_Date>
+    <Ship_Date>20/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HR-14770</Customer_ID>
+    <Customer_Name>Hallie Redmond</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Indiana</State>
+    <Postal_Code>47374</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001037</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Charcoal/Nickel-Tone Document Frame. 5 x 7</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9887</Row_ID>
+    <Order_ID>CA-2014-146997</Order_ID>
+    <Order_Date>23/01/2014</Order_Date>
+    <Ship_Date>27/01/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SG-20605</Customer_ID>
+    <Customer_Name>Speros Goranitis</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Lafayette</City>
+    <State>Indiana</State>
+    <Postal_Code>47905</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-FA-10003467</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Alliance Big Bands Rubber Bands. 12/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>0</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9948</Row_ID>
+    <Order_ID>CA-2017-121559</Order_ID>
+    <Order_Date>06/01/2017</Order_Date>
+    <Ship_Date>06/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HW-14935</Customer_ID>
+    <Customer_Name>Helen Wasserman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10003746</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon 4070 Series Pagoda Round Back Stacking Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1925.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>539.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9949</Row_ID>
+    <Order_ID>CA-2017-121559</Order_ID>
+    <Order_Date>06/01/2017</Order_Date>
+    <Ship_Date>06/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HW-14935</Customer_ID>
+    <Customer_Name>Helen Wasserman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002945</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Honeywell Enviracaire Portable HEPA Air Cleaner for 17' x 22' Room</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2405.2</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>793.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9950</Row_ID>
+    <Order_ID>CA-2017-121559</Order_ID>
+    <Order_Date>06/01/2017</Order_Date>
+    <Ship_Date>06/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HW-14935</Customer_ID>
+    <Customer_Name>Helen Wasserman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004568</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell LTO Ultrium - 800 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>83.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9951</Row_ID>
+    <Order_ID>CA-2017-121559</Order_ID>
+    <Order_Date>06/01/2017</Order_Date>
+    <Ship_Date>06/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HW-14935</Customer_ID>
+    <Customer_Name>Helen Wasserman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001714</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech MX Performance Wireless Mouse</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>39.89</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9952</Row_ID>
+    <Order_ID>CA-2017-121559</Order_ID>
+    <Order_Date>06/01/2017</Order_Date>
+    <Ship_Date>06/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HW-14935</Customer_ID>
+    <Customer_Name>Helen Wasserman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Indianapolis</City>
+    <State>Indiana</State>
+    <Postal_Code>46203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002072</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Cardinal Slant-D Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.38</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.69</Profit>
+    </Record>
+  </SalesData>

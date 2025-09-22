@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>2256</Row_ID>
+    <Order_ID>CA-2016-164091</Order_ID>
+    <Order_Date>17/09/2016</Order_Date>
+    <Ship_Date>22/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LA-16780</Customer_ID>
+    <Customer_Name>Laura Armstrong</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Bangor</City>
+    <State>Maine</State>
+    <Postal_Code>4401</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001944</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Wi-Ex zBoost YX540 Cellular Phone Signal Booster</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>437.85</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>131.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2257</Row_ID>
+    <Order_ID>CA-2016-164091</Order_ID>
+    <Order_Date>17/09/2016</Order_Date>
+    <Ship_Date>22/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LA-16780</Customer_ID>
+    <Customer_Name>Laura Armstrong</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Bangor</City>
+    <State>Maine</State>
+    <Postal_Code>4401</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004952</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>C-Line Cubicle Keepers Polyproplyene Holder w/Velcro Back. 8-1/2x11. 25/Bx</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>109.48</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>33.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4736</Row_ID>
+    <Order_ID>CA-2015-155054</Order_ID>
+    <Order_Date>13/06/2015</Order_Date>
+    <Ship_Date>19/06/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PS-19045</Customer_ID>
+    <Customer_Name>Penelope Sewall</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Lewiston</City>
+    <State>Maine</State>
+    <Postal_Code>4240</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004970</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>ACCOHIDE 3-Ring Binder. Blue. 1"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.26</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4737</Row_ID>
+    <Order_ID>CA-2015-155054</Order_ID>
+    <Order_Date>13/06/2015</Order_Date>
+    <Ship_Date>19/06/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PS-19045</Customer_ID>
+    <Customer_Name>Penelope Sewall</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Lewiston</City>
+    <State>Maine</State>
+    <Postal_Code>4240</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002824</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Recycled Easel Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.84</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4738</Row_ID>
+    <Order_ID>CA-2015-155054</Order_ID>
+    <Order_Date>13/06/2015</Order_Date>
+    <Ship_Date>19/06/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PS-19045</Customer_ID>
+    <Customer_Name>Penelope Sewall</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Lewiston</City>
+    <State>Maine</State>
+    <Postal_Code>4240</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003657</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Lenovo 17-Key USB Numeric Keypad</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>67.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.96</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9157</Row_ID>
+    <Order_ID>CA-2014-134215</Order_ID>
+    <Order_Date>08/04/2014</Order_Date>
+    <Ship_Date>08/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17395</Customer_ID>
+    <Customer_Name>Marina Lichtenstein</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Bangor</City>
+    <State>Maine</State>
+    <Postal_Code>4401</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001271</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Eureka The Boss Cordless Rechargeable Stick Vac</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>101.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>27.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9158</Row_ID>
+    <Order_ID>CA-2014-134215</Order_ID>
+    <Order_Date>08/04/2014</Order_Date>
+    <Ship_Date>08/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17395</Customer_ID>
+    <Customer_Name>Marina Lichtenstein</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Bangor</City>
+    <State>Maine</State>
+    <Postal_Code>4401</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004353</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Southworth 25% Cotton Premium Laser Paper and Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>259.74</Sales>
+    <Quantity>13</Quantity>
+    <Discount>0</Discount>
+    <Profit>124.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9159</Row_ID>
+    <Order_ID>CA-2014-134215</Order_ID>
+    <Order_Date>08/04/2014</Order_Date>
+    <Ship_Date>08/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17395</Customer_ID>
+    <Customer_Name>Marina Lichtenstein</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Bangor</City>
+    <State>Maine</State>
+    <Postal_Code>4401</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002473</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell 4.7GB DVD-R</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>255.42</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>104.72</Profit>
+    </Record>
+  </SalesData>

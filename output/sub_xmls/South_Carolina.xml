@@ -1,0 +1,1052 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>86</Row_ID>
+    <Order_ID>CA-2017-140088</Order_ID>
+    <Order_Date>28/05/2017</Order_Date>
+    <Ship_Date>30/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PO-18865</Customer_ID>
+    <Customer_Name>Patrick O'Donnell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000863</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Novimex Swivel Fabric Task Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>301.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>33.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>786</Row_ID>
+    <Order_ID>CA-2015-154921</Order_ID>
+    <Order_Date>23/05/2015</Order_Date>
+    <Ship_Date>28/05/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EA-14035</Customer_ID>
+    <Customer_Name>Erin Ashbrook</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-EN-10000056</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Cameo Buff Policy Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>186.69</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>87.74</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1565</Row_ID>
+    <Order_ID>CA-2014-116239</Order_ID>
+    <Order_Date>03/04/2014</Order_Date>
+    <Ship_Date>03/04/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>CL-12565</Customer_ID>
+    <Customer_Name>Clay Ludtke</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001370</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Sensible Storage WireTech Storage Systems</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>354.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1901</Row_ID>
+    <Order_ID>CA-2016-140543</Order_ID>
+    <Order_Date>29/06/2016</Order_Date>
+    <Ship_Date>29/06/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>Co-12640</Customer_ID>
+    <Customer_Name>Corey-Lock</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>South Carolina</State>
+    <Postal_Code>29501</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000563</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Bankers Box Stor/Drawer Steel Plus</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>191.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2400</Row_ID>
+    <Order_ID>CA-2017-147361</Order_ID>
+    <Order_Date>09/09/2017</Order_Date>
+    <Ship_Date>15/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SB-20290</Customer_ID>
+    <Customer_Name>Sean Braxton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>South Carolina</State>
+    <Postal_Code>29501</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001809</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Officeware Wire Shelving</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>628.81</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2401</Row_ID>
+    <Order_ID>CA-2017-147361</Order_ID>
+    <Order_Date>09/09/2017</Order_Date>
+    <Ship_Date>15/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SB-20290</Customer_ID>
+    <Customer_Name>Sean Braxton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>South Carolina</State>
+    <Postal_Code>29501</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002214</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>X-Rack File for Hanging Folders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>56.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2449</Row_ID>
+    <Order_ID>CA-2015-128027</Order_ID>
+    <Order_Date>14/09/2015</Order_Date>
+    <Ship_Date>17/09/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CM-12385</Customer_ID>
+    <Customer_Name>Christopher Martinez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>North Charleston</City>
+    <State>South Carolina</State>
+    <Postal_Code>29406</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001809</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Officeware Wire Shelving</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>269.49</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2554</Row_ID>
+    <Order_ID>CA-2016-155439</Order_ID>
+    <Order_Date>14/09/2016</Order_Date>
+    <Ship_Date>18/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PN-18775</Customer_ID>
+    <Customer_Name>Parhena Norris</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000029</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 224</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2593</Row_ID>
+    <Order_ID>CA-2017-128300</Order_ID>
+    <Order_Date>24/11/2017</Order_Date>
+    <Ship_Date>26/11/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RS-19765</Customer_ID>
+    <Customer_Name>Roland Schwarz</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Summerville</City>
+    <State>South Carolina</State>
+    <Postal_Code>29483</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002807</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Motorla HX550 Universal Bluetooth Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>79.1</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>39.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2594</Row_ID>
+    <Order_ID>CA-2017-128300</Order_ID>
+    <Order_Date>24/11/2017</Order_Date>
+    <Ship_Date>26/11/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RS-19765</Customer_ID>
+    <Customer_Name>Roland Schwarz</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Summerville</City>
+    <State>South Carolina</State>
+    <Postal_Code>29483</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001597</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Ledger-Size. Piano-Hinge Binder. 2". Blue</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>327.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>157.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2979</Row_ID>
+    <Order_ID>CA-2014-109232</Order_ID>
+    <Order_Date>13/01/2014</Order_Date>
+    <Ship_Date>16/01/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>ND-18370</Customer_ID>
+    <Customer_Name>Natalie DeCherney</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Mount Pleasant</City>
+    <State>South Carolina</State>
+    <Postal_Code>29464</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000422</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Highback Leather Tilter in Burgundy</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>545.94</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>87.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3171</Row_ID>
+    <Order_ID>CA-2017-107461</Order_ID>
+    <Order_Date>21/12/2017</Order_Date>
+    <Ship_Date>26/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PK-19075</Customer_ID>
+    <Customer_Name>Pete Kriz</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002003</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Presentation Index for Binding Systems</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>23.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3745</Row_ID>
+    <Order_ID>CA-2014-113047</Order_ID>
+    <Order_Date>24/10/2014</Order_Date>
+    <Ship_Date>24/10/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>AP-10915</Customer_ID>
+    <Customer_Name>Arthur Prichep</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Rock Hill</City>
+    <State>South Carolina</State>
+    <Postal_Code>29730</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-FA-10002763</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Advantus Map Pennant Flags and Round Head Tacks</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.85</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3773</Row_ID>
+    <Order_ID>CA-2014-115357</Order_ID>
+    <Order_Date>08/06/2014</Order_Date>
+    <Ship_Date>08/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RF-19735</Customer_ID>
+    <Customer_Name>Roland Fjeld</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000023</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell 74 Minute CD-R Spindle. 50/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>62.91</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4173</Row_ID>
+    <Order_ID>CA-2016-152163</Order_ID>
+    <Order_Date>07/01/2016</Order_Date>
+    <Ship_Date>07/01/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>JF-15355</Customer_ID>
+    <Customer_Name>Jay Fein</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002215</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Hanging View Binder. White. 1"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.2</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4174</Row_ID>
+    <Order_ID>CA-2016-152163</Order_ID>
+    <Order_Date>07/01/2016</Order_Date>
+    <Ship_Date>07/01/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>JF-15355</Customer_ID>
+    <Customer_Name>Jay Fein</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000788</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 210</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4175</Row_ID>
+    <Order_ID>CA-2016-152163</Order_ID>
+    <Order_Date>07/01/2016</Order_Date>
+    <Ship_Date>07/01/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>JF-15355</Customer_ID>
+    <Customer_Name>Jay Fein</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003364</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Binding Machine Supplies</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>58.34</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4177</Row_ID>
+    <Order_ID>CA-2014-128846</Order_ID>
+    <Order_Date>04/07/2014</Order_Date>
+    <Ship_Date>04/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RS-19765</Customer_ID>
+    <Customer_Name>Roland Schwarz</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003273</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>AT&amp;T TR1909W</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>629.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>163.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4178</Row_ID>
+    <Order_ID>CA-2014-128846</Order_ID>
+    <Order_Date>04/07/2014</Order_Date>
+    <Ship_Date>04/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RS-19765</Customer_ID>
+    <Customer_Name>Roland Schwarz</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000100</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1945</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>122.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>60.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4556</Row_ID>
+    <Order_ID>CA-2015-130218</Order_ID>
+    <Order_Date>23/03/2015</Order_Date>
+    <Ship_Date>26/03/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>SG-20470</Customer_ID>
+    <Customer_Name>Sheri Gordon</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>South Carolina</State>
+    <Postal_Code>29501</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-FA-10003112</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Staples</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>31.56</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4557</Row_ID>
+    <Order_ID>CA-2015-130218</Order_ID>
+    <Order_Date>23/03/2015</Order_Date>
+    <Ship_Date>26/03/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>SG-20470</Customer_ID>
+    <Customer_Name>Sheri Gordon</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>South Carolina</State>
+    <Postal_Code>29501</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002486</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Eldon Shelf Savers Cubes and Bins</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5193</Row_ID>
+    <Order_ID>CA-2014-101560</Order_ID>
+    <Order_Date>28/11/2014</Order_Date>
+    <Ship_Date>28/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CS-12250</Customer_ID>
+    <Customer_Name>Chris Selesnick</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003773</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Cleatmat Plus Chair Mats for High Pile Carpets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>397.6</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>43.74</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5194</Row_ID>
+    <Order_ID>CA-2014-101560</Order_ID>
+    <Order_Date>28/11/2014</Order_Date>
+    <Ship_Date>28/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CS-12250</Customer_ID>
+    <Customer_Name>Chris Selesnick</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001363</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1933</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>85.96</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>40.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5195</Row_ID>
+    <Order_ID>CA-2014-101560</Order_ID>
+    <Order_Date>28/11/2014</Order_Date>
+    <Ship_Date>28/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CS-12250</Customer_ID>
+    <Customer_Name>Chris Selesnick</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004757</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Crayola Colored Pencils</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5196</Row_ID>
+    <Order_ID>CA-2014-101560</Order_ID>
+    <Order_Date>28/11/2014</Order_Date>
+    <Ship_Date>28/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CS-12250</Customer_ID>
+    <Customer_Name>Chris Selesnick</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000309</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Twin Loop Wire Binding Elements. 9/16" Spine. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.66</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.37</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6008</Row_ID>
+    <Order_ID>CA-2017-129028</Order_ID>
+    <Order_Date>04/01/2017</Order_Date>
+    <Ship_Date>04/03/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>GB-14530</Customer_ID>
+    <Customer_Name>George Bell</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>South Carolina</State>
+    <Postal_Code>29501</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004006</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Deflect-o DuraMat Lighweight. Studded. Beveled Mat for Low Pile Carpeting</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>127.95</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6176</Row_ID>
+    <Order_ID>CA-2015-158421</Order_ID>
+    <Order_Date>21/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000309</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Comet Stacking Arm Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1690.04</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>422.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6177</Row_ID>
+    <Order_ID>CA-2015-158421</Order_ID>
+    <Order_Date>21/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002444</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Recycled Eldon Regeneration Jumbo File</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>85.96</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>24.07</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6178</Row_ID>
+    <Order_ID>CA-2015-158421</Order_ID>
+    <Order_Date>21/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-EN-10001453</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Tyvek Interoffice Envelopes. 9 1/2" x 12 1/2". 100/Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>121.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>57.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6179</Row_ID>
+    <Order_ID>CA-2015-158421</Order_ID>
+    <Order_Date>21/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001801</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 193</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>23.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6180</Row_ID>
+    <Order_ID>CA-2015-158421</Order_ID>
+    <Order_Date>21/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000563</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Bankers Box Stor/Drawer Steel Plus</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>63.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6181</Row_ID>
+    <Order_ID>CA-2015-158421</Order_ID>
+    <Order_Date>21/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000369</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>HTC One Mini</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>629.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>176.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6182</Row_ID>
+    <Order_ID>CA-2015-158421</Order_ID>
+    <Order_Date>21/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002538</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Grandstream GXP1160 VoIP phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>113.73</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>32.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6183</Row_ID>
+    <Order_ID>CA-2015-158421</Order_ID>
+    <Order_Date>21/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000050</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Angle-D Binders with Locking Rings. Label Holders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.6</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.86</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6184</Row_ID>
+    <Order_ID>CA-2015-158421</Order_ID>
+    <Order_Date>21/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004186</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Stur-D-Stor Shelving. Vertical 5-Shelf: 72"H x 36"W x 18 1/2"D</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>887.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6909</Row_ID>
+    <Order_ID>US-2017-135503</Order_ID>
+    <Order_Date>12/10/2017</Order_Date>
+    <Ship_Date>15/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JE-16165</Customer_ID>
+    <Customer_Name>Justin Ellison</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>North Charleston</City>
+    <State>South Carolina</State>
+    <Postal_Code>29406</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002364</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Expressions Wood Desk Accessories. Oak</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6963</Row_ID>
+    <Order_ID>CA-2016-157161</Order_ID>
+    <Order_Date>16/07/2016</Order_Date>
+    <Ship_Date>20/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JD-15895</Customer_ID>
+    <Customer_Name>Jonathan Doherty</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-EN-10001509</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Poly String Tie Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.2</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6964</Row_ID>
+    <Order_ID>CA-2016-157161</Order_ID>
+    <Order_Date>16/07/2016</Order_Date>
+    <Ship_Date>20/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JD-15895</Customer_ID>
+    <Customer_Name>Jonathan Doherty</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003338</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Eberhard Faber 3 1/2" Golf Pencils</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.32</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6965</Row_ID>
+    <Order_ID>CA-2016-157161</Order_ID>
+    <Order_Date>16/07/2016</Order_Date>
+    <Ship_Date>20/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JD-15895</Customer_ID>
+    <Customer_Name>Jonathan Doherty</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004728</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Turn Tabs Binder Tool for Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.1</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6966</Row_ID>
+    <Order_ID>CA-2016-157161</Order_ID>
+    <Order_Date>16/07/2016</Order_Date>
+    <Ship_Date>20/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JD-15895</Customer_ID>
+    <Customer_Name>Jonathan Doherty</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000358</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>75.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6967</Row_ID>
+    <Order_ID>CA-2016-157161</Order_ID>
+    <Order_Date>16/07/2016</Order_Date>
+    <Ship_Date>20/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JD-15895</Customer_ID>
+    <Customer_Name>Jonathan Doherty</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002764</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Recycled Pressboard Report Cover with Reinforced Top Hinge</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.46</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6968</Row_ID>
+    <Order_ID>CA-2016-157161</Order_ID>
+    <Order_Date>16/07/2016</Order_Date>
+    <Ship_Date>20/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JD-15895</Customer_ID>
+    <Customer_Name>Jonathan Doherty</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>South Carolina</State>
+    <Postal_Code>29203</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001461</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>HP Office Paper (20Lb. and 87 Bright)</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>60.12</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>28.86</Profit>
+    </Record>
+  </SalesData>

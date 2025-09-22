@@ -1,0 +1,302 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>2314</Row_ID>
+    <Order_ID>CA-2017-122035</Order_ID>
+    <Order_Date>20/07/2017</Order_Date>
+    <Ship_Date>25/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-13825</Customer_ID>
+    <Customer_Name>Elizabeth Moffitt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Sioux Falls</City>
+    <State>South Dakota</State>
+    <Postal_Code>57103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10004093</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 486</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.62</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2315</Row_ID>
+    <Order_ID>CA-2017-122035</Order_ID>
+    <Order_Date>20/07/2017</Order_Date>
+    <Ship_Date>25/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-13825</Customer_ID>
+    <Customer_Name>Elizabeth Moffitt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Sioux Falls</City>
+    <State>South Dakota</State>
+    <Postal_Code>57103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002118</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>1.7 Cubic Foot Compact "Cube" Office Refrigerators</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>416.32</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>112.41</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2316</Row_ID>
+    <Order_ID>CA-2017-122035</Order_ID>
+    <Order_Date>20/07/2017</Order_Date>
+    <Ship_Date>25/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-13825</Customer_ID>
+    <Customer_Name>Elizabeth Moffitt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Sioux Falls</City>
+    <State>South Dakota</State>
+    <Postal_Code>57103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000404</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Printable Repositionable Plastic Tabs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>43</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>20.21</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2317</Row_ID>
+    <Order_ID>CA-2017-122035</Order_ID>
+    <Order_Date>20/07/2017</Order_Date>
+    <Ship_Date>25/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-13825</Customer_ID>
+    <Customer_Name>Elizabeth Moffitt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Sioux Falls</City>
+    <State>South Dakota</State>
+    <Postal_Code>57103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10003833</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Novimex Fabric Task Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>182.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>27.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2318</Row_ID>
+    <Order_ID>CA-2017-122035</Order_ID>
+    <Order_Date>20/07/2017</Order_Date>
+    <Ship_Date>25/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-13825</Customer_ID>
+    <Customer_Name>Elizabeth Moffitt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Sioux Falls</City>
+    <State>South Dakota</State>
+    <Postal_Code>57103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002072</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Cardinal Slant-D Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>60.83</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>30.42</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2319</Row_ID>
+    <Order_ID>CA-2017-122035</Order_ID>
+    <Order_Date>20/07/2017</Order_Date>
+    <Ship_Date>25/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-13825</Customer_ID>
+    <Customer_Name>Elizabeth Moffitt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Sioux Falls</City>
+    <State>South Dakota</State>
+    <Postal_Code>57103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003095</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech G35 7.1-Channel Surround Sound Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>389.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>132.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2856</Row_ID>
+    <Order_ID>CA-2017-169810</Order_ID>
+    <Order_Date>25/07/2017</Order_Date>
+    <Ship_Date>31/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RB-19360</Customer_ID>
+    <Customer_Name>Raymond Buch</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Sioux Falls</City>
+    <State>South Dakota</State>
+    <Postal_Code>57103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003663</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 498</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>20.23</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3270</Row_ID>
+    <Order_ID>CA-2014-115980</Order_ID>
+    <Order_Date>15/07/2014</Order_Date>
+    <Ship_Date>19/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>VW-21775</Customer_ID>
+    <Customer_Name>Victoria Wilson</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Sioux Falls</City>
+    <State>South Dakota</State>
+    <Postal_Code>57103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003709</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell 4.7GB DVD-R 5/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.31</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3271</Row_ID>
+    <Order_ID>CA-2014-115980</Order_ID>
+    <Order_Date>15/07/2014</Order_Date>
+    <Ship_Date>19/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>VW-21775</Customer_ID>
+    <Customer_Name>Victoria Wilson</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Sioux Falls</City>
+    <State>South Dakota</State>
+    <Postal_Code>57103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-FA-10000304</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Advantus Push Pins</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.54</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8150</Row_ID>
+    <Order_ID>CA-2014-167997</Order_ID>
+    <Order_Date>26/01/2014</Order_Date>
+    <Ship_Date>29/01/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CA-11965</Customer_ID>
+    <Customer_Name>Carol Adams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Rapid City</City>
+    <State>South Dakota</State>
+    <Postal_Code>57701</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001758</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones 14 Line Acrylic Coated Pressboard Data Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.02</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8151</Row_ID>
+    <Order_ID>CA-2014-167997</Order_ID>
+    <Order_Date>26/01/2014</Order_Date>
+    <Ship_Date>29/01/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CA-11965</Customer_ID>
+    <Customer_Name>Carol Adams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Rapid City</City>
+    <State>South Dakota</State>
+    <Postal_Code>57701</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-BO-10004409</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Safco Value Mate Series Steel Bookcases. Baked Enamel Finish on Steel. Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>141.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>39.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9261</Row_ID>
+    <Order_ID>CA-2017-167976</Order_ID>
+    <Order_Date>11/11/2017</Order_Date>
+    <Ship_Date>14/11/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JL-15505</Customer_ID>
+    <Customer_Name>Jeremy Lonsdale</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Aberdeen</City>
+    <State>South Dakota</State>
+    <Postal_Code>57401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-SU-10004661</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acme Titanium Bonded Scissors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.5</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.63</Profit>
+    </Record>
+  </SalesData>

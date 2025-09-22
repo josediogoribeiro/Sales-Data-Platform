@@ -1,0 +1,1652 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>145</Row_ID>
+    <Order_ID>CA-2017-155376</Order_ID>
+    <Order_Date>22/12/2017</Order_Date>
+    <Ship_Date>27/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SG-20080</Customer_ID>
+    <Customer_Name>Sandra Glassco</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Independence</City>
+    <State>Missouri</State>
+    <Postal_Code>64055</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001058</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Sanyo 2.5 Cubic Foot Mid-Size Office Refrigerators</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>839.43</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>218.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>511</Row_ID>
+    <Order_ID>CA-2017-135307</Order_ID>
+    <Order_Date>26/11/2017</Order_Date>
+    <Ship_Date>27/11/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>LS-17245</Customer_ID>
+    <Customer_Name>Lynn Smith</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Gladstone</City>
+    <State>Missouri</State>
+    <Postal_Code>64118</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001290</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Executive Impressions Supervisor Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>126.3</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>40.42</Profit>
+    </Record>
+  <Record>
+    <Row_ID>512</Row_ID>
+    <Order_ID>CA-2017-135307</Order_ID>
+    <Order_Date>26/11/2017</Order_Date>
+    <Ship_Date>27/11/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>LS-17245</Customer_ID>
+    <Customer_Name>Lynn Smith</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Gladstone</City>
+    <State>Missouri</State>
+    <Postal_Code>64118</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002399</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>SanDisk Cruzer 32 GB USB Flash Drive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>38.04</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1037</Row_ID>
+    <Order_ID>CA-2016-113061</Order_ID>
+    <Order_Date>22/04/2016</Order_Date>
+    <Ship_Date>26/04/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EL-13735</Customer_ID>
+    <Customer_Name>Ed Ludwig</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Jefferson City</City>
+    <State>Missouri</State>
+    <Postal_Code>65109</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003975</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Advantage Chair Mats for Low to Medium Pile Carpets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>86.62</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.66</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1041</Row_ID>
+    <Order_ID>CA-2016-127670</Order_ID>
+    <Order_Date>20/03/2016</Order_Date>
+    <Ship_Date>24/03/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19660</Customer_ID>
+    <Customer_Name>Robert Dilbeck</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Saint Peters</City>
+    <State>Missouri</State>
+    <Postal_Code>63376</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-TA-10001095</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Chromcraft Round Conference Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>697.16</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>146.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1959</Row_ID>
+    <Order_ID>CA-2017-110905</Order_ID>
+    <Order_Date>09/10/2017</Order_Date>
+    <Ship_Date>09/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003669</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>3M Organizer Strips</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.2</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1960</Row_ID>
+    <Order_ID>CA-2017-110905</Order_ID>
+    <Order_Date>09/10/2017</Order_Date>
+    <Ship_Date>09/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10004785</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Holmes Replacement Filter for HEPA Air Cleaner. Medium Room</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.99</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.62</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1961</Row_ID>
+    <Order_ID>CA-2017-110905</Order_ID>
+    <Order_Date>09/10/2017</Order_Date>
+    <Ship_Date>09/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003023</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech G105 Gaming Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>296.85</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>53.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1962</Row_ID>
+    <Order_ID>CA-2017-110905</Order_ID>
+    <Order_Date>09/10/2017</Order_Date>
+    <Ship_Date>09/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002217</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Imation Clip USB flash drive - 8 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>112.8</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1963</Row_ID>
+    <Order_ID>CA-2017-110905</Order_ID>
+    <Order_Date>09/10/2017</Order_Date>
+    <Ship_Date>09/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002954</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Newell 3-Hole Punched Plastic Slotted Magazine Holders for Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.71</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1964</Row_ID>
+    <Order_ID>CA-2017-110905</Order_ID>
+    <Order_Date>09/10/2017</Order_Date>
+    <Ship_Date>09/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002586</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1970</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1965</Row_ID>
+    <Order_ID>CA-2017-110905</Order_ID>
+    <Order_Date>09/10/2017</Order_Date>
+    <Ship_Date>09/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000025</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Stor/Drawer Steel Plus Storage Drawers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>286.29</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1966</Row_ID>
+    <Order_ID>CA-2017-110905</Order_ID>
+    <Order_Date>09/10/2017</Order_Date>
+    <Ship_Date>09/10/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RW-19690</Customer_ID>
+    <Customer_Name>Robert Waldorf</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10003281</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Acco 6 Outlet Guardian Standard Surge Suppressor</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.18</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1988</Row_ID>
+    <Order_ID>CA-2015-127509</Order_ID>
+    <Order_Date>11/09/2015</Order_Date>
+    <Ship_Date>13/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AS-10090</Customer_ID>
+    <Customer_Name>Adam Shillingsburg</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002393</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Binder Posts</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.22</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.92</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1989</Row_ID>
+    <Order_ID>CA-2015-127509</Order_ID>
+    <Order_Date>11/09/2015</Order_Date>
+    <Ship_Date>13/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AS-10090</Customer_ID>
+    <Customer_Name>Adam Shillingsburg</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-TA-10002855</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Bevis Round Conference Table Top &amp; Single Column Base</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1024.38</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>215.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1990</Row_ID>
+    <Order_ID>CA-2015-127509</Order_ID>
+    <Order_Date>11/09/2015</Order_Date>
+    <Ship_Date>13/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AS-10090</Customer_ID>
+    <Customer_Name>Adam Shillingsburg</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10000781</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>#10- 4 1/8" x 9 1/2" Recycled Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>26.22</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1991</Row_ID>
+    <Order_ID>CA-2015-127509</Order_ID>
+    <Order_Date>11/09/2015</Order_Date>
+    <Ship_Date>13/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AS-10090</Customer_ID>
+    <Customer_Name>Adam Shillingsburg</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002160</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1978</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.34</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.5</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2006</Row_ID>
+    <Order_ID>CA-2014-111150</Order_ID>
+    <Order_Date>31/12/2014</Order_Date>
+    <Ship_Date>01/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RW-19630</Customer_ID>
+    <Customer_Name>Rob Williams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000034</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>BIC Brite Liner Grip Highlighters. Assorted. 5/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.68</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2007</Row_ID>
+    <Order_ID>CA-2014-111150</Order_ID>
+    <Order_Date>31/12/2014</Order_Date>
+    <Ship_Date>01/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RW-19630</Customer_ID>
+    <Customer_Name>Rob Williams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000290</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Sabrent 4-Port USB 2.0 Hub</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>47.53</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2152</Row_ID>
+    <Order_ID>CA-2014-167360</Order_ID>
+    <Order_Date>24/11/2014</Order_Date>
+    <Ship_Date>29/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RB-19435</Customer_ID>
+    <Customer_Name>Richard Bierner</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Saint Louis</City>
+    <State>Missouri</State>
+    <Postal_Code>63116</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001772</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Mini Travel Drive 16 GB USB 2.0 Flash Drive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>111.79</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>43.6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2402</Row_ID>
+    <Order_ID>CA-2017-145877</Order_ID>
+    <Order_Date>04/01/2017</Order_Date>
+    <Ship_Date>04/04/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AS-10090</Customer_ID>
+    <Customer_Name>Adam Shillingsburg</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000649</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Hanging Personal Folder File</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>94.2</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2403</Row_ID>
+    <Order_ID>CA-2017-145877</Order_ID>
+    <Order_Date>04/01/2017</Order_Date>
+    <Ship_Date>04/04/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AS-10090</Customer_ID>
+    <Customer_Name>Adam Shillingsburg</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10001990</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Staple envelope</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>28.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2623</Row_ID>
+    <Order_ID>CA-2014-164861</Order_ID>
+    <Order_Date>12/03/2014</Order_Date>
+    <Ship_Date>12/06/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MC-17635</Customer_ID>
+    <Customer_Name>Matthew Clasen</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Saint Louis</City>
+    <State>Missouri</State>
+    <Postal_Code>63116</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001972</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 214</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>25.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2663</Row_ID>
+    <Order_ID>CA-2017-159604</Order_ID>
+    <Order_Date>14/04/2017</Order_Date>
+    <Ship_Date>15/04/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CL-12700</Customer_ID>
+    <Customer_Name>Craig Leslie</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003460</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco 3-Hole Punch</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3108</Row_ID>
+    <Order_ID>CA-2016-121671</Order_ID>
+    <Order_Date>17/07/2016</Order_Date>
+    <Ship_Date>22/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10480</Customer_ID>
+    <Customer_Name>Andrew Allen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001471</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Strathmore Photo Frame Cards</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.93</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3109</Row_ID>
+    <Order_ID>CA-2016-121671</Order_ID>
+    <Order_Date>17/07/2016</Order_Date>
+    <Ship_Date>22/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10480</Customer_ID>
+    <Customer_Name>Andrew Allen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002344</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Carina 42"Hx23 3/4"W Media Storage Unit</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>242.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.86</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3110</Row_ID>
+    <Order_ID>CA-2016-121671</Order_ID>
+    <Order_Date>17/07/2016</Order_Date>
+    <Ship_Date>22/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10480</Customer_ID>
+    <Customer_Name>Andrew Allen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001892</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Rediform Wirebound "Phone Memo" Message Book. 11 x 5-3/4</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.64</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.74</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3111</Row_ID>
+    <Order_ID>CA-2016-121671</Order_ID>
+    <Order_Date>17/07/2016</Order_Date>
+    <Ship_Date>22/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10480</Customer_ID>
+    <Customer_Name>Andrew Allen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001934</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1993</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>51.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>25.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3112</Row_ID>
+    <Order_ID>CA-2016-121671</Order_ID>
+    <Order_Date>17/07/2016</Order_Date>
+    <Ship_Date>22/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10480</Customer_ID>
+    <Customer_Name>Andrew Allen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000078</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Tennsco 6- and 18-Compartment Lockers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>265.17</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>47.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3567</Row_ID>
+    <Order_ID>CA-2017-103877</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>14/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19660</Customer_ID>
+    <Customer_Name>Robert Dilbeck</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Independence</City>
+    <State>Missouri</State>
+    <Postal_Code>64055</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003650</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC DocuBind 300 Electric Binding Machine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1577.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>757.41</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3851</Row_ID>
+    <Order_ID>CA-2015-142377</Order_ID>
+    <Order_Date>12/04/2015</Order_Date>
+    <Ship_Date>12/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MS-17980</Customer_ID>
+    <Customer_Name>Michael Stewart</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001970</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1881</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>85.96</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>40.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4511</Row_ID>
+    <Order_ID>CA-2016-119935</Order_ID>
+    <Order_Date>11/10/2016</Order_Date>
+    <Ship_Date>14/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16225</Customer_ID>
+    <Customer_Name>Kalyca Meade</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001085</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>3M Polarizing Light Filter Sleeves</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>37.3</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4512</Row_ID>
+    <Order_ID>CA-2016-119935</Order_ID>
+    <Order_Date>11/10/2016</Order_Date>
+    <Ship_Date>14/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16225</Customer_ID>
+    <Customer_Name>Kalyca Meade</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001597</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Ledger-Size. Piano-Hinge Binder. 2". Blue</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>81.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>39.34</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5155</Row_ID>
+    <Order_ID>US-2015-124219</Order_ID>
+    <Order_Date>08/07/2015</Order_Date>
+    <Ship_Date>08/08/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>KW-16570</Customer_ID>
+    <Customer_Name>Kelly Williams</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Kirkwood</City>
+    <State>Missouri</State>
+    <Postal_Code>63122</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002215</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Hanging View Binder. White. 1"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>28.4</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.06</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5156</Row_ID>
+    <Order_ID>US-2015-124219</Order_ID>
+    <Order_Date>08/07/2015</Order_Date>
+    <Ship_Date>08/08/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>KW-16570</Customer_ID>
+    <Customer_Name>Kelly Williams</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Kirkwood</City>
+    <State>Missouri</State>
+    <Postal_Code>63122</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000305</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tenex V2T-RE Standard Weight Series Chair Mat. 45" x 53". Lip 25" x 12"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>212.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>34.07</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5222</Row_ID>
+    <Order_ID>CA-2017-117401</Order_ID>
+    <Order_Date>18/05/2017</Order_Date>
+    <Ship_Date>22/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PP-18955</Customer_ID>
+    <Customer_Name>Paul Prost</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10000938</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Avanti 1.7 Cu. Ft. Refrigerator</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>706.86</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>197.92</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5223</Row_ID>
+    <Order_ID>CA-2017-117401</Order_ID>
+    <Order_Date>18/05/2017</Order_Date>
+    <Ship_Date>22/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PP-18955</Customer_ID>
+    <Customer_Name>Paul Prost</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003555</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Motorola HK250 Universal Bluetooth Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>114.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.3</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5224</Row_ID>
+    <Order_ID>CA-2017-117401</Order_ID>
+    <Order_Date>18/05/2017</Order_Date>
+    <Ship_Date>22/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PP-18955</Customer_ID>
+    <Customer_Name>Paul Prost</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001267</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Universal Recycled Hanging Pressboard Report Binders. Letter Size</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>43.19</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>20.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5773</Row_ID>
+    <Order_ID>CA-2015-158939</Order_ID>
+    <Order_Date>26/11/2015</Order_Date>
+    <Ship_Date>26/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EA-14035</Customer_ID>
+    <Customer_Name>Erin Ashbrook</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-CO-10002313</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Canon PC1080F Personal Copier</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>599.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>234</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6173</Row_ID>
+    <Order_ID>US-2014-106299</Order_ID>
+    <Order_Date>08/02/2014</Order_Date>
+    <Ship_Date>08/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NZ-18565</Customer_ID>
+    <Customer_Name>Nick Zandusky</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001758</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones 14 Line Acrylic Coated Pressboard Data Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>26.7</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6174</Row_ID>
+    <Order_ID>US-2014-106299</Order_ID>
+    <Order_Date>08/02/2014</Order_Date>
+    <Ship_Date>08/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NZ-18565</Customer_ID>
+    <Customer_Name>Nick Zandusky</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003237</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Micro Travel Drive 4 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.2</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6175</Row_ID>
+    <Order_ID>US-2014-106299</Order_ID>
+    <Order_Date>08/02/2014</Order_Date>
+    <Ship_Date>08/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NZ-18565</Customer_ID>
+    <Customer_Name>Nick Zandusky</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002011</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Smead Adjustable Mobile File Trolley with Lockable Top</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>838.38</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>226.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6619</Row_ID>
+    <Order_ID>US-2017-167402</Order_ID>
+    <Order_Date>13/01/2017</Order_Date>
+    <Ship_Date>18/01/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CP-12085</Customer_ID>
+    <Customer_Name>Cathy Prescott</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004983</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 23</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>32.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6620</Row_ID>
+    <Order_ID>US-2017-167402</Order_ID>
+    <Order_Date>13/01/2017</Order_Date>
+    <Ship_Date>18/01/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CP-12085</Customer_ID>
+    <Customer_Name>Cathy Prescott</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004010</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Hunt Boston Vacuum Mount KS Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>209.94</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>54.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6621</Row_ID>
+    <Order_ID>US-2017-167402</Order_ID>
+    <Order_Date>13/01/2017</Order_Date>
+    <Ship_Date>18/01/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CP-12085</Customer_ID>
+    <Customer_Name>Cathy Prescott</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-SU-10002881</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Martin Yale Chadless Opener Electric Letter Opener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4164.05</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>83.28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6622</Row_ID>
+    <Order_ID>US-2017-167402</Order_ID>
+    <Order_Date>13/01/2017</Order_Date>
+    <Ship_Date>18/01/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CP-12085</Customer_ID>
+    <Customer_Name>Cathy Prescott</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-BO-10001608</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Hon Metal Bookcases. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>212.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>53.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6633</Row_ID>
+    <Order_ID>US-2016-146857</Order_ID>
+    <Order_Date>05/06/2016</Order_Date>
+    <Ship_Date>05/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BE-11455</Customer_ID>
+    <Customer_Name>Brad Eason</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001205</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 5 Outlet SurgeMaster Power Centers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>54.48</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7141</Row_ID>
+    <Order_ID>CA-2017-128783</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>09/07/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>TG-21640</Customer_ID>
+    <Customer_Name>Trudy Glocke</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Saint Charles</City>
+    <State>Missouri</State>
+    <Postal_Code>63301</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002473</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell 4.7GB DVD-R</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>113.52</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>46.54</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7142</Row_ID>
+    <Order_ID>CA-2017-128783</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>09/07/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>TG-21640</Customer_ID>
+    <Customer_Name>Trudy Glocke</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Saint Charles</City>
+    <State>Missouri</State>
+    <Postal_Code>63301</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003623</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DataProducts Ampli Magnifier Task Lamp. Black.</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>135.3</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>37.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8020</Row_ID>
+    <Order_ID>CA-2017-167227</Order_ID>
+    <Order_Date>11/02/2017</Order_Date>
+    <Ship_Date>11/05/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>NP-18670</Customer_ID>
+    <Customer_Name>Nora Paige</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Saint Louis</City>
+    <State>Missouri</State>
+    <Postal_Code>63116</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001962</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Black &amp; Decker Filter for Double Action Dustbuster Cordless Vac BLDV7210</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>83.9</Sales>
+    <Quantity>10</Quantity>
+    <Discount>0</Discount>
+    <Profit>20.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8021</Row_ID>
+    <Order_ID>CA-2017-167227</Order_ID>
+    <Order_Date>11/02/2017</Order_Date>
+    <Ship_Date>11/05/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>NP-18670</Customer_ID>
+    <Customer_Name>Nora Paige</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Saint Louis</City>
+    <State>Missouri</State>
+    <Postal_Code>63116</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001838</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Adams Telephone Message Book W/Dividers/Space For Phone Numbers. 5 1/4"X8 1/2". 300/Messages</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8732</Row_ID>
+    <Order_ID>CA-2015-111017</Order_ID>
+    <Order_Date>31/07/2015</Order_Date>
+    <Ship_Date>31/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20695</Customer_ID>
+    <Customer_Name>Steve Chapman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Saint Louis</City>
+    <State>Missouri</State>
+    <Postal_Code>63116</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-SU-10002573</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acme 10" Easy Grip Assistive Scissors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>52.59</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8829</Row_ID>
+    <Order_ID>CA-2015-115168</Order_ID>
+    <Order_Date>06/05/2015</Order_Date>
+    <Ship_Date>06/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BB-11545</Customer_ID>
+    <Customer_Name>Brenda Bowman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Saint Charles</City>
+    <State>Missouri</State>
+    <Postal_Code>63301</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000528</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1981</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8890</Row_ID>
+    <Order_ID>CA-2016-147256</Order_ID>
+    <Order_Date>17/10/2016</Order_Date>
+    <Ship_Date>21/10/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FC-14245</Customer_ID>
+    <Customer_Name>Frank Carlisle</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003072</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Panasonic KX-TG9541B DECT 6.0 Digital 2-Line Expandable Cordless Phone With Digital Answering System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>449.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>220.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8891</Row_ID>
+    <Order_ID>CA-2016-147256</Order_ID>
+    <Order_Date>17/10/2016</Order_Date>
+    <Ship_Date>21/10/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FC-14245</Customer_ID>
+    <Customer_Name>Frank Carlisle</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10003057</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Honeywell Enviracaire Portable HEPA Air Cleaner for 16' x 20' Room</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1927.59</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>751.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8990</Row_ID>
+    <Order_ID>US-2015-128587</Order_ID>
+    <Order_Date>24/12/2015</Order_Date>
+    <Ship_Date>30/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HM-14860</Customer_ID>
+    <Customer_Name>Harry Marie</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003026</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Regeneration Recycled Desk Accessories. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8991</Row_ID>
+    <Order_ID>US-2015-128587</Order_ID>
+    <Order_Date>24/12/2015</Order_Date>
+    <Ship_Date>30/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HM-14860</Customer_ID>
+    <Customer_Name>Harry Marie</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-CO-10003763</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Canon PC1060 Personal Laser Copier</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4899.93</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>2302.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9073</Row_ID>
+    <Order_ID>CA-2016-142524</Order_ID>
+    <Order_Date>09/04/2016</Order_Date>
+    <Ship_Date>09/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MB-18085</Customer_ID>
+    <Customer_Name>Mick Brown</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003286</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Staple envelope</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9074</Row_ID>
+    <Order_ID>CA-2016-142524</Order_ID>
+    <Order_Date>09/04/2016</Order_Date>
+    <Ship_Date>09/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MB-18085</Customer_ID>
+    <Customer_Name>Mick Brown</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Missouri</State>
+    <Postal_Code>65807</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000109</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Sony Micro Vault Click 16 GB USB 2.0 Flash Drive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>279.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>67.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9255</Row_ID>
+    <Order_ID>CA-2014-168368</Order_ID>
+    <Order_Date>02/11/2014</Order_Date>
+    <Ship_Date>02/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GA-14725</Customer_ID>
+    <Customer_Name>Guy Armstrong</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001146</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Value Mid-Back Manager's Chair. Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>60.89</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9256</Row_ID>
+    <Order_ID>CA-2014-168368</Order_ID>
+    <Order_Date>02/11/2014</Order_Date>
+    <Ship_Date>02/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GA-14725</Customer_ID>
+    <Customer_Name>Guy Armstrong</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10004853</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 483</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9257</Row_ID>
+    <Order_ID>CA-2014-168368</Order_ID>
+    <Order_Date>02/11/2014</Order_Date>
+    <Ship_Date>02/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GA-14725</Customer_ID>
+    <Customer_Name>Guy Armstrong</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004728</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Turn Tabs Binder Tool for Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.64</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9258</Row_ID>
+    <Order_ID>CA-2014-168368</Order_ID>
+    <Order_Date>02/11/2014</Order_Date>
+    <Ship_Date>02/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GA-14725</Customer_ID>
+    <Customer_Name>Guy Armstrong</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002298</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Rubbermaid ClusterMat Chairmats. Mat Size- 66" x 60". Lip 20" x 11" -90 Degree Angle</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>332.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>53.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9259</Row_ID>
+    <Order_ID>CA-2014-168368</Order_ID>
+    <Order_Date>02/11/2014</Order_Date>
+    <Ship_Date>02/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GA-14725</Customer_ID>
+    <Customer_Name>Guy Armstrong</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004654</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>VariCap6 Expandable Binder</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>51.9</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>24.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9260</Row_ID>
+    <Order_ID>CA-2014-168368</Order_ID>
+    <Order_Date>02/11/2014</Order_Date>
+    <Ship_Date>02/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GA-14725</Customer_ID>
+    <Customer_Name>Guy Armstrong</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Columbia</City>
+    <State>Missouri</State>
+    <Postal_Code>65203</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002583</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Neat Ideas Storage Cubes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>64.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9366</Row_ID>
+    <Order_ID>US-2014-166828</Order_ID>
+    <Order_Date>22/08/2014</Order_Date>
+    <Ship_Date>25/08/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>JF-15415</Customer_ID>
+    <Customer_Name>Jennifer Ferguson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Saint Charles</City>
+    <State>Missouri</State>
+    <Postal_Code>63301</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001846</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1899</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.66</Profit>
+    </Record>
+  </SalesData>

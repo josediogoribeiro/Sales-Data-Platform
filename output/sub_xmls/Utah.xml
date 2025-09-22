@@ -1,0 +1,1327 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>18</Row_ID>
+    <Order_ID>CA-2014-167164</Order_ID>
+    <Order_Date>13/05/2014</Order_Date>
+    <Ship_Date>15/05/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AG-10270</Customer_ID>
+    <Customer_Name>Alejandro Grove</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>West Jordan</City>
+    <State>Utah</State>
+    <Postal_Code>84084</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000107</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Super Stor/Drawer</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>55.5</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>25</Row_ID>
+    <Order_ID>CA-2015-106320</Order_ID>
+    <Order_Date>25/09/2015</Order_Date>
+    <Ship_Date>30/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EB-13870</Customer_ID>
+    <Customer_Name>Emily Burns</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Orem</City>
+    <State>Utah</State>
+    <Postal_Code>84057</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-TA-10000577</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Bretford CR4500 Series Slim Rectangular Table</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1044.63</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>240.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>340</Row_ID>
+    <Order_ID>CA-2015-128167</Order_ID>
+    <Order_Date>22/06/2015</Order_Date>
+    <Ship_Date>26/06/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KL-16645</Customer_ID>
+    <Customer_Name>Ken Lonsdale</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Layton</City>
+    <State>Utah</State>
+    <Postal_Code>84041</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-FA-10000490</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>OIC Binder Clips. Mini. 1/4" Capacity. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>719</Row_ID>
+    <Order_ID>CA-2014-104472</Order_ID>
+    <Order_Date>06/02/2014</Order_Date>
+    <Ship_Date>06/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CK-12325</Customer_ID>
+    <Customer_Name>Christine Kargatis</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Orem</City>
+    <State>Utah</State>
+    <Postal_Code>84057</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001658</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Standard Therm-A-Bind Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>59.81</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>19.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>720</Row_ID>
+    <Order_ID>CA-2014-104472</Order_ID>
+    <Order_Date>06/02/2014</Order_Date>
+    <Ship_Date>06/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CK-12325</Customer_ID>
+    <Customer_Name>Christine Kargatis</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Orem</City>
+    <State>Utah</State>
+    <Postal_Code>84057</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000246</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Aluminum Document Frame</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>73.32</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1375</Row_ID>
+    <Order_ID>CA-2015-120362</Order_ID>
+    <Order_Date>14/09/2015</Order_Date>
+    <Ship_Date>19/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CA-12265</Customer_ID>
+    <Customer_Name>Christina Anderson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-TA-10003008</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Lesro Round Back Collection Coffee Table. End Table</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>912.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>118.66</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1376</Row_ID>
+    <Order_ID>CA-2014-126361</Order_ID>
+    <Order_Date>08/04/2014</Order_Date>
+    <Ship_Date>08/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>VD-21670</Customer_ID>
+    <Customer_Name>Valerie Dominguez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Pleasant Grove</City>
+    <State>Utah</State>
+    <Postal_Code>84062</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AP-10003590</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Hoover WindTunnel Plus Canister Vacuum</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>1089.75</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>305.13</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1377</Row_ID>
+    <Order_ID>CA-2014-126361</Order_ID>
+    <Order_Date>08/04/2014</Order_Date>
+    <Ship_Date>08/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>VD-21670</Customer_ID>
+    <Customer_Name>Valerie Dominguez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Pleasant Grove</City>
+    <State>Utah</State>
+    <Postal_Code>84062</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000806</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1934</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>447.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>219.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1378</Row_ID>
+    <Order_ID>CA-2014-126361</Order_ID>
+    <Order_Date>08/04/2014</Order_Date>
+    <Ship_Date>08/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>VD-21670</Customer_ID>
+    <Customer_Name>Valerie Dominguez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Pleasant Grove</City>
+    <State>Utah</State>
+    <Postal_Code>84062</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000896</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 329</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>16.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1379</Row_ID>
+    <Order_ID>CA-2014-126361</Order_ID>
+    <Order_Date>08/04/2014</Order_Date>
+    <Ship_Date>08/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>VD-21670</Customer_ID>
+    <Customer_Name>Valerie Dominguez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Pleasant Grove</City>
+    <State>Utah</State>
+    <Postal_Code>84062</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002310</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Panasonic KX T7731-B Digital phone</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>399.96</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1380</Row_ID>
+    <Order_ID>CA-2014-126361</Order_ID>
+    <Order_Date>08/04/2014</Order_Date>
+    <Ship_Date>08/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>VD-21670</Customer_ID>
+    <Customer_Name>Valerie Dominguez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Pleasant Grove</City>
+    <State>Utah</State>
+    <Postal_Code>84062</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002289</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Safco Wire Cube Shelving System. For Use as 4 or 5 14" Cubes. Black</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>158.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1381</Row_ID>
+    <Order_ID>CA-2014-126361</Order_ID>
+    <Order_Date>08/04/2014</Order_Date>
+    <Ship_Date>08/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>VD-21670</Customer_ID>
+    <Customer_Name>Valerie Dominguez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Pleasant Grove</City>
+    <State>Utah</State>
+    <Postal_Code>84062</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002852</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Standard Transparent Covers</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>13.18</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>4.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2176</Row_ID>
+    <Order_ID>CA-2016-125738</Order_ID>
+    <Order_Date>15/10/2016</Order_Date>
+    <Ship_Date>21/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PB-18805</Customer_ID>
+    <Customer_Name>Patrick Bzostek</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salt Lake City</City>
+    <State>Utah</State>
+    <Postal_Code>84106</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000740</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1982</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.01</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2177</Row_ID>
+    <Order_ID>CA-2016-125738</Order_ID>
+    <Order_Date>15/10/2016</Order_Date>
+    <Ship_Date>21/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PB-18805</Customer_ID>
+    <Customer_Name>Patrick Bzostek</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salt Lake City</City>
+    <State>Utah</State>
+    <Postal_Code>84106</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003001</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1986</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>60.12</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>28.86</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2178</Row_ID>
+    <Order_ID>CA-2016-125738</Order_ID>
+    <Order_Date>15/10/2016</Order_Date>
+    <Ship_Date>21/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PB-18805</Customer_ID>
+    <Customer_Name>Patrick Bzostek</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salt Lake City</City>
+    <State>Utah</State>
+    <Postal_Code>84106</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001628</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco Data Flex Cable Posts For Top &amp; Bottom Load Binders. 6" Capacity</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>41.72</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>13.04</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2179</Row_ID>
+    <Order_ID>CA-2016-125738</Order_ID>
+    <Order_Date>15/10/2016</Order_Date>
+    <Ship_Date>21/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PB-18805</Customer_ID>
+    <Customer_Name>Patrick Bzostek</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salt Lake City</City>
+    <State>Utah</State>
+    <Postal_Code>84106</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001509</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Recycled Desk Saver Line "While You Were Out" Book. 5 1/2" X 4"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>71.6</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>32.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2238</Row_ID>
+    <Order_ID>CA-2016-122322</Order_ID>
+    <Order_Date>15/07/2016</Order_Date>
+    <Ship_Date>21/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RH-19510</Customer_ID>
+    <Customer_Name>Rick Huthwaite</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-SU-10000952</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Fiskars Home &amp; Office Scissors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>44.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2559</Row_ID>
+    <Order_ID>CA-2015-147788</Order_ID>
+    <Order_Date>31/05/2015</Order_Date>
+    <Ship_Date>31/05/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TM-21010</Customer_ID>
+    <Customer_Name>Tamara Manning</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Orem</City>
+    <State>Utah</State>
+    <Postal_Code>84057</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-BO-10004357</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>O'Sullivan Living Dimensions 3-Shelf Bookcases</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1406.86</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>140.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2560</Row_ID>
+    <Order_ID>CA-2015-147788</Order_ID>
+    <Order_Date>31/05/2015</Order_Date>
+    <Ship_Date>31/05/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TM-21010</Customer_ID>
+    <Customer_Name>Tamara Manning</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Orem</City>
+    <State>Utah</State>
+    <Postal_Code>84057</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003766</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Self-Adhesive Removable Labels</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>15.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2561</Row_ID>
+    <Order_ID>CA-2015-147788</Order_ID>
+    <Order_Date>31/05/2015</Order_Date>
+    <Ship_Date>31/05/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TM-21010</Customer_ID>
+    <Customer_Name>Tamara Manning</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Orem</City>
+    <State>Utah</State>
+    <Postal_Code>84057</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000046</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Super Stor/Drawer Files</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>323.1</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>61.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2652</Row_ID>
+    <Order_ID>CA-2017-112515</Order_ID>
+    <Order_Date>17/09/2017</Order_Date>
+    <Ship_Date>21/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AS-10225</Customer_ID>
+    <Customer_Name>Alan Schoenberger</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000829</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Non-Stick Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.78</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.5</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2653</Row_ID>
+    <Order_ID>CA-2017-112515</Order_ID>
+    <Order_Date>17/09/2017</Order_Date>
+    <Ship_Date>21/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AS-10225</Customer_ID>
+    <Customer_Name>Alan Schoenberger</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003712</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco Pressboard Covers with Storage Hooks. 14 7/8" x 11". Light Blue</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.78</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>4.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2654</Row_ID>
+    <Order_ID>CA-2017-112515</Order_ID>
+    <Order_Date>17/09/2017</Order_Date>
+    <Ship_Date>21/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AS-10225</Customer_ID>
+    <Customer_Name>Alan Schoenberger</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000062</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Green Bar Computer Printout Paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>164.88</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>80.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2655</Row_ID>
+    <Order_ID>CA-2017-112515</Order_ID>
+    <Order_Date>17/09/2017</Order_Date>
+    <Ship_Date>21/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AS-10225</Customer_ID>
+    <Customer_Name>Alan Schoenberger</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-BO-10003404</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Global Adaptabilites Bookcase. Cherry/Storm Gray Finish</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1292.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>77.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2656</Row_ID>
+    <Order_ID>CA-2017-112515</Order_ID>
+    <Order_Date>17/09/2017</Order_Date>
+    <Ship_Date>21/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AS-10225</Customer_ID>
+    <Customer_Name>Alan Schoenberger</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004233</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Pre-Punched Binding Paper. Plastic. White. 8-1/2" x 11"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.58</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>8.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2657</Row_ID>
+    <Order_ID>CA-2017-112515</Order_ID>
+    <Order_Date>17/09/2017</Order_Date>
+    <Ship_Date>21/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AS-10225</Customer_ID>
+    <Customer_Name>Alan Schoenberger</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001272</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Mini 13-1/2 Capacity Data Binder Rack. Pearl</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>261.74</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>65.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2658</Row_ID>
+    <Order_ID>CA-2017-112515</Order_ID>
+    <Order_Date>17/09/2017</Order_Date>
+    <Ship_Date>21/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AS-10225</Customer_ID>
+    <Customer_Name>Alan Schoenberger</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10001175</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 514</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.06</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2761</Row_ID>
+    <Order_ID>CA-2014-129574</Order_ID>
+    <Order_Date>26/05/2014</Order_Date>
+    <Ship_Date>29/05/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>Dp-13240</Customer_ID>
+    <Customer_Name>Dean percer</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Murray</City>
+    <State>Utah</State>
+    <Postal_Code>84107</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002893</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Wirebound Service Call Books. 5 1/2" x 4"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>48.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.23</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3020</Row_ID>
+    <Order_ID>CA-2015-123568</Order_ID>
+    <Order_Date>11/08/2015</Order_Date>
+    <Ship_Date>14/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20095</Customer_ID>
+    <Customer_Name>Sanjit Chand</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>West Jordan</City>
+    <State>Utah</State>
+    <Postal_Code>84084</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-FA-10002701</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Alliance Rubber Bands</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>5.04</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3021</Row_ID>
+    <Order_ID>CA-2015-123568</Order_ID>
+    <Order_Date>11/08/2015</Order_Date>
+    <Ship_Date>14/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20095</Customer_ID>
+    <Customer_Name>Sanjit Chand</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>West Jordan</City>
+    <State>Utah</State>
+    <Postal_Code>84084</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001125</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1988</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>92.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>41.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3022</Row_ID>
+    <Order_ID>CA-2015-123568</Order_ID>
+    <Order_Date>11/08/2015</Order_Date>
+    <Ship_Date>14/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20095</Customer_ID>
+    <Customer_Name>Sanjit Chand</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>West Jordan</City>
+    <State>Utah</State>
+    <Postal_Code>84084</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004090</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Executive Impressions 14" Contract Wall Clock</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>66.69</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.01</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3023</Row_ID>
+    <Order_ID>CA-2015-123568</Order_ID>
+    <Order_Date>11/08/2015</Order_Date>
+    <Ship_Date>14/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20095</Customer_ID>
+    <Customer_Name>Sanjit Chand</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>West Jordan</City>
+    <State>Utah</State>
+    <Postal_Code>84084</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001510</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Deluxe Heavy-Duty Vinyl Round Ring Binder</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>91.68</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>28.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4273</Row_ID>
+    <Order_ID>US-2017-158505</Order_ID>
+    <Order_Date>21/07/2017</Order_Date>
+    <Ship_Date>21/07/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>SF-20200</Customer_ID>
+    <Customer_Name>Sarah Foster</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Murray</City>
+    <State>Utah</State>
+    <Postal_Code>84107</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004071</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>PayAnywhere Card Reader</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>71.93</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>6.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4274</Row_ID>
+    <Order_ID>US-2017-158505</Order_ID>
+    <Order_Date>21/07/2017</Order_Date>
+    <Ship_Date>21/07/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>SF-20200</Customer_ID>
+    <Customer_Name>Sarah Foster</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Murray</City>
+    <State>Utah</State>
+    <Postal_Code>84107</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001044</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>BOSTON Ranger #55 Pencil Sharpener. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.54</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4677</Row_ID>
+    <Order_ID>CA-2014-114510</Order_ID>
+    <Order_Date>14/03/2014</Order_Date>
+    <Ship_Date>19/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JF-15295</Customer_ID>
+    <Customer_Name>Jason Fortune-</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Logan</City>
+    <State>Utah</State>
+    <Postal_Code>84321</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001617</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Wire Binding Combs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.09</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>11.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4678</Row_ID>
+    <Order_ID>CA-2014-114510</Order_ID>
+    <Order_Date>14/03/2014</Order_Date>
+    <Ship_Date>19/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JF-15295</Customer_ID>
+    <Customer_Name>Jason Fortune-</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Logan</City>
+    <State>Utah</State>
+    <Postal_Code>84321</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000736</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Carina Double Wide Media Storage Towers in Natural &amp; Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>80.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4679</Row_ID>
+    <Order_ID>CA-2014-114510</Order_ID>
+    <Order_Date>14/03/2014</Order_Date>
+    <Ship_Date>19/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JF-15295</Customer_ID>
+    <Customer_Name>Jason Fortune-</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Logan</City>
+    <State>Utah</State>
+    <Postal_Code>84321</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004877</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Imation 30456 USB Flash Drive 8GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>82.8</Sales>
+    <Quantity>12</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.62</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4680</Row_ID>
+    <Order_ID>CA-2014-114510</Order_ID>
+    <Order_Date>14/03/2014</Order_Date>
+    <Ship_Date>19/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JF-15295</Customer_ID>
+    <Customer_Name>Jason Fortune-</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Logan</City>
+    <State>Utah</State>
+    <Postal_Code>84321</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10003221</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Staple magnet</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.36</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4681</Row_ID>
+    <Order_ID>CA-2014-114510</Order_ID>
+    <Order_Date>14/03/2014</Order_Date>
+    <Ship_Date>19/03/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JF-15295</Customer_ID>
+    <Customer_Name>Jason Fortune-</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Logan</City>
+    <State>Utah</State>
+    <Postal_Code>84321</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003007</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Premium Transparent Presentation Covers. No Pattern/Clear. 8 1/2" x 11"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>62.05</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>20.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4936</Row_ID>
+    <Order_ID>CA-2015-155124</Order_ID>
+    <Order_Date>15/03/2015</Order_Date>
+    <Ship_Date>21/03/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KS-16300</Customer_ID>
+    <Customer_Name>Karen Seio</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Lehi</City>
+    <State>Utah</State>
+    <Postal_Code>84043</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003356</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>SmartStand Mobile Device Holder. Assorted Colors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.78</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>1.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5396</Row_ID>
+    <Order_ID>CA-2014-104829</Order_ID>
+    <Order_Date>18/11/2014</Order_Date>
+    <Ship_Date>21/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JG-15805</Customer_ID>
+    <Customer_Name>John Grady</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Provo</City>
+    <State>Utah</State>
+    <Postal_Code>84604</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003016</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Adams "While You Were Out" Message Pads</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>21.98</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5547</Row_ID>
+    <Order_ID>CA-2017-151008</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>09/08/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>JM-16195</Customer_ID>
+    <Customer_Name>Justin MacKendrick</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Draper</City>
+    <State>Utah</State>
+    <Postal_Code>84020</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002396</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Copper Panel Document Frame. 5 x 7 Size</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.16</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.57</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5548</Row_ID>
+    <Order_ID>CA-2017-151008</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>09/08/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>JM-16195</Customer_ID>
+    <Customer_Name>Justin MacKendrick</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Draper</City>
+    <State>Utah</State>
+    <Postal_Code>84020</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002807</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Motorla HX550 Universal Bluetooth Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>126.56</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>47.46</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5648</Row_ID>
+    <Order_ID>CA-2017-168179</Order_ID>
+    <Order_Date>11/02/2017</Order_Date>
+    <Ship_Date>11/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JB-16000</Customer_ID>
+    <Customer_Name>Joy Bell-</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salt Lake City</City>
+    <State>Utah</State>
+    <Postal_Code>84106</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001800</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 220</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6423</Row_ID>
+    <Order_ID>CA-2014-159121</Order_ID>
+    <Order_Date>26/07/2014</Order_Date>
+    <Ship_Date>26/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JO-15145</Customer_ID>
+    <Customer_Name>Jack O'Briant</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Draper</City>
+    <State>Utah</State>
+    <Postal_Code>84020</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002006</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Micro Travel Drive 16 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>111.93</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>34.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7062</Row_ID>
+    <Order_ID>CA-2015-132633</Order_ID>
+    <Order_Date>02/03/2015</Order_Date>
+    <Ship_Date>02/05/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KH-16630</Customer_ID>
+    <Customer_Name>Ken Heidel</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Pleasant Grove</City>
+    <State>Utah</State>
+    <Postal_Code>84062</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002432</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Standard D-Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.14</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>4.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7473</Row_ID>
+    <Order_ID>CA-2016-139997</Order_ID>
+    <Order_Date>07/01/2016</Order_Date>
+    <Ship_Date>07/03/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Lehi</City>
+    <State>Utah</State>
+    <Postal_Code>84043</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-CO-10000971</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Hewlett Packard 310 Color Digital Copier</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1499.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>449.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7708</Row_ID>
+    <Order_ID>CA-2017-100237</Order_ID>
+    <Order_Date>15/10/2017</Order_Date>
+    <Ship_Date>19/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SV-20815</Customer_ID>
+    <Customer_Name>Stuart Van</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Orem</City>
+    <State>Utah</State>
+    <Postal_Code>84057</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001761</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Avery Hi-Liter Smear-Safe Highlighters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7868</Row_ID>
+    <Order_ID>CA-2014-100972</Order_ID>
+    <Order_Date>19/11/2014</Order_Date>
+    <Ship_Date>24/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DB-13360</Customer_ID>
+    <Customer_Name>Dennis Bolton</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salt Lake City</City>
+    <State>Utah</State>
+    <Postal_Code>84106</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000357</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1888</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>166.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>79.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8045</Row_ID>
+    <Order_ID>CA-2017-165008</Order_ID>
+    <Order_Date>15/09/2017</Order_Date>
+    <Ship_Date>17/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DO-13645</Customer_ID>
+    <Customer_Name>Doug O'Connell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salt Lake City</City>
+    <State>Utah</State>
+    <Postal_Code>84106</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002794</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Trapezoid Ring Binder. 3" Capacity. Black. 1040 sheets</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>295.06</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>106.96</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8797</Row_ID>
+    <Order_ID>CA-2016-106397</Order_ID>
+    <Order_Date>07/07/2016</Order_Date>
+    <Ship_Date>13/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MJ-17740</Customer_ID>
+    <Customer_Name>Max Jones</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Orem</City>
+    <State>Utah</State>
+    <Postal_Code>84057</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003441</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 226</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8798</Row_ID>
+    <Order_ID>CA-2016-106397</Order_ID>
+    <Order_Date>07/07/2016</Order_Date>
+    <Ship_Date>13/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MJ-17740</Customer_ID>
+    <Customer_Name>Max Jones</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Orem</City>
+    <State>Utah</State>
+    <Postal_Code>84057</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004602</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston KS Multi-Size Manual Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8806</Row_ID>
+    <Order_ID>US-2017-100398</Order_ID>
+    <Order_Date>19/08/2017</Order_Date>
+    <Ship_Date>23/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DO-13435</Customer_ID>
+    <Customer_Name>Denny Ordway</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salt Lake City</City>
+    <State>Utah</State>
+    <Postal_Code>84106</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002133</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Elliptical Ring 3 1/2" Capacity Binders. 800 sheets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>102.72</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>37.24</Profit>
+    </Record>
+  </SalesData>

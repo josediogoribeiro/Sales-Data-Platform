@@ -1,0 +1,3477 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>1</Row_ID>
+    <Order_ID>CA-2016-152156</Order_ID>
+    <Order_Date>11/08/2016</Order_Date>
+    <Ship_Date>11/11/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CG-12520</Customer_ID>
+    <Customer_Name>Claire Gute</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-BO-10001798</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Bush Somerset Collection Bookcase</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>261.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>41.91</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2</Row_ID>
+    <Order_ID>CA-2016-152156</Order_ID>
+    <Order_Date>11/08/2016</Order_Date>
+    <Ship_Date>11/11/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CG-12520</Customer_ID>
+    <Customer_Name>Claire Gute</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000454</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Deluxe Fabric Upholstered Stacking Chairs. Rounded Back</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>731.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>219.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>419</Row_ID>
+    <Order_ID>CA-2017-154816</Order_ID>
+    <Order_Date>11/06/2017</Order_Date>
+    <Ship_Date>11/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>VB-21745</Customer_ID>
+    <Customer_Name>Victoria Brennan</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003845</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1987</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.78</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.83</Profit>
+    </Record>
+  <Record>
+    <Row_ID>539</Row_ID>
+    <Order_ID>CA-2015-134894</Order_ID>
+    <Order_Date>12/07/2015</Order_Date>
+    <Ship_Date>12/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12985</Customer_ID>
+    <Customer_Name>Darren Koutras</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001271</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Eureka The Boss Cordless Rechargeable Stick Vac</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>152.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>41.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>540</Row_ID>
+    <Order_ID>CA-2015-134894</Order_ID>
+    <Order_Date>12/07/2015</Order_Date>
+    <Ship_Date>12/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12985</Customer_ID>
+    <Customer_Name>Darren Koutras</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10002647</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Situations Contoured Folding Chairs. 4/Set</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>283.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>70.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>587</Row_ID>
+    <Order_ID>CA-2015-128139</Order_ID>
+    <Order_Date>07/03/2015</Order_Date>
+    <Ship_Date>07/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BD-11725</Customer_ID>
+    <Customer_Name>Bruce Degenhardt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10003956</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Novimex High-Tech Fabric Mesh Task Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>70.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>588</Row_ID>
+    <Order_ID>CA-2015-128139</Order_ID>
+    <Order_Date>07/03/2015</Order_Date>
+    <Ship_Date>07/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BD-11725</Customer_ID>
+    <Customer_Name>Bruce Degenhardt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003930</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Dot Matrix Printer Tape Reel Labels. White. 5000/Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>294.93</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>144.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>665</Row_ID>
+    <Order_ID>CA-2016-143308</Order_ID>
+    <Order_Date>11/04/2016</Order_Date>
+    <Ship_Date>11/04/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>RC-19825</Customer_ID>
+    <Customer_Name>Roy Collins</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-FA-10000621</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>OIC Colored Binder Clips. Assorted Sizes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.74</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>830</Row_ID>
+    <Order_ID>CA-2017-129462</Order_ID>
+    <Order_Date>16/06/2017</Order_Date>
+    <Ship_Date>21/06/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JE-15745</Customer_ID>
+    <Customer_Name>Joel Eaton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000665</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Airflow Leather Mesh Back Chair. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>301.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>90.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>831</Row_ID>
+    <Order_ID>CA-2017-129462</Order_ID>
+    <Order_Date>16/06/2017</Order_Date>
+    <Ship_Date>21/06/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JE-15745</Customer_ID>
+    <Customer_Name>Joel Eaton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10003884</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Fellowes Smart Surge Ten-Outlet Protector. Platinum</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>180.66</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>50.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>832</Row_ID>
+    <Order_ID>CA-2017-129462</Order_ID>
+    <Order_Date>16/06/2017</Order_Date>
+    <Ship_Date>21/06/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JE-15745</Customer_ID>
+    <Customer_Name>Joel Eaton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001557</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Pyle PMP37LED</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>191.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>51.83</Profit>
+    </Record>
+  <Record>
+    <Row_ID>833</Row_ID>
+    <Order_ID>CA-2017-129462</Order_ID>
+    <Order_Date>16/06/2017</Order_Date>
+    <Ship_Date>21/06/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JE-15745</Customer_ID>
+    <Customer_Name>Joel Eaton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002085</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Clarity 53712</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>65.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>847</Row_ID>
+    <Order_ID>CA-2015-114300</Order_ID>
+    <Order_Date>13/10/2015</Order_Date>
+    <Ship_Date>17/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AF-10885</Customer_ID>
+    <Customer_Name>Art Foster</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001552</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>I Need's 3d Hello Kitty Hybrid Silicone Case Cover for HTC One X 4g with 3d Hello Kitty Stylus Pen Green/pink</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>83.72</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>848</Row_ID>
+    <Order_ID>CA-2015-114300</Order_ID>
+    <Order_Date>13/10/2015</Order_Date>
+    <Ship_Date>17/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AF-10885</Customer_ID>
+    <Customer_Name>Art Foster</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001891</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Deluxe Office Fabric Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>287.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>77.74</Profit>
+    </Record>
+  <Record>
+    <Row_ID>997</Row_ID>
+    <Order_ID>CA-2015-162537</Order_ID>
+    <Order_Date>28/10/2015</Order_Date>
+    <Ship_Date>28/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19585</Customer_ID>
+    <Customer_Name>Rob Dowd</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003862</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Laser &amp; Ink Jet Business Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.67</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.91</Profit>
+    </Record>
+  <Record>
+    <Row_ID>998</Row_ID>
+    <Order_ID>CA-2015-162537</Order_ID>
+    <Order_Date>28/10/2015</Order_Date>
+    <Ship_Date>28/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19585</Customer_ID>
+    <Customer_Name>Rob Dowd</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004258</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Portable Personal File Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>36.63</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>999</Row_ID>
+    <Order_ID>CA-2015-162537</Order_ID>
+    <Order_Date>28/10/2015</Order_Date>
+    <Ship_Date>28/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19585</Customer_ID>
+    <Customer_Name>Rob Dowd</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002885</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Magna Visual Magnetic Picture Hangers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.1</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1000</Row_ID>
+    <Order_ID>CA-2015-162537</Order_ID>
+    <Order_Date>28/10/2015</Order_Date>
+    <Ship_Date>28/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19585</Customer_ID>
+    <Customer_Name>Rob Dowd</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001918</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>C-Line Cubicle Keepers Polyproplyene Holder With Velcro Backings</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.11</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.91</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1323</Row_ID>
+    <Order_ID>CA-2017-121804</Order_ID>
+    <Order_Date>03/03/2017</Order_Date>
+    <Ship_Date>03/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LP-17095</Customer_ID>
+    <Customer_Name>Liz Preis</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Murray</City>
+    <State>Kentucky</State>
+    <Postal_Code>42071</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10004859</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Acco 6 Outlet Guardian Premium Surge Suppressor</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>72.8</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.66</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1358</Row_ID>
+    <Order_ID>CA-2016-145247</Order_ID>
+    <Order_Date>05/05/2016</Order_Date>
+    <Ship_Date>05/07/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>ND-18370</Customer_ID>
+    <Customer_Name>Natalie DeCherney</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003641</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1909</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>79.14</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>36.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1443</Row_ID>
+    <Order_ID>CA-2017-117695</Order_ID>
+    <Order_Date>08/05/2017</Order_Date>
+    <Ship_Date>08/08/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>PW-19030</Customer_ID>
+    <Customer_Name>Pauline Webber</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002713</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Adams Phone Message Book. 200 Message Capacity. 8 1/16” x 11”</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1554</Row_ID>
+    <Order_ID>CA-2017-158386</Order_ID>
+    <Order_Date>16/10/2017</Order_Date>
+    <Ship_Date>21/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BO-11425</Customer_ID>
+    <Customer_Name>Bobby Odegard</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003719</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Large Capacity Hanging Post Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>124.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>57.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1842</Row_ID>
+    <Order_ID>CA-2016-157763</Order_ID>
+    <Order_Date>18/07/2016</Order_Date>
+    <Ship_Date>23/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16330</Customer_ID>
+    <Customer_Name>Katharine Harms</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Bowling Green</City>
+    <State>Kentucky</State>
+    <Postal_Code>42104</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000988</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Olson Stacker Stools</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>140.81</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>39.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2003</Row_ID>
+    <Order_ID>CA-2017-163510</Order_ID>
+    <Order_Date>25/12/2017</Order_Date>
+    <Ship_Date>28/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JW-15955</Customer_ID>
+    <Customer_Name>Joni Wasserman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000563</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Bankers Box Stor/Drawer Steel Plus</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>95.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2004</Row_ID>
+    <Order_ID>CA-2017-163510</Order_ID>
+    <Order_Date>25/12/2017</Order_Date>
+    <Ship_Date>28/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JW-15955</Customer_ID>
+    <Customer_Name>Joni Wasserman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001146</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Value Mid-Back Manager's Chair. Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>304.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>76.11</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2322</Row_ID>
+    <Order_ID>CA-2015-109470</Order_ID>
+    <Order_Date>31/12/2015</Order_Date>
+    <Ship_Date>01/03/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KC-16255</Customer_ID>
+    <Customer_Name>Karen Carlisle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004492</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Tuf-Vin Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>94.74</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>44.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2323</Row_ID>
+    <Order_ID>CA-2015-109470</Order_ID>
+    <Order_Date>31/12/2015</Order_Date>
+    <Ship_Date>01/03/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KC-16255</Customer_ID>
+    <Customer_Name>Karen Carlisle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001072</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Clear Cover. 8-1/2 x 11. unpunched. 25 covers per pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>60.64</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>27.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2324</Row_ID>
+    <Order_ID>CA-2015-109470</Order_ID>
+    <Order_Date>31/12/2015</Order_Date>
+    <Ship_Date>01/03/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KC-16255</Customer_ID>
+    <Customer_Name>Karen Carlisle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003707</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Aluminum Screw Posts</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>76.3</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>38.15</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2325</Row_ID>
+    <Order_ID>CA-2015-109470</Order_ID>
+    <Order_Date>31/12/2015</Order_Date>
+    <Ship_Date>01/03/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KC-16255</Customer_ID>
+    <Customer_Name>Karen Carlisle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000977</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Plastic Spiral Binding Combs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>364.8</Sales>
+    <Quantity>12</Quantity>
+    <Discount>0</Discount>
+    <Profit>167.81</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2552</Row_ID>
+    <Order_ID>CA-2017-101042</Order_ID>
+    <Order_Date>19/11/2017</Order_Date>
+    <Ship_Date>23/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AB-10105</Customer_ID>
+    <Customer_Name>Adrian Barton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004665</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>3M Polarizing Task Lamp with Clamp Arm. Light Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>821.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>213.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2553</Row_ID>
+    <Order_ID>CA-2017-101042</Order_ID>
+    <Order_Date>19/11/2017</Order_Date>
+    <Ship_Date>23/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AB-10105</Customer_ID>
+    <Customer_Name>Adrian Barton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000088</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Imprintable Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2566</Row_ID>
+    <Order_ID>CA-2017-109589</Order_ID>
+    <Order_Date>21/12/2017</Order_Date>
+    <Ship_Date>24/12/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>BD-11635</Customer_ID>
+    <Customer_Name>Brian Derr</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Bowling Green</City>
+    <State>Kentucky</State>
+    <Postal_Code>42104</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003116</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Froggy Flash Drive 8 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>71</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>27.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3009</Row_ID>
+    <Order_ID>CA-2016-124772</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/06/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>JG-15160</Customer_ID>
+    <Customer_Name>James Galang</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Murray</City>
+    <State>Kentucky</State>
+    <Postal_Code>42071</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004748</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Howard Miller 16" Diameter Gallery Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>191.82</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>74.81</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3082</Row_ID>
+    <Order_ID>US-2017-132297</Order_ID>
+    <Order_Date>27/05/2017</Order_Date>
+    <Ship_Date>27/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DW-13480</Customer_ID>
+    <Customer_Name>Dianna Wilson</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003364</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Binding Machine Supplies</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>58.34</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3083</Row_ID>
+    <Order_ID>US-2017-132297</Order_ID>
+    <Order_Date>27/05/2017</Order_Date>
+    <Ship_Date>27/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DW-13480</Customer_ID>
+    <Customer_Name>Dianna Wilson</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002834</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Google Nexus 5</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>539.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>134.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3089</Row_ID>
+    <Order_ID>US-2017-159205</Order_ID>
+    <Order_Date>31/03/2017</Order_Date>
+    <Ship_Date>31/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DB-12910</Customer_ID>
+    <Customer_Name>Daniel Byrd</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001591</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Advantus Panel Wall Certificate Holder - 8.5x11</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>61</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>25.62</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3090</Row_ID>
+    <Order_ID>US-2017-159205</Order_ID>
+    <Order_Date>31/03/2017</Order_Date>
+    <Ship_Date>31/03/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DB-12910</Customer_ID>
+    <Customer_Name>Daniel Byrd</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000526</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Vtech CS6719</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>671.93</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>188.14</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3399</Row_ID>
+    <Order_ID>CA-2014-102274</Order_ID>
+    <Order_Date>21/11/2014</Order_Date>
+    <Ship_Date>26/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DH-13075</Customer_ID>
+    <Customer_Name>Dave Hallsten</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002923</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Logitech B530 USB Headset - headset - Full size. Binaural</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>36.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3400</Row_ID>
+    <Order_ID>CA-2014-102274</Order_ID>
+    <Order_Date>21/11/2014</Order_Date>
+    <Ship_Date>26/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DH-13075</Customer_ID>
+    <Customer_Name>Dave Hallsten</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004359</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Multicolor Computer Printout Paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>629.1</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>301.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3401</Row_ID>
+    <Order_ID>CA-2014-102274</Order_ID>
+    <Order_Date>21/11/2014</Order_Date>
+    <Ship_Date>26/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DH-13075</Customer_ID>
+    <Customer_Name>Dave Hallsten</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001511</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Space Solutions Commercial Steel Shelving</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>193.95</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3402</Row_ID>
+    <Order_ID>CA-2014-102274</Order_ID>
+    <Order_Date>21/11/2014</Order_Date>
+    <Ship_Date>26/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DH-13075</Customer_ID>
+    <Customer_Name>Dave Hallsten</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002833</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 322</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.46</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3538</Row_ID>
+    <Order_ID>CA-2014-158771</Order_ID>
+    <Order_Date>05/09/2014</Order_Date>
+    <Ship_Date>05/09/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>SB-20290</Customer_ID>
+    <Customer_Name>Sean Braxton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000107</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Super Stor/Drawer</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>83.25</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3539</Row_ID>
+    <Order_ID>CA-2014-158771</Order_ID>
+    <Order_Date>05/09/2014</Order_Date>
+    <Ship_Date>05/09/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>SB-20290</Customer_ID>
+    <Customer_Name>Sean Braxton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-LA-10001641</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 518</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.45</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.54</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3540</Row_ID>
+    <Order_ID>CA-2014-158771</Order_ID>
+    <Order_Date>05/09/2014</Order_Date>
+    <Ship_Date>05/09/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>SB-20290</Customer_ID>
+    <Customer_Name>Sean Braxton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003121</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 506</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>20.65</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.5</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3541</Row_ID>
+    <Order_ID>CA-2014-158771</Order_ID>
+    <Order_Date>05/09/2014</Order_Date>
+    <Ship_Date>05/09/2014</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>SB-20290</Customer_ID>
+    <Customer_Name>Sean Braxton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002689</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Weyerhaeuser First Choice Laser/Copy Paper (20Lb. and 88 Bright)</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.36</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3547</Row_ID>
+    <Order_ID>CA-2017-155292</Order_ID>
+    <Order_Date>30/10/2017</Order_Date>
+    <Ship_Date>30/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RD-19810</Customer_ID>
+    <Customer_Name>Ross DeVincentis</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004963</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Eldon Gobal File Keepers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>105.98</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3548</Row_ID>
+    <Order_ID>CA-2017-155292</Order_ID>
+    <Order_Date>30/10/2017</Order_Date>
+    <Ship_Date>30/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RD-19810</Customer_ID>
+    <Customer_Name>Ross DeVincentis</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-SU-10002573</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acme 10" Easy Grip Assistive Scissors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>35.06</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3549</Row_ID>
+    <Order_ID>CA-2017-155292</Order_ID>
+    <Order_Date>30/10/2017</Order_Date>
+    <Ship_Date>30/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RD-19810</Customer_ID>
+    <Customer_Name>Ross DeVincentis</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000553</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Metal Folding Chairs. Beige. 4/Carton</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.94</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3550</Row_ID>
+    <Order_ID>CA-2017-155292</Order_ID>
+    <Order_Date>30/10/2017</Order_Date>
+    <Ship_Date>30/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RD-19810</Customer_ID>
+    <Customer_Name>Ross DeVincentis</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-LA-10001982</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Smead Alpha-Z Color-Coded Name Labels First Letter Starter Set</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>30</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3590</Row_ID>
+    <Order_ID>CA-2017-146535</Order_ID>
+    <Order_Date>24/11/2017</Order_Date>
+    <Ship_Date>30/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>FM-14290</Customer_ID>
+    <Customer_Name>Frank Merwin</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000546</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Durable Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2.88</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.41</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3591</Row_ID>
+    <Order_ID>CA-2017-146535</Order_ID>
+    <Order_Date>24/11/2017</Order_Date>
+    <Ship_Date>30/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>FM-14290</Customer_ID>
+    <Customer_Name>Frank Merwin</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001526</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Iceberg Mobile Mega Data/Printer Cart</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1443.96</Sales>
+    <Quantity>12</Quantity>
+    <Discount>0</Discount>
+    <Profit>375.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4094</Row_ID>
+    <Order_ID>CA-2015-102491</Order_ID>
+    <Order_Date>24/08/2015</Order_Date>
+    <Ship_Date>28/08/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KW-16435</Customer_ID>
+    <Customer_Name>Katrina Willman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-MA-10000864</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Machines</Sub-Category>
+    <Product_Name>Cisco 9971 IP Video Phone Charcoal</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>3080</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>1416.8</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4095</Row_ID>
+    <Order_ID>CA-2015-102491</Order_ID>
+    <Order_Date>24/08/2015</Order_Date>
+    <Ship_Date>28/08/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KW-16435</Customer_ID>
+    <Customer_Name>Katrina Willman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003289</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Anker Ultra-Slim Mini Bluetooth 3.0 Wireless Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>79.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4096</Row_ID>
+    <Order_ID>CA-2015-102491</Order_ID>
+    <Order_Date>24/08/2015</Order_Date>
+    <Ship_Date>28/08/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KW-16435</Customer_ID>
+    <Customer_Name>Katrina Willman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001619</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>LG G3</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>587.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>170.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4212</Row_ID>
+    <Order_ID>CA-2014-166457</Order_ID>
+    <Order_Date>05/05/2014</Order_Date>
+    <Ship_Date>05/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PF-19120</Customer_ID>
+    <Customer_Name>Peter Fuller</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003016</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Adams "While You Were Out" Message Pads</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.42</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4213</Row_ID>
+    <Order_ID>CA-2014-166457</Order_ID>
+    <Order_Date>05/05/2014</Order_Date>
+    <Ship_Date>05/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PF-19120</Customer_ID>
+    <Customer_Name>Peter Fuller</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003651</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 350</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.9</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4214</Row_ID>
+    <Order_ID>CA-2014-166457</Order_ID>
+    <Order_Date>05/05/2014</Order_Date>
+    <Ship_Date>05/09/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PF-19120</Customer_ID>
+    <Customer_Name>Peter Fuller</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001363</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1933</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.54</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4379</Row_ID>
+    <Order_ID>CA-2015-140830</Order_ID>
+    <Order_Date>30/11/2015</Order_Date>
+    <Ship_Date>30/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PS-18970</Customer_ID>
+    <Customer_Name>Paul Stevenson</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-EN-10000461</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>#10- 4 1/8" x 9 1/2" Recycled Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.48</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4380</Row_ID>
+    <Order_ID>CA-2015-140830</Order_ID>
+    <Order_Date>30/11/2015</Order_Date>
+    <Ship_Date>30/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PS-18970</Customer_ID>
+    <Customer_Name>Paul Stevenson</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-EN-10002831</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Tyvek  Top-Opening Peel &amp; Seel  Envelopes. Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>71.88</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>32.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4431</Row_ID>
+    <Order_ID>CA-2016-168893</Order_ID>
+    <Order_Date>11/03/2016</Order_Date>
+    <Ship_Date>11/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AP-10915</Customer_ID>
+    <Customer_Name>Arthur Prichep</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-FA-10002280</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Advantus Plastic Paper Clips</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>20</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4432</Row_ID>
+    <Order_ID>CA-2016-168893</Order_ID>
+    <Order_Date>11/03/2016</Order_Date>
+    <Ship_Date>11/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AP-10915</Customer_ID>
+    <Customer_Name>Arthur Prichep</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001770</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Economy #2 Pencils</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.98</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.07</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4433</Row_ID>
+    <Order_ID>CA-2016-168893</Order_ID>
+    <Order_Date>11/03/2016</Order_Date>
+    <Ship_Date>11/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AP-10915</Customer_ID>
+    <Customer_Name>Arthur Prichep</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002885</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Magna Visual Magnetic Picture Hangers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.1</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4434</Row_ID>
+    <Order_ID>CA-2016-168893</Order_ID>
+    <Order_Date>11/03/2016</Order_Date>
+    <Ship_Date>11/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AP-10915</Customer_ID>
+    <Customer_Name>Arthur Prichep</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003772</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston 16750 Black Compact Battery Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.75</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4435</Row_ID>
+    <Order_ID>CA-2016-168893</Order_ID>
+    <Order_Date>11/03/2016</Order_Date>
+    <Ship_Date>11/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>AP-10915</Customer_ID>
+    <Customer_Name>Arthur Prichep</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-TA-10003392</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Global Adaptabilities Conference Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>842.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>160.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4828</Row_ID>
+    <Order_ID>CA-2014-152562</Order_ID>
+    <Order_Date>11/01/2014</Order_Date>
+    <Ship_Date>11/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JO-15145</Customer_ID>
+    <Customer_Name>Jack O'Briant</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000464</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Multi-Use Personal File Cart and Caster Set. Three Stacking Bins</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>69.52</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4829</Row_ID>
+    <Order_ID>CA-2014-152562</Order_ID>
+    <Order_Date>11/01/2014</Order_Date>
+    <Ship_Date>11/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JO-15145</Customer_ID>
+    <Customer_Name>Jack O'Briant</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001919</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>OIC #2 Pencils. Medium Soft</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.64</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.64</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4841</Row_ID>
+    <Order_ID>CA-2017-154123</Order_ID>
+    <Order_Date>20/11/2017</Order_Date>
+    <Ship_Date>25/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20050</Customer_ID>
+    <Customer_Name>Sample Company A</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000629</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>9-3/4 Diameter Round Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.58</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4880</Row_ID>
+    <Order_ID>CA-2017-143567</Order_ID>
+    <Order_Date>11/02/2017</Order_Date>
+    <Ship_Date>11/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TB-21175</Customer_ID>
+    <Customer_Name>Thomas Boland</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-EN-10004846</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Letter or Legal Size Expandable Poly String Tie Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.32</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.61</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4881</Row_ID>
+    <Order_ID>CA-2017-143567</Order_ID>
+    <Order_Date>11/02/2017</Order_Date>
+    <Ship_Date>11/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TB-21175</Customer_ID>
+    <Customer_Name>Thomas Boland</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000454</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Deluxe Fabric Upholstered Stacking Chairs. Rounded Back</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>975.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>292.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4882</Row_ID>
+    <Order_ID>CA-2017-143567</Order_ID>
+    <Order_Date>11/02/2017</Order_Date>
+    <Ship_Date>11/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TB-21175</Customer_ID>
+    <Customer_Name>Thomas Boland</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004145</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech diNovo Edge Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2249.91</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>517.48</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4883</Row_ID>
+    <Order_ID>CA-2017-143567</Order_ID>
+    <Order_Date>11/02/2017</Order_Date>
+    <Ship_Date>11/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TB-21175</Customer_ID>
+    <Customer_Name>Thomas Boland</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001580</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Super Decoflex Portable Personal File</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>59.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5060</Row_ID>
+    <Order_ID>CA-2016-109722</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TP-21130</Customer_ID>
+    <Customer_Name>Theone Pippenger</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Georgetown</City>
+    <State>Kentucky</State>
+    <Postal_Code>40324</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000560</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Samsung Galaxy S III - 16GB - pebble blue (T-Mobile)</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>699.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>195.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5061</Row_ID>
+    <Order_ID>CA-2016-109722</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TP-21130</Customer_ID>
+    <Customer_Name>Theone Pippenger</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Georgetown</City>
+    <State>Kentucky</State>
+    <Postal_Code>40324</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000060</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Bankers Box Staxonsteel Drawer File/Stacking System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>584.82</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>70.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5424</Row_ID>
+    <Order_ID>CA-2017-103009</Order_ID>
+    <Order_Date>11/03/2017</Order_Date>
+    <Ship_Date>11/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PJ-18835</Customer_ID>
+    <Customer_Name>Patrick Jones</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001215</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1963</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>26.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5754</Row_ID>
+    <Order_ID>CA-2016-118514</Order_ID>
+    <Order_Date>02/03/2016</Order_Date>
+    <Ship_Date>02/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LC-17050</Customer_ID>
+    <Customer_Name>Liz Carlisle</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000015</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Multipurpose Stacking Arm Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>866.4</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>225.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5889</Row_ID>
+    <Order_ID>CA-2015-147879</Order_ID>
+    <Order_Date>05/07/2015</Order_Date>
+    <Ship_Date>05/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CC-12220</Customer_ID>
+    <Customer_Name>Chris Cortes</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Owensboro</City>
+    <State>Kentucky</State>
+    <Postal_Code>42301</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001952</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1902</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.01</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5913</Row_ID>
+    <Order_ID>CA-2014-120432</Order_ID>
+    <Order_Date>24/08/2014</Order_Date>
+    <Ship_Date>26/08/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DW-13585</Customer_ID>
+    <Customer_Name>Dorothy Wardle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Owensboro</City>
+    <State>Kentucky</State>
+    <Postal_Code>42301</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-SU-10004661</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acme Titanium Bonded Scissors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.5</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6037</Row_ID>
+    <Order_ID>CA-2016-131205</Order_ID>
+    <Order_Date>09/04/2016</Order_Date>
+    <Ship_Date>09/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10645</Customer_ID>
+    <Customer_Name>Anna Andreadi</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Georgetown</City>
+    <State>Kentucky</State>
+    <Postal_Code>40324</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003347</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Coloredge Poster Frame</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>42.6</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.61</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6038</Row_ID>
+    <Order_ID>CA-2016-131205</Order_ID>
+    <Order_Date>09/04/2016</Order_Date>
+    <Ship_Date>09/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10645</Customer_ID>
+    <Customer_Name>Anna Andreadi</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Georgetown</City>
+    <State>Kentucky</State>
+    <Postal_Code>40324</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000315</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Poly Designer Cover &amp; Back</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>113.94</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>54.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6039</Row_ID>
+    <Order_ID>CA-2016-131205</Order_ID>
+    <Order_Date>09/04/2016</Order_Date>
+    <Ship_Date>09/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10645</Customer_ID>
+    <Customer_Name>Anna Andreadi</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Georgetown</City>
+    <State>Kentucky</State>
+    <Postal_Code>40324</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002583</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Neat Ideas Storage Cubes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>129.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6040</Row_ID>
+    <Order_ID>CA-2016-131205</Order_ID>
+    <Order_Date>09/04/2016</Order_Date>
+    <Ship_Date>09/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10645</Customer_ID>
+    <Customer_Name>Anna Andreadi</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Georgetown</City>
+    <State>Kentucky</State>
+    <Postal_Code>40324</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003469</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Nontoxic Chalk</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.28</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6218</Row_ID>
+    <Order_ID>US-2015-129553</Order_ID>
+    <Order_Date>27/07/2015</Order_Date>
+    <Ship_Date>27/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PG-18820</Customer_ID>
+    <Customer_Name>Patrick Gardner</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004897</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Mediabridge Sport Armband iPhone 5s</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.3</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6413</Row_ID>
+    <Order_ID>CA-2017-151211</Order_ID>
+    <Order_Date>17/08/2017</Order_Date>
+    <Ship_Date>23/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AH-10120</Customer_ID>
+    <Customer_Name>Adrian Hane</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002735</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Prestige Therm-A-Bind Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>102.93</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>48.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6414</Row_ID>
+    <Order_ID>CA-2017-151211</Order_ID>
+    <Order_Date>17/08/2017</Order_Date>
+    <Ship_Date>23/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AH-10120</Customer_ID>
+    <Customer_Name>Adrian Hane</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004510</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech Desktop MK120 Mouse and keyboard Combo</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>98.16</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6465</Row_ID>
+    <Order_ID>US-2016-155404</Order_ID>
+    <Order_Date>22/09/2016</Order_Date>
+    <Ship_Date>28/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AS-10630</Customer_ID>
+    <Customer_Name>Ann Steele</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004586</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>G.E. Longer-Life Indoor Recessed Floodlight Bulbs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.28</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.37</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6498</Row_ID>
+    <Order_ID>CA-2015-103135</Order_ID>
+    <Order_Date>24/07/2015</Order_Date>
+    <Ship_Date>28/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SS-20515</Customer_ID>
+    <Customer_Name>Shirley Schmidt</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001487</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Expressions Wood and Plastic Desk Accessories. Cherry Wood</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>20.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.07</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6499</Row_ID>
+    <Order_ID>CA-2015-103135</Order_ID>
+    <Order_Date>24/07/2015</Order_Date>
+    <Ship_Date>28/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SS-20515</Customer_ID>
+    <Customer_Name>Shirley Schmidt</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000069</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Prepunched Paper. 19-Hole. for Binding Systems. 24-lb</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>135.09</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>62.14</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6500</Row_ID>
+    <Order_ID>CA-2015-103135</Order_ID>
+    <Order_Date>24/07/2015</Order_Date>
+    <Ship_Date>28/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SS-20515</Customer_ID>
+    <Customer_Name>Shirley Schmidt</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003289</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Anker Ultra-Slim Mini Bluetooth 3.0 Wireless Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>279.86</Sales>
+    <Quantity>14</Quantity>
+    <Discount>0</Discount>
+    <Profit>64.37</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6501</Row_ID>
+    <Order_ID>CA-2015-103135</Order_ID>
+    <Order_Date>24/07/2015</Order_Date>
+    <Ship_Date>28/07/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SS-20515</Customer_ID>
+    <Customer_Name>Shirley Schmidt</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000069</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Prepunched Paper. 19-Hole. for Binding Systems. 24-lb</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>90.06</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>41.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6612</Row_ID>
+    <Order_ID>CA-2015-107678</Order_ID>
+    <Order_Date>21/04/2015</Order_Date>
+    <Ship_Date>28/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-16090</Customer_ID>
+    <Customer_Name>Juliana Krohn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001891</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Deluxe Office Fabric Chairs</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>191.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>51.83</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6613</Row_ID>
+    <Order_ID>CA-2015-107678</Order_ID>
+    <Order_Date>21/04/2015</Order_Date>
+    <Ship_Date>28/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-16090</Customer_ID>
+    <Customer_Name>Juliana Krohn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002215</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Hanging View Binder. White. 1"</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>21.3</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.8</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6614</Row_ID>
+    <Order_ID>CA-2015-107678</Order_ID>
+    <Order_Date>21/04/2015</Order_Date>
+    <Ship_Date>28/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-16090</Customer_ID>
+    <Customer_Name>Juliana Krohn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002103</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Jabra SPEAK 410</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>469.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>131.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6615</Row_ID>
+    <Order_ID>CA-2015-107678</Order_ID>
+    <Order_Date>21/04/2015</Order_Date>
+    <Ship_Date>28/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-16090</Customer_ID>
+    <Customer_Name>Juliana Krohn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003394</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tenex "The Solids" Textured Chair Mats</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>209.88</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>35.68</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7000</Row_ID>
+    <Order_ID>CA-2017-123687</Order_ID>
+    <Order_Date>26/05/2017</Order_Date>
+    <Ship_Date>29/05/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>KC-16675</Customer_ID>
+    <Customer_Name>Kimberly Carter</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002670</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 8-Outlet Premiere SurgeMaster II Surge Protectors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>208.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>62.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7001</Row_ID>
+    <Order_ID>CA-2017-123687</Order_ID>
+    <Order_Date>26/05/2017</Order_Date>
+    <Ship_Date>29/05/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>KC-16675</Customer_ID>
+    <Customer_Name>Kimberly Carter</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-SU-10004498</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Martin-Yale Premier Letter Opener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7015</Row_ID>
+    <Order_ID>CA-2014-114790</Order_ID>
+    <Order_Date>03/11/2014</Order_Date>
+    <Ship_Date>03/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FM-14215</Customer_ID>
+    <Customer_Name>Filia McAdams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002578</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Fellowes Premier Superior Surge Suppressor. 10-Outlet. With Phone and Remote</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>146.76</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>38.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7016</Row_ID>
+    <Order_ID>CA-2014-114790</Order_ID>
+    <Order_Date>03/11/2014</Order_Date>
+    <Ship_Date>03/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FM-14215</Customer_ID>
+    <Customer_Name>Filia McAdams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000710</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell DVD-RAM Discs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>32.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7017</Row_ID>
+    <Order_ID>CA-2014-114790</Order_ID>
+    <Order_Date>03/11/2014</Order_Date>
+    <Ship_Date>03/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FM-14215</Customer_ID>
+    <Customer_Name>Filia McAdams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000984</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Panasonic KX-TG9471B</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>587.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>164.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7018</Row_ID>
+    <Order_ID>CA-2014-114790</Order_ID>
+    <Order_Date>03/11/2014</Order_Date>
+    <Ship_Date>03/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>FM-14215</Customer_ID>
+    <Customer_Name>Filia McAdams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000213</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 198</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.02</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7091</Row_ID>
+    <Order_ID>CA-2015-119480</Order_ID>
+    <Order_Date>01/09/2015</Order_Date>
+    <Ship_Date>01/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CC-12685</Customer_ID>
+    <Customer_Name>Craig Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000474</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Easy-staple paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>106.32</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>49.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7092</Row_ID>
+    <Order_ID>CA-2015-119480</Order_ID>
+    <Order_Date>01/09/2015</Order_Date>
+    <Ship_Date>01/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CC-12685</Customer_ID>
+    <Customer_Name>Craig Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001205</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 5 Outlet SurgeMaster Power Centers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>163.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>45.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7093</Row_ID>
+    <Order_ID>CA-2015-119480</Order_ID>
+    <Order_Date>01/09/2015</Order_Date>
+    <Ship_Date>01/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CC-12685</Customer_ID>
+    <Customer_Name>Craig Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004691</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston 1730 StandUp Electric Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>42.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7094</Row_ID>
+    <Order_ID>CA-2015-119480</Order_ID>
+    <Order_Date>01/09/2015</Order_Date>
+    <Ship_Date>01/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CC-12685</Customer_ID>
+    <Customer_Name>Craig Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004996</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Speediset Carbonless Redi-Letter 7" x 8 1/2"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>51.55</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>24.23</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7475</Row_ID>
+    <Order_ID>CA-2014-167199</Order_ID>
+    <Order_Date>01/06/2014</Order_Date>
+    <Ship_Date>01/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ME-17320</Customer_ID>
+    <Customer_Name>Maria Etezadi</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004063</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Deluxe High-Back Manager's Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2573.82</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>746.41</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7476</Row_ID>
+    <Order_ID>CA-2014-167199</Order_ID>
+    <Order_Date>01/06/2014</Order_Date>
+    <Ship_Date>01/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ME-17320</Customer_ID>
+    <Customer_Name>Maria Etezadi</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004632</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Hi-Tech Manual Binding System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>609.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>274.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7477</Row_ID>
+    <Order_ID>CA-2014-167199</Order_ID>
+    <Order_Date>01/06/2014</Order_Date>
+    <Ship_Date>01/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ME-17320</Customer_ID>
+    <Customer_Name>Maria Etezadi</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001662</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Rogers Handheld Barrel Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.48</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.48</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7478</Row_ID>
+    <Order_ID>CA-2014-167199</Order_ID>
+    <Order_Date>01/06/2014</Order_Date>
+    <Ship_Date>01/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ME-17320</Customer_ID>
+    <Customer_Name>Maria Etezadi</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004977</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>GE 30524EE4</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>391.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>113.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7479</Row_ID>
+    <Order_ID>CA-2014-167199</Order_ID>
+    <Order_Date>01/06/2014</Order_Date>
+    <Ship_Date>01/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ME-17320</Customer_ID>
+    <Customer_Name>Maria Etezadi</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004539</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Wireless Extenders zBoost YX545 SOHO Signal Booster</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>755.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>204.11</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7480</Row_ID>
+    <Order_ID>CA-2014-167199</Order_ID>
+    <Order_Date>01/06/2014</Order_Date>
+    <Ship_Date>01/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ME-17320</Customer_ID>
+    <Customer_Name>Maria Etezadi</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-FA-10001883</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Alliance Super-Size Bands. Assorted Sizes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>31.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.31</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7481</Row_ID>
+    <Order_ID>CA-2014-167199</Order_ID>
+    <Order_Date>01/06/2014</Order_Date>
+    <Ship_Date>01/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ME-17320</Customer_ID>
+    <Customer_Name>Maria Etezadi</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000955</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Southworth 25% Cotton Granite Paper &amp; Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.54</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.01</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7515</Row_ID>
+    <Order_ID>US-2017-167920</Order_ID>
+    <Order_Date>12/09/2017</Order_Date>
+    <Ship_Date>12/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JL-15835</Customer_ID>
+    <Customer_Name>John Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004236</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>XtraLife ClearVue Slant-D Ring Binder. White. 3"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.36</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7516</Row_ID>
+    <Order_ID>US-2017-167920</Order_ID>
+    <Order_Date>12/09/2017</Order_Date>
+    <Ship_Date>12/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JL-15835</Customer_ID>
+    <Customer_Name>John Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10000159</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin F9M820V08 8 Outlet Surge</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>214.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>62.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7517</Row_ID>
+    <Order_ID>US-2017-167920</Order_ID>
+    <Order_Date>12/09/2017</Order_Date>
+    <Ship_Date>12/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JL-15835</Customer_ID>
+    <Customer_Name>John Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003274</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Durable Slant Ring Binders. No Labels</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>15.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.48</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7518</Row_ID>
+    <Order_ID>US-2017-167920</Order_ID>
+    <Order_Date>12/09/2017</Order_Date>
+    <Ship_Date>12/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JL-15835</Customer_ID>
+    <Customer_Name>John Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001013</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech ClearChat Comfort/USB Headset H390</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>146.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>48.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7519</Row_ID>
+    <Order_ID>US-2017-167920</Order_ID>
+    <Order_Date>12/09/2017</Order_Date>
+    <Ship_Date>12/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JL-15835</Customer_ID>
+    <Customer_Name>John Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004963</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Eldon Gobal File Keepers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>15.14</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.61</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7520</Row_ID>
+    <Order_ID>US-2017-167920</Order_ID>
+    <Order_Date>12/09/2017</Order_Date>
+    <Ship_Date>12/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JL-15835</Customer_ID>
+    <Customer_Name>John Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-LA-10004409</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 492</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7521</Row_ID>
+    <Order_ID>US-2017-167920</Order_ID>
+    <Order_Date>12/09/2017</Order_Date>
+    <Ship_Date>12/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JL-15835</Customer_ID>
+    <Customer_Name>John Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-CO-10001046</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Canon Imageclass D680 Copier / Fax</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1399.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>629.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7633</Row_ID>
+    <Order_ID>US-2017-158526</Order_ID>
+    <Order_Date>29/12/2017</Order_Date>
+    <Ship_Date>01/01/2018</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KH-16360</Customer_ID>
+    <Customer_Name>Katherine Hughes</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10002602</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>DMI Arturo Collection Mission-style Design Wood Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1207.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>314.04</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7634</Row_ID>
+    <Order_ID>US-2017-158526</Order_ID>
+    <Order_Date>29/12/2017</Order_Date>
+    <Ship_Date>01/01/2018</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KH-16360</Customer_ID>
+    <Customer_Name>Katherine Hughes</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002414</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC ProClick Spines for 32-Hole Punch</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.53</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7635</Row_ID>
+    <Order_ID>US-2017-158526</Order_ID>
+    <Order_Date>29/12/2017</Order_Date>
+    <Ship_Date>01/01/2018</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KH-16360</Customer_ID>
+    <Customer_Name>Katherine Hughes</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003696</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Panasonic KP-350BK Electric Pencil Sharpener with Auto Stop</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.58</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.03</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7636</Row_ID>
+    <Order_ID>US-2017-158526</Order_ID>
+    <Order_Date>29/12/2017</Order_Date>
+    <Ship_Date>01/01/2018</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KH-16360</Customer_ID>
+    <Customer_Name>Katherine Hughes</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004495</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Leather and Oak Executive Chair. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>300.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>87.28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7637</Row_ID>
+    <Order_ID>US-2017-158526</Order_ID>
+    <Order_Date>29/12/2017</Order_Date>
+    <Ship_Date>01/01/2018</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KH-16360</Customer_ID>
+    <Customer_Name>Katherine Hughes</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001270</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Harbour Creations Steel Folding Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>258.75</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>77.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8515</Row_ID>
+    <Order_ID>CA-2015-122168</Order_ID>
+    <Order_Date>21/08/2015</Order_Date>
+    <Ship_Date>26/08/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HG-14965</Customer_ID>
+    <Customer_Name>Henry Goldwyn</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003602</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Quartet Omega Colored Chalk. 12/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.52</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.23</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8516</Row_ID>
+    <Order_ID>CA-2015-122168</Order_ID>
+    <Order_Date>21/08/2015</Order_Date>
+    <Ship_Date>26/08/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HG-14965</Customer_ID>
+    <Customer_Name>Henry Goldwyn</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002053</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Premium Writing Pencils. Soft. #2 by Central Association for the Blind</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>35.76</Sales>
+    <Quantity>12</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.01</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8580</Row_ID>
+    <Order_ID>CA-2016-111605</Order_ID>
+    <Order_Date>27/12/2016</Order_Date>
+    <Ship_Date>01/02/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JW-15955</Customer_ID>
+    <Customer_Name>Joni Wasserman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-LA-10002368</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 479</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2.61</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8636</Row_ID>
+    <Order_ID>CA-2014-160094</Order_ID>
+    <Order_Date>30/04/2014</Order_Date>
+    <Ship_Date>30/04/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>JM-16195</Customer_ID>
+    <Customer_Name>Justin MacKendrick</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004010</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Hunt Boston Vacuum Mount KS Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>174.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>45.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8637</Row_ID>
+    <Order_ID>CA-2014-160094</Order_ID>
+    <Order_Date>30/04/2014</Order_Date>
+    <Ship_Date>30/04/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>JM-16195</Customer_ID>
+    <Customer_Name>Justin MacKendrick</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000585</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Economy Rollaway Files</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>826</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>214.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8640</Row_ID>
+    <Order_ID>CA-2014-129819</Order_ID>
+    <Order_Date>13/12/2014</Order_Date>
+    <Ship_Date>15/12/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KC-16675</Customer_ID>
+    <Customer_Name>Kimberly Carter</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004970</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>ACCOHIDE 3-Ring Binder. Blue. 1"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.39</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9075</Row_ID>
+    <Order_ID>CA-2014-136336</Order_ID>
+    <Order_Date>21/04/2014</Order_Date>
+    <Ship_Date>26/04/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13555</Customer_ID>
+    <Customer_Name>Dorothy Badders</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002574</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>SAFCO Commercial Wire Shelving. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>828.84</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>0</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9079</Row_ID>
+    <Order_ID>CA-2016-108105</Order_ID>
+    <Order_Date>16/02/2016</Order_Date>
+    <Ship_Date>23/02/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GW-14605</Customer_ID>
+    <Customer_Name>Giulietta Weimer</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003773</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Cleatmat Plus Chair Mats for High Pile Carpets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>318.08</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>34.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9080</Row_ID>
+    <Order_ID>CA-2016-108105</Order_ID>
+    <Order_Date>16/02/2016</Order_Date>
+    <Ship_Date>23/02/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GW-14605</Customer_ID>
+    <Customer_Name>Giulietta Weimer</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002412</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones “Snap” Scratch Pad Binder Tool for Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.8</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.61</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9091</Row_ID>
+    <Order_ID>US-2017-148831</Order_ID>
+    <Order_Date>13/10/2017</Order_Date>
+    <Ship_Date>15/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10210</Customer_ID>
+    <Customer_Name>Alan Hwang</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002974</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Trav-L-File Heavy-Duty Shuttle II. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>348.56</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>104.57</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9274</Row_ID>
+    <Order_ID>CA-2017-146983</Order_ID>
+    <Order_Date>09/02/2017</Order_Date>
+    <Ship_Date>09/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AH-10210</Customer_ID>
+    <Customer_Name>Alan Hwang</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Henderson</City>
+    <State>Kentucky</State>
+    <Postal_Code>42420</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003650</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC DocuBind 300 Electric Binding Machine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1577.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>757.41</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9333</Row_ID>
+    <Order_ID>CA-2017-127726</Order_ID>
+    <Order_Date>09/11/2017</Order_Date>
+    <Ship_Date>09/11/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SS-20410</Customer_ID>
+    <Customer_Name>Shahid Shariari</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Georgetown</City>
+    <State>Kentucky</State>
+    <Postal_Code>40324</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002578</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Fellowes Premier Superior Surge Suppressor. 10-Outlet. With Phone and Remote</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>195.68</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>50.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9334</Row_ID>
+    <Order_ID>CA-2017-127726</Order_ID>
+    <Order_Date>09/11/2017</Order_Date>
+    <Ship_Date>09/11/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SS-20410</Customer_ID>
+    <Customer_Name>Shahid Shariari</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Georgetown</City>
+    <State>Kentucky</State>
+    <Postal_Code>40324</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-FA-10000992</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Acco Clips to Go Binder Clips. 24 Clips in Two Sizes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.2</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9463</Row_ID>
+    <Order_ID>US-2017-109610</Order_ID>
+    <Order_Date>25/11/2017</Order_Date>
+    <Ship_Date>30/11/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BS-11590</Customer_ID>
+    <Customer_Name>Brendan Sweed</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001854</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Office Star - Professional Matrix Back Chair with 2-to-1 Synchro Tilt and Mesh Fabric Seat</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>701.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>168.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9786</Row_ID>
+    <Order_ID>CA-2015-155635</Order_ID>
+    <Order_Date>05/09/2015</Order_Date>
+    <Ship_Date>05/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ME-17725</Customer_ID>
+    <Customer_Name>Max Engle</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Louisville</City>
+    <State>Kentucky</State>
+    <Postal_Code>40214</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000962</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco Flexible ACCOHIDE Square Ring Data Binder. Dark Blue. 11 1/2" X 14" 7/8"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>48.81</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.92</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9912</Row_ID>
+    <Order_ID>US-2014-157231</Order_ID>
+    <Order_Date>04/05/2014</Order_Date>
+    <Ship_Date>04/09/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RP-19855</Customer_ID>
+    <Customer_Name>Roy Phan</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Richmond</City>
+    <State>Kentucky</State>
+    <Postal_Code>40475</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002852</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Standard Transparent Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>115.36</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>56.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9961</Row_ID>
+    <Order_ID>CA-2017-141446</Order_ID>
+    <Order_Date>16/09/2017</Order_Date>
+    <Ship_Date>18/09/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CL-12700</Customer_ID>
+    <Customer_Name>Craig Leslie</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Florence</City>
+    <State>Kentucky</State>
+    <Postal_Code>41042</Postal_Code>
+    <Region>South</Region>
+    <Retail_Sales_People>Cassandra Brandow</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002305</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>KeyTronic E03601U1 - Keyboard - Beige</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.24</Profit>
+    </Record>
+  </SalesData>

@@ -1,0 +1,2402 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>48</Row_ID>
+    <Order_ID>CA-2016-169194</Order_ID>
+    <Order_Date>20/06/2016</Order_Date>
+    <Ship_Date>25/06/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LH-16900</Customer_ID>
+    <Customer_Name>Lena Hernandez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>Delaware</State>
+    <Postal_Code>19901</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002167</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>49</Row_ID>
+    <Order_ID>CA-2016-169194</Order_ID>
+    <Order_Date>20/06/2016</Order_Date>
+    <Ship_Date>25/06/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LH-16900</Customer_ID>
+    <Customer_Name>Lena Hernandez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>Delaware</State>
+    <Postal_Code>19901</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003988</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>LF Elite 3D Dazzle Designer Hard Case Cover. Lf Stylus Pen and Wiper For Apple Iphone 5c Mini Lite</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.8</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>120</Row_ID>
+    <Order_ID>CA-2016-103730</Order_ID>
+    <Order_Date>06/12/2016</Order_Date>
+    <Ship_Date>06/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>SC-20725</Customer_ID>
+    <Customer_Name>Steven Cartwright</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002157</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Artistic Insta-Plaque</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>47.04</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>121</Row_ID>
+    <Order_ID>CA-2016-103730</Order_ID>
+    <Order_Date>06/12/2016</Order_Date>
+    <Ship_Date>06/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>SC-20725</Customer_ID>
+    <Customer_Name>Steven Cartwright</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003910</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>DXL Angle-View Binders with Locking Rings by Samsill</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>30.84</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>122</Row_ID>
+    <Order_ID>CA-2016-103730</Order_ID>
+    <Order_Date>06/12/2016</Order_Date>
+    <Ship_Date>06/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>SC-20725</Customer_ID>
+    <Customer_Name>Steven Cartwright</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000777</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Companion Letter/Legal File. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>226.56</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>63.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>123</Row_ID>
+    <Order_ID>CA-2016-103730</Order_ID>
+    <Order_Date>06/12/2016</Order_Date>
+    <Ship_Date>06/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>SC-20725</Customer_ID>
+    <Customer_Name>Steven Cartwright</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-EN-10002500</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Globe Weis Peel &amp; Seel First Class Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>115.02</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>51.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>124</Row_ID>
+    <Order_ID>CA-2016-103730</Order_ID>
+    <Order_Date>06/12/2016</Order_Date>
+    <Ship_Date>06/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>SC-20725</Customer_ID>
+    <Customer_Name>Steven Cartwright</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003875</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>KLD Oscar II Style Snap-on Ultra Thin Side Flip Synthetic Leather Cover Case for HTC One HTC M7</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>68.04</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>717</Row_ID>
+    <Order_ID>CA-2014-130092</Order_ID>
+    <Order_Date>01/11/2014</Order_Date>
+    <Ship_Date>01/11/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>SV-20365</Customer_ID>
+    <Customer_Name>Seth Vernon</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>Delaware</State>
+    <Postal_Code>19901</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000010</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Value U-Channel Document Frames. Easel Back</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.94</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.08</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1529</Row_ID>
+    <Order_ID>CA-2015-148432</Order_ID>
+    <Order_Date>11/07/2015</Order_Date>
+    <Ship_Date>11/10/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MC-18130</Customer_ID>
+    <Customer_Name>Mike Caudle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-FA-10004968</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Rubber Band Ball</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>26.18</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1530</Row_ID>
+    <Order_ID>CA-2015-148432</Order_ID>
+    <Order_Date>11/07/2015</Order_Date>
+    <Ship_Date>11/10/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MC-18130</Customer_ID>
+    <Customer_Name>Mike Caudle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001274</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Loose Memo Sheets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.3</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1602</Row_ID>
+    <Order_ID>CA-2016-164672</Order_ID>
+    <Order_Date>05/08/2016</Order_Date>
+    <Ship_Date>05/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GB-14530</Customer_ID>
+    <Customer_Name>George Bell</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>Delaware</State>
+    <Postal_Code>19901</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001488</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tenex 46" x 60" Computer Anti-Static Chairmat. Rectangular Shaped</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>211.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>42.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1604</Row_ID>
+    <Order_ID>CA-2017-116645</Order_ID>
+    <Order_Date>30/11/2017</Order_Date>
+    <Ship_Date>30/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ME-17725</Customer_ID>
+    <Customer_Name>Max Engle</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001044</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>BOSTON Ranger #55 Pencil Sharpener. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>155.94</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>45.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2091</Row_ID>
+    <Order_ID>CA-2017-166142</Order_ID>
+    <Order_Date>15/07/2017</Order_Date>
+    <Ship_Date>19/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MM-17260</Customer_ID>
+    <Customer_Name>Magdelene Morse</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004094</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Standard Plastic Binding Systems Combs</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>26.55</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.01</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2092</Row_ID>
+    <Order_ID>CA-2017-166142</Order_ID>
+    <Order_Date>15/07/2017</Order_Date>
+    <Ship_Date>19/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MM-17260</Customer_ID>
+    <Customer_Name>Magdelene Morse</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-TA-10004607</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Hon 2111 Invitation Series Straight Table</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>310.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.3</Discount>
+    <Profit>-48.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2487</Row_ID>
+    <Order_ID>CA-2015-104514</Order_ID>
+    <Order_Date>01/02/2015</Order_Date>
+    <Ship_Date>01/04/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001837</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>SAFCO Mobile Desk Side File. Wire Frame</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>85.52</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2488</Row_ID>
+    <Order_ID>CA-2015-104514</Order_ID>
+    <Order_Date>01/02/2015</Order_Date>
+    <Ship_Date>01/04/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001473</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 313</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.84</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.66</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2489</Row_ID>
+    <Order_ID>CA-2015-104514</Order_ID>
+    <Order_Date>01/02/2015</Order_Date>
+    <Ship_Date>01/04/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CB-12535</Customer_ID>
+    <Customer_Name>Claudia Bergmann</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004285</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1959</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>20.04</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.62</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2736</Row_ID>
+    <Order_ID>CA-2015-115798</Order_ID>
+    <Order_Date>13/11/2015</Order_Date>
+    <Ship_Date>19/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KL-16645</Customer_ID>
+    <Customer_Name>Ken Lonsdale</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003691</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>BlackBerry Q10</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>377.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>94.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2737</Row_ID>
+    <Order_ID>CA-2015-115798</Order_ID>
+    <Order_Date>13/11/2015</Order_Date>
+    <Ship_Date>19/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KL-16645</Customer_ID>
+    <Customer_Name>Ken Lonsdale</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001560</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Adams Telephone Message Books. 5 1/4” x 11”</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>42.28</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2738</Row_ID>
+    <Order_ID>CA-2015-115798</Order_ID>
+    <Order_Date>13/11/2015</Order_Date>
+    <Ship_Date>19/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KL-16645</Customer_ID>
+    <Customer_Name>Ken Lonsdale</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-BO-10004467</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Bestar Classic Bookcase</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>299.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>56.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2739</Row_ID>
+    <Order_ID>CA-2015-115798</Order_ID>
+    <Order_Date>13/11/2015</Order_Date>
+    <Ship_Date>19/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KL-16645</Customer_ID>
+    <Customer_Name>Ken Lonsdale</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001819</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Innergie mMini Combo Duo USB Travel Charging Kit</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>89.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>43.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3063</Row_ID>
+    <Order_ID>CA-2015-145184</Order_ID>
+    <Order_Date>27/11/2015</Order_Date>
+    <Ship_Date>29/11/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>JD-16150</Customer_ID>
+    <Customer_Name>Justin Deggeller</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002350</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Apple EarPods with Remote and Mic</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>83.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3064</Row_ID>
+    <Order_ID>CA-2015-145184</Order_ID>
+    <Order_Date>27/11/2015</Order_Date>
+    <Ship_Date>29/11/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>JD-16150</Customer_ID>
+    <Customer_Name>Justin Deggeller</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000397</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Perixx PERIBOARD-512B. Ergonomic Split Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>104.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3071</Row_ID>
+    <Order_ID>CA-2014-119375</Order_ID>
+    <Order_Date>17/11/2014</Order_Date>
+    <Ship_Date>22/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>YC-21895</Customer_ID>
+    <Customer_Name>Yoseph Carroll</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002011</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Smead Adjustable Mobile File Trolley with Lockable Top</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2934.33</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>792.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3072</Row_ID>
+    <Order_ID>CA-2014-119375</Order_ID>
+    <Order_Date>17/11/2014</Order_Date>
+    <Ship_Date>22/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>YC-21895</Customer_ID>
+    <Customer_Name>Yoseph Carroll</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002379</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Econocleat Chair Mats for Low Pile Carpets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>124.41</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.93</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3073</Row_ID>
+    <Order_ID>CA-2014-119375</Order_ID>
+    <Order_Date>17/11/2014</Order_Date>
+    <Ship_Date>22/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>YC-21895</Customer_ID>
+    <Customer_Name>Yoseph Carroll</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003752</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Deluxe Chalkboard Eraser Cleaner</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>57.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>26.57</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3091</Row_ID>
+    <Order_ID>CA-2016-112123</Order_ID>
+    <Order_Date>03/03/2016</Order_Date>
+    <Ship_Date>03/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BH-11710</Customer_ID>
+    <Customer_Name>Brosina Hoffman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001071</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC ProClick Punch Binding System</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>447.86</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>219.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3092</Row_ID>
+    <Order_ID>CA-2016-112123</Order_ID>
+    <Order_Date>03/03/2016</Order_Date>
+    <Ship_Date>03/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BH-11710</Customer_ID>
+    <Customer_Name>Brosina Hoffman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001557</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Pyle PMP37LED</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>479.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>129.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3093</Row_ID>
+    <Order_ID>CA-2016-112123</Order_ID>
+    <Order_Date>03/03/2016</Order_Date>
+    <Ship_Date>03/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BH-11710</Customer_ID>
+    <Customer_Name>Brosina Hoffman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001977</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 194</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>166.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>79.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3446</Row_ID>
+    <Order_ID>CA-2015-131779</Order_ID>
+    <Order_Date>06/12/2015</Order_Date>
+    <Ship_Date>06/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LE-16810</Customer_ID>
+    <Customer_Name>Laurel Elliston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001505</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Perma STOR-ALL Hanging File Box. 13 1/8"W x 12 1/4"D x 10 1/2"H</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.08</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3486</Row_ID>
+    <Order_ID>CA-2016-151169</Order_ID>
+    <Order_Date>21/10/2016</Order_Date>
+    <Ship_Date>26/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MY-18295</Customer_ID>
+    <Customer_Name>Muhammed Yedwab</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002813</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Reinforcements for Hole-Punch Pages</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3727</Row_ID>
+    <Order_ID>CA-2016-165169</Order_ID>
+    <Order_Date>06/05/2016</Order_Date>
+    <Ship_Date>06/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JL-15235</Customer_ID>
+    <Customer_Name>Janet Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001496</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Standard Rollaway File with Lock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>360.38</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>93.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3728</Row_ID>
+    <Order_ID>CA-2016-165169</Order_ID>
+    <Order_Date>06/05/2016</Order_Date>
+    <Ship_Date>06/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JL-15235</Customer_ID>
+    <Customer_Name>Janet Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000122</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 314</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.16</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3729</Row_ID>
+    <Order_ID>CA-2016-165169</Order_ID>
+    <Order_Date>06/05/2016</Order_Date>
+    <Ship_Date>06/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JL-15235</Customer_ID>
+    <Customer_Name>Janet Lee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-LA-10000407</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery White Multi-Purpose Labels</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3737</Row_ID>
+    <Order_ID>CA-2016-115476</Order_ID>
+    <Order_Date>17/03/2016</Order_Date>
+    <Ship_Date>17/03/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>VM-21835</Customer_ID>
+    <Customer_Name>Vivian Mathis</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000673</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics Voyager Pro HD - Bluetooth Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>129.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>62.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3738</Row_ID>
+    <Order_ID>CA-2016-115476</Order_ID>
+    <Order_Date>17/03/2016</Order_Date>
+    <Ship_Date>17/03/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>VM-21835</Customer_ID>
+    <Customer_Name>Vivian Mathis</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000962</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco Flexible ACCOHIDE Square Ring Data Binder. Dark Blue. 11 1/2" X 14" 7/8"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>32.54</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3832</Row_ID>
+    <Order_ID>US-2015-111927</Order_ID>
+    <Order_Date>14/11/2015</Order_Date>
+    <Ship_Date>19/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LS-17230</Customer_ID>
+    <Customer_Name>Lycoris Saunders</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>Delaware</State>
+    <Postal_Code>19901</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004017</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Executive Impressions 13" Chairman Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>76.14</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>26.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3833</Row_ID>
+    <Order_ID>US-2015-111927</Order_ID>
+    <Order_Date>14/11/2015</Order_Date>
+    <Ship_Date>19/11/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LS-17230</Customer_ID>
+    <Customer_Name>Lycoris Saunders</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>Delaware</State>
+    <Postal_Code>19901</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002571</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Framed View Binder. EZD Ring (Locking). Navy. 1 1/2"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4191</Row_ID>
+    <Order_ID>CA-2017-166709</Order_ID>
+    <Order_Date>17/11/2017</Order_Date>
+    <Ship_Date>22/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HL-15040</Customer_ID>
+    <Customer_Name>Hunter Lopez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-CO-10004722</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Copiers</Sub-Category>
+    <Product_Name>Canon imageCLASS 2200 Advanced Copier</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10499.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5039.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4622</Row_ID>
+    <Order_ID>CA-2015-161214</Order_ID>
+    <Order_Date>10/05/2015</Order_Date>
+    <Ship_Date>10/08/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SF-20965</Customer_ID>
+    <Customer_Name>Sylvia Foulston</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001328</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Personal Filing Tote with Lid. Black/Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>77.55</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.71</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4779</Row_ID>
+    <Order_ID>CA-2017-132346</Order_ID>
+    <Order_Date>11/07/2017</Order_Date>
+    <Ship_Date>11/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PK-19075</Customer_ID>
+    <Customer_Name>Pete Kriz</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AP-10000696</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Holmes Odor Grabber</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>100.94</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>33.31</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4941</Row_ID>
+    <Order_ID>CA-2015-156482</Order_ID>
+    <Order_Date>02/06/2015</Order_Date>
+    <Ship_Date>02/06/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IL-15100</Customer_ID>
+    <Customer_Name>Ivan Liston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001708</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Office Star - Contemporary Swivel Chair with Padded Adjustable Arms and Flex Back</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1268.82</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>266.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4942</Row_ID>
+    <Order_ID>CA-2015-156482</Order_ID>
+    <Order_Date>02/06/2015</Order_Date>
+    <Ship_Date>02/06/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IL-15100</Customer_ID>
+    <Customer_Name>Ivan Liston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-BO-10002598</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Hon Metal Bookcases. Putty</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>283.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>82.34</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4943</Row_ID>
+    <Order_ID>CA-2015-156482</Order_ID>
+    <Order_Date>02/06/2015</Order_Date>
+    <Ship_Date>02/06/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IL-15100</Customer_ID>
+    <Customer_Name>Ivan Liston</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001022</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>SANFORD Liquid Accent Tank-Style Highlighters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5039</Row_ID>
+    <Order_ID>CA-2015-136469</Order_ID>
+    <Order_Date>07/11/2015</Order_Date>
+    <Ship_Date>07/12/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TS-21370</Customer_ID>
+    <Customer_Name>Todd Sumrall</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-TA-10001520</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Lesro Sheffield Collection Coffee Table. End Table. Center Table. Corner Table</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>199.84</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.3</Discount>
+    <Profit>-37.11</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5040</Row_ID>
+    <Order_ID>CA-2015-136469</Order_ID>
+    <Order_Date>07/11/2015</Order_Date>
+    <Ship_Date>07/12/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TS-21370</Customer_ID>
+    <Customer_Name>Todd Sumrall</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001817</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Wilson Electronics DB Pro Signal Booster</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>716</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>193.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5041</Row_ID>
+    <Order_ID>CA-2015-136469</Order_ID>
+    <Order_Date>07/11/2015</Order_Date>
+    <Ship_Date>07/12/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TS-21370</Customer_ID>
+    <Customer_Name>Todd Sumrall</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004492</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Tuf-Vin Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>221.06</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>103.9</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5065</Row_ID>
+    <Order_ID>CA-2017-122196</Order_ID>
+    <Order_Date>22/09/2017</Order_Date>
+    <Ship_Date>24/09/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CA-12265</Customer_ID>
+    <Customer_Name>Christina Anderson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004977</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>GE 30524EE4</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>391.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>113.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5211</Row_ID>
+    <Order_ID>CA-2015-156755</Order_ID>
+    <Order_Date>01/12/2015</Order_Date>
+    <Ship_Date>01/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>YS-21880</Customer_ID>
+    <Customer_Name>Yana Sorensen</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002615</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Dual Level. Single-Width Filing Carts</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>465.18</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>120.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5334</Row_ID>
+    <Order_ID>CA-2014-103331</Order_ID>
+    <Order_Date>26/08/2014</Order_Date>
+    <Ship_Date>26/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KB-16315</Customer_ID>
+    <Customer_Name>Karl Braun</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001731</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Acrylic Self-Standing Desk Frames</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.68</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.06</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5335</Row_ID>
+    <Order_ID>CA-2014-103331</Order_ID>
+    <Order_Date>26/08/2014</Order_Date>
+    <Ship_Date>26/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KB-16315</Customer_ID>
+    <Customer_Name>Karl Braun</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002160</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1978</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.34</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.5</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5336</Row_ID>
+    <Order_ID>CA-2014-103331</Order_ID>
+    <Order_Date>26/08/2014</Order_Date>
+    <Ship_Date>26/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KB-16315</Customer_ID>
+    <Customer_Name>Karl Braun</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002659</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Avoid Verbal Orders Carbonless Minifold Book</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>3.38</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5392</Row_ID>
+    <Order_ID>US-2014-123183</Order_ID>
+    <Order_Date>19/11/2014</Order_Date>
+    <Ship_Date>25/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GR-14560</Customer_ID>
+    <Customer_Name>Georgia Rosenberg</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-LA-10002787</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 480</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.5</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.8</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5393</Row_ID>
+    <Order_ID>US-2014-123183</Order_ID>
+    <Order_Date>19/11/2014</Order_Date>
+    <Ship_Date>25/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GR-14560</Customer_ID>
+    <Customer_Name>Georgia Rosenberg</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-LA-10001569</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 499</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5394</Row_ID>
+    <Order_ID>US-2014-123183</Order_ID>
+    <Order_Date>19/11/2014</Order_Date>
+    <Ship_Date>25/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GR-14560</Customer_ID>
+    <Customer_Name>Georgia Rosenberg</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002429</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Premier Elliptical Ring Binder. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>213.08</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>102.28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5395</Row_ID>
+    <Order_ID>US-2014-123183</Order_ID>
+    <Order_Date>19/11/2014</Order_Date>
+    <Ship_Date>25/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GR-14560</Customer_ID>
+    <Customer_Name>Georgia Rosenberg</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-BO-10000362</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Sauder Inglewood Library Bookcases</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1025.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>235.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5479</Row_ID>
+    <Order_ID>CA-2016-121356</Order_ID>
+    <Order_Date>20/11/2016</Order_Date>
+    <Ship_Date>24/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SJ-20500</Customer_ID>
+    <Customer_Name>Shirley Jackson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002133</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Elliptical Ring 3 1/2" Capacity Binders. 800 sheets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>128.4</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>62.92</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6324</Row_ID>
+    <Order_ID>CA-2014-104402</Order_ID>
+    <Order_Date>17/06/2014</Order_Date>
+    <Ship_Date>23/06/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13660</Customer_ID>
+    <Customer_Name>Duane Benoit</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-MA-10000423</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Machines</Sub-Category>
+    <Product_Name>Texas Instruments TI-34 Scientific Calculator</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>65.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>31.01</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6343</Row_ID>
+    <Order_ID>CA-2015-146255</Order_ID>
+    <Order_Date>03/07/2015</Order_Date>
+    <Ship_Date>03/10/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004469</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Microsoft Sculpt Comfort Mouse</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>119.85</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>52.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6344</Row_ID>
+    <Order_ID>CA-2015-146255</Order_ID>
+    <Order_Date>03/07/2015</Order_Date>
+    <Ship_Date>03/10/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000309</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Twin Loop Wire Binding Elements. 9/16" Spine. Black</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>30.44</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.92</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6345</Row_ID>
+    <Order_ID>CA-2015-146255</Order_ID>
+    <Order_Date>03/07/2015</Order_Date>
+    <Ship_Date>03/10/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001765</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Heavy-Duty Casebound Ring Binders with Metal Hinges</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>69.28</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>33.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6346</Row_ID>
+    <Order_ID>CA-2015-146255</Order_ID>
+    <Order_Date>03/07/2015</Order_Date>
+    <Ship_Date>03/10/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001619</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>LG G3</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>587.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>170.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6539</Row_ID>
+    <Order_ID>CA-2015-109862</Order_ID>
+    <Order_Date>25/10/2015</Order_Date>
+    <Ship_Date>30/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HK-14890</Customer_ID>
+    <Customer_Name>Heather Kirkland</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004042</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>ClearOne Communications CHAT 70 OC Speaker Phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>158.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>41.34</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6540</Row_ID>
+    <Order_ID>CA-2015-109862</Order_ID>
+    <Order_Date>25/10/2015</Order_Date>
+    <Ship_Date>30/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HK-14890</Customer_ID>
+    <Customer_Name>Heather Kirkland</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-CH-10002439</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Iceberg Nesting Folding Chair. 19w x 6d x 43h</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>291.1</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>75.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6945</Row_ID>
+    <Order_ID>CA-2014-148369</Order_ID>
+    <Order_Date>23/09/2014</Order_Date>
+    <Ship_Date>27/09/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TH-21115</Customer_ID>
+    <Customer_Name>Thea Hudgings</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004876</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Suede Grain Vinyl Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7128</Row_ID>
+    <Order_ID>US-2016-117541</Order_ID>
+    <Order_Date>14/11/2016</Order_Date>
+    <Ship_Date>20/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JM-16195</Customer_ID>
+    <Customer_Name>Justin MacKendrick</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001609</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Tops Wirebound Message Log Books</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.57</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7129</Row_ID>
+    <Order_ID>US-2016-117541</Order_ID>
+    <Order_Date>14/11/2016</Order_Date>
+    <Ship_Date>20/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JM-16195</Customer_ID>
+    <Customer_Name>Justin MacKendrick</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000550</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Stacking Trays by OIC</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.57</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7624</Row_ID>
+    <Order_ID>CA-2014-124464</Order_ID>
+    <Order_Date>14/07/2014</Order_Date>
+    <Ship_Date>20/07/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SS-20515</Customer_ID>
+    <Customer_Name>Shirley Schmidt</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AP-10000576</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 7 Outlet SurgeMaster II</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>39.48</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.05</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7638</Row_ID>
+    <Order_ID>CA-2017-104885</Order_ID>
+    <Order_Date>03/02/2017</Order_Date>
+    <Ship_Date>03/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13555</Customer_ID>
+    <Customer_Name>Dorothy Badders</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001615</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 34</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>59.52</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.48</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7639</Row_ID>
+    <Order_ID>CA-2017-104885</Order_ID>
+    <Order_Date>03/02/2017</Order_Date>
+    <Ship_Date>03/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13555</Customer_ID>
+    <Customer_Name>Dorothy Badders</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003286</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Staple envelope</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>57.96</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>27.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7640</Row_ID>
+    <Order_ID>CA-2017-104885</Order_ID>
+    <Order_Date>03/02/2017</Order_Date>
+    <Ship_Date>03/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13555</Customer_ID>
+    <Customer_Name>Dorothy Badders</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-BO-10003660</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Bush Cubix Collection Bookcases. Fully Assembled</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>441.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>101.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7641</Row_ID>
+    <Order_ID>CA-2017-104885</Order_ID>
+    <Order_Date>03/02/2017</Order_Date>
+    <Ship_Date>03/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DB-13555</Customer_ID>
+    <Customer_Name>Dorothy Badders</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002764</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Easy-staple paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>68.04</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>33.34</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7823</Row_ID>
+    <Order_ID>US-2014-115413</Order_ID>
+    <Order_Date>26/08/2014</Order_Date>
+    <Ship_Date>26/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PP-18955</Customer_ID>
+    <Customer_Name>Paul Prost</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003770</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 340</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.64</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7824</Row_ID>
+    <Order_ID>US-2014-115413</Order_ID>
+    <Order_Date>26/08/2014</Order_Date>
+    <Ship_Date>26/08/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PP-18955</Customer_ID>
+    <Customer_Name>Paul Prost</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002800</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Plantronics Audio 478 Stereo USB Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>149.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>52.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8267</Row_ID>
+    <Order_ID>CA-2014-118304</Order_ID>
+    <Order_Date>29/04/2014</Order_Date>
+    <Ship_Date>29/04/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16360</Customer_ID>
+    <Customer_Name>Katherine Hughes</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>Delaware</State>
+    <Postal_Code>19901</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000376</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Square Credit Card Reader</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8336</Row_ID>
+    <Order_ID>CA-2017-161655</Order_ID>
+    <Order_Date>13/05/2017</Order_Date>
+    <Ship_Date>18/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>CW-11905</Customer_ID>
+    <Customer_Name>Carl Weiss</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002082</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Twin Loop Wire Binding Elements</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>299.52</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>149.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8405</Row_ID>
+    <Order_ID>CA-2017-140480</Order_ID>
+    <Order_Date>07/08/2017</Order_Date>
+    <Ship_Date>07/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003247</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>36X48 HARDFLOOR CHAIRMAT</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>83.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8406</Row_ID>
+    <Order_ID>CA-2017-140480</Order_ID>
+    <Order_Date>07/08/2017</Order_Date>
+    <Ship_Date>07/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002473</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell 4.7GB DVD-R</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>141.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>58.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8407</Row_ID>
+    <Order_ID>CA-2017-140480</Order_ID>
+    <Order_Date>07/08/2017</Order_Date>
+    <Ship_Date>07/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001057</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tensor Track Tree Floor Lamp</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>39.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8408</Row_ID>
+    <Order_ID>CA-2017-140480</Order_ID>
+    <Order_Date>07/08/2017</Order_Date>
+    <Ship_Date>07/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001419</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 325</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>28.91</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8409</Row_ID>
+    <Order_ID>CA-2017-140480</Order_ID>
+    <Order_Date>07/08/2017</Order_Date>
+    <Ship_Date>07/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004010</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Hunt Boston Vacuum Mount KS Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>174.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>45.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8815</Row_ID>
+    <Order_ID>CA-2015-144274</Order_ID>
+    <Order_Date>23/11/2015</Order_Date>
+    <Ship_Date>25/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PW-19240</Customer_ID>
+    <Customer_Name>Pierre Wener</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003012</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Nortel Meridian M3904 Professional Digital phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>307.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>89.31</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8816</Row_ID>
+    <Order_ID>CA-2015-144274</Order_ID>
+    <Order_Date>23/11/2015</Order_Date>
+    <Ship_Date>25/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PW-19240</Customer_ID>
+    <Customer_Name>Pierre Wener</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001583</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>1/4 Fold Party Design Invitations &amp; White Envelopes. 24 8-1/2" X 11" Cards. 25 Env./Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>44.1</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>20.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8817</Row_ID>
+    <Order_ID>CA-2015-144274</Order_ID>
+    <Order_Date>23/11/2015</Order_Date>
+    <Ship_Date>25/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PW-19240</Customer_ID>
+    <Customer_Name>Pierre Wener</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001940</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Sanford Colorific Eraseable Coloring Pencils. 12 Count</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.64</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8818</Row_ID>
+    <Order_ID>CA-2015-144274</Order_ID>
+    <Order_Date>23/11/2015</Order_Date>
+    <Ship_Date>25/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PW-19240</Customer_ID>
+    <Customer_Name>Pierre Wener</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003286</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Staple envelope</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8819</Row_ID>
+    <Order_ID>CA-2015-144274</Order_ID>
+    <Order_Date>23/11/2015</Order_Date>
+    <Ship_Date>25/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PW-19240</Customer_ID>
+    <Customer_Name>Pierre Wener</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003441</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 226</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>38.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>18.66</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9291</Row_ID>
+    <Order_ID>CA-2014-163650</Order_ID>
+    <Order_Date>23/09/2014</Order_Date>
+    <Ship_Date>25/09/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TT-21220</Customer_ID>
+    <Customer_Name>Thomas Thornton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>Delaware</State>
+    <Postal_Code>19901</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002375</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 351</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.84</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.85</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9292</Row_ID>
+    <Order_ID>CA-2014-163650</Order_ID>
+    <Order_Date>23/09/2014</Order_Date>
+    <Ship_Date>25/09/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TT-21220</Customer_ID>
+    <Customer_Name>Thomas Thornton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>Delaware</State>
+    <Postal_Code>19901</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004965</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Covers for Plastic or Wire Binding Elements</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.5</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9465</Row_ID>
+    <Order_ID>CA-2014-109127</Order_ID>
+    <Order_Date>21/12/2014</Order_Date>
+    <Ship_Date>25/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JC-15775</Customer_ID>
+    <Customer_Name>John Castell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-LA-10004409</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 492</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.28</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9703</Row_ID>
+    <Order_ID>CA-2017-147032</Order_ID>
+    <Order_Date>31/07/2017</Order_Date>
+    <Ship_Date>31/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LB-16795</Customer_ID>
+    <Customer_Name>Laurel Beltran</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003256</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Avery Personal Creations Heavyweight Cards</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.54</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.54</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9704</Row_ID>
+    <Order_ID>CA-2017-147032</Order_ID>
+    <Order_Date>31/07/2017</Order_Date>
+    <Ship_Date>31/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LB-16795</Customer_ID>
+    <Customer_Name>Laurel Beltran</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003656</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Fellowes PB200 Plastic Comb Binding Machine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>849.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>390.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9705</Row_ID>
+    <Order_ID>CA-2017-147032</Order_ID>
+    <Order_Date>31/07/2017</Order_Date>
+    <Ship_Date>31/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LB-16795</Customer_ID>
+    <Customer_Name>Laurel Beltran</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Wilmington</City>
+    <State>Delaware</State>
+    <Postal_Code>19805</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002897</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Black Avery Memo-Size 3-Ring Binder. 5 1/2" x 8 1/2"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.01</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9744</Row_ID>
+    <Order_ID>CA-2016-137127</Order_ID>
+    <Order_Date>16/06/2016</Order_Date>
+    <Ship_Date>22/06/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JJ-15445</Customer_ID>
+    <Customer_Name>Jennifer Jackson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-LA-10001641</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 518</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.45</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.54</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9965</Row_ID>
+    <Order_ID>CA-2016-146374</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/10/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002671</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Electrix 20W Halogen Replacement Bulb for Zoom-In Desk Lamp</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.4</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9966</Row_ID>
+    <Order_ID>CA-2016-146374</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/10/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000349</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Easy-staple paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.34</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9967</Row_ID>
+    <Order_ID>CA-2016-146374</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/10/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Newark</City>
+    <State>Delaware</State>
+    <Postal_Code>19711</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-EN-10004483</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>#10 White Business Envelopes.4 1/8 x 9 1/2</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>109.69</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>51.55</Profit>
+    </Record>
+  </SalesData>

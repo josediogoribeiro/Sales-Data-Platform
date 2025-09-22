@@ -1,0 +1,602 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>1795</Row_ID>
+    <Order_ID>CA-2016-140774</Order_ID>
+    <Order_Date>09/05/2016</Order_Date>
+    <Ship_Date>09/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BE-11455</Customer_ID>
+    <Customer_Name>Brad Eason</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Olathe</City>
+    <State>Kansas</State>
+    <Postal_Code>66062</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004022</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Panasonic KP-380BK Classic Electric Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>107.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>26.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3275</Row_ID>
+    <Order_ID>CA-2017-116358</Order_ID>
+    <Order_Date>11/02/2017</Order_Date>
+    <Ship_Date>11/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16225</Customer_ID>
+    <Customer_Name>Kalyca Meade</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Overland Park</City>
+    <State>Kansas</State>
+    <Postal_Code>66212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-FA-10003495</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Staples</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.24</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3276</Row_ID>
+    <Order_ID>CA-2017-116358</Order_ID>
+    <Order_Date>11/02/2017</Order_Date>
+    <Ship_Date>11/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KM-16225</Customer_ID>
+    <Customer_Name>Kalyca Meade</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Overland Park</City>
+    <State>Kansas</State>
+    <Postal_Code>66212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004685</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Binney &amp; Smith Crayola Metallic Colored Pencils. 8-Color Set</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.78</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3476</Row_ID>
+    <Order_ID>CA-2016-144911</Order_ID>
+    <Order_Date>27/11/2016</Order_Date>
+    <Ship_Date>30/11/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RW-19630</Customer_ID>
+    <Customer_Name>Rob Williams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Overland Park</City>
+    <State>Kansas</State>
+    <Postal_Code>66212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004633</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc. 3/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3477</Row_ID>
+    <Order_ID>CA-2016-144911</Order_ID>
+    <Order_Date>27/11/2016</Order_Date>
+    <Ship_Date>30/11/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RW-19630</Customer_ID>
+    <Customer_Name>Rob Williams</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Overland Park</City>
+    <State>Kansas</State>
+    <Postal_Code>66212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000977</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Ibico Plastic Spiral Binding Combs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>152</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>69.92</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3781</Row_ID>
+    <Order_ID>CA-2014-149643</Order_ID>
+    <Order_Date>16/11/2014</Order_Date>
+    <Ship_Date>20/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RH-19510</Customer_ID>
+    <Customer_Name>Rick Huthwaite</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Manhattan</City>
+    <State>Kansas</State>
+    <Postal_Code>66502</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000038</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Jawbone MINI JAMBOX Wireless Bluetooth Speaker</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>273.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.96</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4142</Row_ID>
+    <Order_ID>CA-2016-136287</Order_ID>
+    <Order_Date>13/06/2016</Order_Date>
+    <Ship_Date>17/06/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SS-20590</Customer_ID>
+    <Customer_Name>Sonia Sunley</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wichita</City>
+    <State>Kansas</State>
+    <Postal_Code>67212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003148</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 51</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.9</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4571</Row_ID>
+    <Order_ID>US-2015-152128</Order_ID>
+    <Order_Date>25/05/2015</Order_Date>
+    <Ship_Date>27/05/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>NM-18445</Customer_ID>
+    <Customer_Name>Nathan Mautz</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Wichita</City>
+    <State>Kansas</State>
+    <Postal_Code>67212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002445</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>SANFORD Major Accent Highlighters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.24</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.07</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4572</Row_ID>
+    <Order_ID>US-2015-152128</Order_ID>
+    <Order_Date>25/05/2015</Order_Date>
+    <Ship_Date>27/05/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>NM-18445</Customer_ID>
+    <Customer_Name>Nathan Mautz</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Wichita</City>
+    <State>Kansas</State>
+    <Postal_Code>67212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001718</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC DocuBind P50 Personal Binding Machine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>127.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>60.14</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4784</Row_ID>
+    <Order_ID>US-2017-147984</Order_ID>
+    <Order_Date>28/01/2017</Order_Date>
+    <Ship_Date>28/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GB-14575</Customer_ID>
+    <Customer_Name>Giulietta Baptist</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wichita</City>
+    <State>Kansas</State>
+    <Postal_Code>67212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000806</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1934</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>279.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>137.15</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5363</Row_ID>
+    <Order_ID>CA-2016-122017</Order_ID>
+    <Order_Date>29/12/2016</Order_Date>
+    <Ship_Date>01/02/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CD-11920</Customer_ID>
+    <Customer_Name>Carlos Daly</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wichita</City>
+    <State>Kansas</State>
+    <Postal_Code>67212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000672</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Executive Impressions 10" Spectator Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>70.56</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>23.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5364</Row_ID>
+    <Order_ID>CA-2016-122017</Order_ID>
+    <Order_Date>29/12/2016</Order_Date>
+    <Ship_Date>01/02/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CD-11920</Customer_ID>
+    <Customer_Name>Carlos Daly</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wichita</City>
+    <State>Kansas</State>
+    <Postal_Code>67212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001293</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 8 Outlet Surge Protector</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>81.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5414</Row_ID>
+    <Order_ID>CA-2016-153157</Order_ID>
+    <Order_Date>09/11/2016</Order_Date>
+    <Ship_Date>09/11/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TB-21625</Customer_ID>
+    <Customer_Name>Trudy Brown</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wichita</City>
+    <State>Kansas</State>
+    <Postal_Code>67212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003171</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics Encore H101 Dual Earpieces Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>224.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>62.93</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5449</Row_ID>
+    <Order_ID>US-2014-119081</Order_ID>
+    <Order_Date>09/12/2014</Order_Date>
+    <Ship_Date>09/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TA-21385</Customer_ID>
+    <Customer_Name>Tom Ashbrook</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Olathe</City>
+    <State>Kansas</State>
+    <Postal_Code>66062</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-SU-10000157</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Compact Automatic Electric Letter Opener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>357.93</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5450</Row_ID>
+    <Order_ID>US-2014-119081</Order_ID>
+    <Order_Date>09/12/2014</Order_Date>
+    <Ship_Date>09/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TA-21385</Customer_ID>
+    <Customer_Name>Tom Ashbrook</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Olathe</City>
+    <State>Kansas</State>
+    <Postal_Code>66062</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001542</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>SanDisk Cruzer 16 GB USB Flash Drive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>57.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.91</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5451</Row_ID>
+    <Order_ID>US-2014-119081</Order_ID>
+    <Order_Date>09/12/2014</Order_Date>
+    <Ship_Date>09/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TA-21385</Customer_ID>
+    <Customer_Name>Tom Ashbrook</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Olathe</City>
+    <State>Kansas</State>
+    <Postal_Code>66062</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004519</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC DocuBind P100 Manual Binding Machine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>331.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>149.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5452</Row_ID>
+    <Order_ID>US-2014-119081</Order_ID>
+    <Order_Date>09/12/2014</Order_Date>
+    <Ship_Date>09/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TA-21385</Customer_ID>
+    <Customer_Name>Tom Ashbrook</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Olathe</City>
+    <State>Kansas</State>
+    <Postal_Code>66062</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003464</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Seth Thomas 8 1/2" Cubicle Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>40.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5976</Row_ID>
+    <Order_ID>CA-2017-102155</Order_ID>
+    <Order_Date>13/07/2017</Order_Date>
+    <Ship_Date>17/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RR-19525</Customer_ID>
+    <Customer_Name>Rick Reed</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Overland Park</City>
+    <State>Kansas</State>
+    <Postal_Code>66212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001496</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Standard Rollaway File with Lock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>360.38</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>93.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5977</Row_ID>
+    <Order_ID>CA-2017-102155</Order_ID>
+    <Order_Date>13/07/2017</Order_Date>
+    <Ship_Date>17/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RR-19525</Customer_ID>
+    <Customer_Name>Rick Reed</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Overland Park</City>
+    <State>Kansas</State>
+    <Postal_Code>66212</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003673</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Strathmore Photo Mount Cards</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7371</Row_ID>
+    <Order_ID>CA-2014-107769</Order_ID>
+    <Order_Date>28/10/2014</Order_Date>
+    <Ship_Date>28/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BT-11395</Customer_ID>
+    <Customer_Name>Bill Tyler</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Garden City</City>
+    <State>Kansas</State>
+    <Postal_Code>67846</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001336</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Digium D40 VoIP phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>257.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>74.81</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7612</Row_ID>
+    <Order_ID>US-2015-130491</Order_ID>
+    <Order_Date>02/08/2015</Order_Date>
+    <Ship_Date>02/11/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>BH-11710</Customer_ID>
+    <Customer_Name>Brosina Hoffman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Garden City</City>
+    <State>Kansas</State>
+    <Postal_Code>67846</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000791</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Wirebound Message Books. Four 2 3/4 x 5 Forms per Page. 200 Sets per Book</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.54</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7613</Row_ID>
+    <Order_ID>US-2015-130491</Order_ID>
+    <Order_Date>02/08/2015</Order_Date>
+    <Ship_Date>02/11/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>BH-11710</Customer_ID>
+    <Customer_Name>Brosina Hoffman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Garden City</City>
+    <State>Kansas</State>
+    <Postal_Code>67846</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-FA-10000134</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Advantus Push Pins. Aluminum Head</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.81</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.8</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7614</Row_ID>
+    <Order_ID>US-2015-130491</Order_ID>
+    <Order_Date>02/08/2015</Order_Date>
+    <Ship_Date>02/11/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>BH-11710</Customer_ID>
+    <Customer_Name>Brosina Hoffman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Garden City</City>
+    <State>Kansas</State>
+    <Postal_Code>67846</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001149</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Sanford Colorific Colored Pencils. 12/Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8117</Row_ID>
+    <Order_ID>CA-2017-105543</Order_ID>
+    <Order_Date>24/11/2017</Order_Date>
+    <Ship_Date>24/11/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>BG-11695</Customer_ID>
+    <Customer_Name>Brooke Gillingham</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Garden City</City>
+    <State>Kansas</State>
+    <Postal_Code>67846</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10003123</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Bases and Tops For Staxonsteel/High-Stak Systems</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.29</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.99</Profit>
+    </Record>
+  </SalesData>

@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>4363</Row_ID>
+    <Order_ID>CA-2017-111332</Order_ID>
+    <Order_Date>20/05/2017</Order_Date>
+    <Ship_Date>22/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>NC-18340</Customer_ID>
+    <Customer_Name>Nat Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Fargo</City>
+    <State>North Dakota</State>
+    <Postal_Code>58103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001953</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston 1645 Deluxe Heavier-Duty Electric Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>131.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>35.62</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4364</Row_ID>
+    <Order_ID>CA-2017-111332</Order_ID>
+    <Order_Date>20/05/2017</Order_Date>
+    <Ship_Date>22/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>NC-18340</Customer_ID>
+    <Customer_Name>Nat Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Fargo</City>
+    <State>North Dakota</State>
+    <Postal_Code>58103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001374</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>BIC Brite Liner Highlighters. Chisel Tip</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4365</Row_ID>
+    <Order_ID>CA-2017-111332</Order_ID>
+    <Order_Date>20/05/2017</Order_Date>
+    <Ship_Date>22/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>NC-18340</Customer_ID>
+    <Customer_Name>Nat Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Fargo</City>
+    <State>North Dakota</State>
+    <Postal_Code>58103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10003816</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes High-Stak Drawer Files</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>704.76</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>162.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4366</Row_ID>
+    <Order_ID>CA-2017-111332</Order_ID>
+    <Order_Date>20/05/2017</Order_Date>
+    <Ship_Date>22/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>NC-18340</Customer_ID>
+    <Customer_Name>Nat Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Fargo</City>
+    <State>North Dakota</State>
+    <Postal_Code>58103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-FA-10001843</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Staples</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.41</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.48</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4367</Row_ID>
+    <Order_ID>CA-2017-111332</Order_ID>
+    <Order_Date>20/05/2017</Order_Date>
+    <Ship_Date>22/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>NC-18340</Customer_ID>
+    <Customer_Name>Nat Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Fargo</City>
+    <State>North Dakota</State>
+    <Postal_Code>58103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000657</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Binney &amp; Smith inkTank Desk Highlighter. Chisel Tip. Yellow. 12/Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.5</Sales>
+    <Quantity>10</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7485</Row_ID>
+    <Order_ID>CA-2017-135111</Order_ID>
+    <Order_Date>28/12/2017</Order_Date>
+    <Ship_Date>01/02/2018</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CS-12400</Customer_ID>
+    <Customer_Name>Christopher Schild</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Fargo</City>
+    <State>North Dakota</State>
+    <Postal_Code>58103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004707</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Staples in misc. colors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2.48</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7486</Row_ID>
+    <Order_ID>CA-2017-135111</Order_ID>
+    <Order_Date>28/12/2017</Order_Date>
+    <Ship_Date>01/02/2018</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CS-12400</Customer_ID>
+    <Customer_Name>Christopher Schild</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Fargo</City>
+    <State>North Dakota</State>
+    <Postal_Code>58103</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004040</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Impact Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.69</Profit>
+    </Record>
+  </SalesData>

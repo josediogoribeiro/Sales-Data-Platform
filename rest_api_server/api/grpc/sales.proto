@@ -1,0 +1,82 @@
+syntax = "proto3";
+
+package sales;
+
+service SalesService {
+    rpc GetSalesByCity (SalesCityRequest) returns (SalesListResponse);
+    rpc GetSalesByState (SalesStateRequest) returns (SalesListResponse);
+    rpc GetSalesByPostalCode (SalesPostalCodeRequest) returns (SalesListResponse);
+    rpc GetSalesByCategory (SalesCategoryRequest) returns (SalesListResponse);
+    rpc GetSalesByProductName (SalesProductNameRequest) returns (SalesListResponse);
+    rpc GetSalesByMinValue (SalesMinValueRequest) returns (SalesListResponse);
+    rpc ExecuteXPathQuery (XPathQueryRequest) returns (SalesListResponse);
+
+    rpc SearchByText (SearchByTextRequest) returns (SalesListResponse); // Pesquisa em texto
+    rpc GetSalesGroupedByCategory (Empty) returns (GroupedSalesResponse); // Agrupa por categoria
+    rpc GetSalesOrderedByValue (OrderByValueRequest) returns (SalesListResponse); // Ordena por valor
+}
+
+message SalesCityRequest {
+    string city = 1;
+}
+
+message SalesStateRequest {
+    string state = 1;
+}
+
+message SalesPostalCodeRequest {
+    string postal_code = 1;
+}
+
+message SalesCategoryRequest {
+    string category = 1;
+}
+
+message SalesProductNameRequest {
+    string product_name = 1;
+    int32 min_quantity = 2;
+}
+
+message SalesMinValueRequest {
+    float min_value = 1;
+    int32 min_quantity = 2;
+}
+
+message XPathQueryRequest {
+    string query = 1;
+}
+
+message SearchByTextRequest {
+    string text = 1;
+}
+
+message Empty {}
+
+message CategorySales {
+    string category = 1;
+    float total_sales = 2;
+}
+
+message GroupedSalesResponse {
+    repeated CategorySales category_sales = 1;
+}
+
+message OrderByValueRequest {
+    bool ascending = 1;
+}
+
+message Sales {
+    string category = 1;
+    string product_name = 2;
+    string city = 3;
+    string state = 4;
+    string postal_code = 5;
+    float sale_value = 6;
+    string seller_name = 7;
+    string sale_date = 8;
+    int32 quantity = 9;
+}
+
+message SalesListResponse {
+    repeated Sales sales = 1;
+}

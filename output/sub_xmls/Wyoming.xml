@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>5870</Row_ID>
+    <Order_ID>CA-2016-152247</Order_ID>
+    <Order_Date>11/07/2016</Order_Date>
+    <Ship_Date>11/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MA-17995</Customer_ID>
+    <Customer_Name>Michelle Arnett</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Cheyenne</City>
+    <State>Wyoming</State>
+    <Postal_Code>82001</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001215</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Troy Executive Leather Low-Back Tilter</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1603.14</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>100.2</Profit>
+    </Record>
+  </SalesData>

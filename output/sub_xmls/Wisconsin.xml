@@ -1,0 +1,2752 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>17</Row_ID>
+    <Order_ID>CA-2014-105893</Order_ID>
+    <Order_Date>11/11/2014</Order_Date>
+    <Ship_Date>18/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PK-19075</Customer_ID>
+    <Customer_Name>Pete Kriz</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004186</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Stur-D-Stor Shelving. Vertical 5-Shelf: 72"H x 36"W x 18 1/2"D</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>665.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>148</Row_ID>
+    <Order_ID>CA-2016-114489</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JE-16165</Customer_ID>
+    <Customer_Name>Justin Ellison</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Franklin</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53132</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000215</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics Cordless Phone Headset with In-line Volume - M214C</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>384.45</Sales>
+    <Quantity>11</Quantity>
+    <Discount>0</Discount>
+    <Profit>103.8</Profit>
+    </Record>
+  <Record>
+    <Row_ID>149</Row_ID>
+    <Order_ID>CA-2016-114489</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JE-16165</Customer_ID>
+    <Customer_Name>Justin Ellison</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Franklin</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53132</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001448</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Anker Astro 15000mAh USB Portable Charger</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>149.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>150</Row_ID>
+    <Order_ID>CA-2016-114489</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JE-16165</Customer_ID>
+    <Customer_Name>Justin Ellison</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Franklin</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53132</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000454</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Deluxe Fabric Upholstered Stacking Chairs. Rounded Back</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1951.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>585.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>151</Row_ID>
+    <Order_ID>CA-2016-114489</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JE-16165</Customer_ID>
+    <Customer_Name>Justin Ellison</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Franklin</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53132</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002735</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Prestige Therm-A-Bind Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>171.55</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>80.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>541</Row_ID>
+    <Order_ID>CA-2014-140795</Order_ID>
+    <Order_Date>02/01/2014</Order_Date>
+    <Ship_Date>02/03/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>BD-11500</Customer_ID>
+    <Customer_Name>Bradley Drucker</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Green Bay</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001432</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Enermax Aurora Lite Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>468.9</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>206.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>760</Row_ID>
+    <Order_ID>CA-2017-133333</Order_ID>
+    <Order_Date>18/09/2017</Order_Date>
+    <Ship_Date>22/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BF-11020</Customer_ID>
+    <Customer_Name>Barry Französisch</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Green Bay</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002377</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Adams Telephone Message Book W/Dividers/Space For Phone Numbers. 5 1/4"X8 1/2". 200/Messages</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.72</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>816</Row_ID>
+    <Order_ID>CA-2015-106565</Order_ID>
+    <Order_Date>20/03/2015</Order_Date>
+    <Ship_Date>23/03/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>BW-11110</Customer_ID>
+    <Customer_Name>Bart Watters</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000061</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 205</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>51.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>24.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>914</Row_ID>
+    <Order_ID>CA-2017-102519</Order_ID>
+    <Order_Date>27/11/2017</Order_Date>
+    <Ship_Date>29/11/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>BM-11650</Customer_ID>
+    <Customer_Name>Brian Moss</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004091</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Howard Miller 13" Diameter Goldtone Round Wall Clock</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>46.94</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>915</Row_ID>
+    <Order_ID>CA-2017-102519</Order_ID>
+    <Order_Date>27/11/2017</Order_Date>
+    <Ship_Date>29/11/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>BM-11650</Customer_ID>
+    <Customer_Name>Brian Moss</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001772</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Mini Travel Drive 16 GB USB 2.0 Flash Drive</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>143.73</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>56.05</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1253</Row_ID>
+    <Order_ID>CA-2015-154956</Order_ID>
+    <Order_Date>07/04/2015</Order_Date>
+    <Ship_Date>07/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>IM-15070</Customer_ID>
+    <Customer_Name>Irene Maddox</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004165</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Mitel MiVoice 5330e IP Phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1099.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>285.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1553</Row_ID>
+    <Order_ID>CA-2014-130274</Order_ID>
+    <Order_Date>05/03/2014</Order_Date>
+    <Ship_Date>05/05/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>JS-15940</Customer_ID>
+    <Customer_Name>Joni Sundaresam</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Appleton</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54915</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10002195</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 481</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.56</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1658</Row_ID>
+    <Order_ID>CA-2014-127159</Order_ID>
+    <Order_Date>05/12/2014</Order_Date>
+    <Ship_Date>05/12/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>HL-15040</Customer_ID>
+    <Customer_Name>Hunter Lopez</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000010</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Value U-Channel Document Frames. Easel Back</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.79</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1784</Row_ID>
+    <Order_ID>CA-2017-166317</Order_ID>
+    <Order_Date>22/09/2017</Order_Date>
+    <Ship_Date>26/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JE-15610</Customer_ID>
+    <Customer_Name>Jim Epp</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004475</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1940</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>219.84</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>107.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1785</Row_ID>
+    <Order_ID>CA-2017-166317</Order_ID>
+    <Order_Date>22/09/2017</Order_Date>
+    <Ship_Date>26/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JE-15610</Customer_ID>
+    <Customer_Name>Jim Epp</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004510</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech Desktop MK120 Mouse and keyboard Combo</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>98.16</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1786</Row_ID>
+    <Order_ID>CA-2017-166317</Order_ID>
+    <Order_Date>22/09/2017</Order_Date>
+    <Ship_Date>26/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JE-15610</Customer_ID>
+    <Customer_Name>Jim Epp</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002976</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>ACCOHIDE Binder by Acco</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.04</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.53</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1787</Row_ID>
+    <Order_ID>CA-2017-166317</Order_ID>
+    <Order_Date>22/09/2017</Order_Date>
+    <Ship_Date>26/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JE-15610</Customer_ID>
+    <Customer_Name>Jim Epp</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001615</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>AT&amp;T CL82213</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>86.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>25.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1788</Row_ID>
+    <Order_ID>CA-2015-154326</Order_ID>
+    <Order_Date>15/02/2015</Order_Date>
+    <Ship_Date>19/02/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RP-19855</Customer_ID>
+    <Customer_Name>Roy Phan</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Kenosha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001819</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Innergie mMini Combo Duo USB Travel Charging Kit</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>134.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>64.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1789</Row_ID>
+    <Order_ID>CA-2015-154326</Order_ID>
+    <Order_Date>15/02/2015</Order_Date>
+    <Ship_Date>19/02/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RP-19855</Customer_ID>
+    <Customer_Name>Roy Phan</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Kenosha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000560</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Samsung Galaxy S III - 16GB - pebble blue (T-Mobile)</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>699.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>195.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1790</Row_ID>
+    <Order_ID>CA-2015-154326</Order_ID>
+    <Order_Date>15/02/2015</Order_Date>
+    <Ship_Date>19/02/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RP-19855</Customer_ID>
+    <Customer_Name>Roy Phan</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Kenosha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004568</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell LTO Ultrium - 800 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>139.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>26.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1792</Row_ID>
+    <Order_ID>CA-2014-120474</Order_ID>
+    <Order_Date>12/01/2014</Order_Date>
+    <Ship_Date>12/03/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RP-19390</Customer_ID>
+    <Customer_Name>Resi Pölking</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001854</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Office Star - Professional Matrix Back Chair with 2-to-1 Synchro Tilt and Mesh Fabric Seat</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2807.84</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>673.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1793</Row_ID>
+    <Order_ID>CA-2014-120474</Order_ID>
+    <Order_Date>12/01/2014</Order_Date>
+    <Ship_Date>12/03/2014</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RP-19390</Customer_ID>
+    <Customer_Name>Resi Pölking</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000475</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Hunt BOSTON Vista Battery-Operated Pencil Sharpener. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>46.64</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2345</Row_ID>
+    <Order_ID>CA-2016-119025</Order_ID>
+    <Order_Date>22/02/2016</Order_Date>
+    <Ship_Date>28/02/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PV-18985</Customer_ID>
+    <Customer_Name>Paul Van Hugh</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001205</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 5 Outlet SurgeMaster Power Centers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>490.32</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>137.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2415</Row_ID>
+    <Order_ID>CA-2016-156300</Order_ID>
+    <Order_Date>29/12/2016</Order_Date>
+    <Ship_Date>01/02/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21595</Customer_ID>
+    <Customer_Name>Troy Blackwell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001714</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Leather &amp; Oak Executive Chair. Burgundy</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>754.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>60.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2772</Row_ID>
+    <Order_ID>CA-2016-163986</Order_ID>
+    <Order_Date>09/03/2016</Order_Date>
+    <Ship_Date>09/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JJ-15445</Customer_ID>
+    <Customer_Name>Jennifer Jackson</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Waukesha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53186</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000918</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Crate-A-Files</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>54.5</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2811</Row_ID>
+    <Order_ID>CA-2015-135685</Order_ID>
+    <Order_Date>16/11/2015</Order_Date>
+    <Ship_Date>18/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MP-18175</Customer_ID>
+    <Customer_Name>Mike Pelletier</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000157</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 191</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>179.82</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>84.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2812</Row_ID>
+    <Order_ID>CA-2015-135685</Order_ID>
+    <Order_Date>16/11/2015</Order_Date>
+    <Ship_Date>18/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MP-18175</Customer_ID>
+    <Customer_Name>Mike Pelletier</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001185</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Advantus Employee of the Month Certificate Frame. 11 x 13-1/2</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>185.58</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>76.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2813</Row_ID>
+    <Order_ID>CA-2015-135685</Order_ID>
+    <Order_Date>16/11/2015</Order_Date>
+    <Ship_Date>18/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MP-18175</Customer_ID>
+    <Customer_Name>Mike Pelletier</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-TA-10001520</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Lesro Sheffield Collection Coffee Table. End Table. Center Table. Corner Table</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>214.11</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>36.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2814</Row_ID>
+    <Order_ID>CA-2015-135685</Order_ID>
+    <Order_Date>16/11/2015</Order_Date>
+    <Ship_Date>18/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MP-18175</Customer_ID>
+    <Customer_Name>Mike Pelletier</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004145</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech diNovo Edge Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>999.96</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>229.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2815</Row_ID>
+    <Order_ID>CA-2015-135685</Order_ID>
+    <Order_Date>16/11/2015</Order_Date>
+    <Ship_Date>18/11/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>MP-18175</Customer_ID>
+    <Customer_Name>Mike Pelletier</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-TA-10000688</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Chromcraft Bull-Nose Wood Round Conference Table Top. Wood Base</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>653.55</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>111.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2941</Row_ID>
+    <Order_ID>CA-2017-155880</Order_ID>
+    <Order_Date>25/03/2017</Order_Date>
+    <Ship_Date>31/03/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JD-16150</Customer_ID>
+    <Customer_Name>Justin Deggeller</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000422</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Highback Leather Tilter in Burgundy</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>90.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2942</Row_ID>
+    <Order_ID>CA-2017-155880</Order_ID>
+    <Order_Date>25/03/2017</Order_Date>
+    <Ship_Date>31/03/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JD-16150</Customer_ID>
+    <Customer_Name>Justin Deggeller</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004675</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Lifetime Advantage Folding Chairs. 4/Carton</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1526.56</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>427.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2943</Row_ID>
+    <Order_ID>CA-2017-155880</Order_ID>
+    <Order_Date>25/03/2017</Order_Date>
+    <Ship_Date>31/03/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JD-16150</Customer_ID>
+    <Customer_Name>Justin Deggeller</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10002880</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global High-Back Leather Tilter. Burgundy</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>368.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>40.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3006</Row_ID>
+    <Order_ID>CA-2014-148761</Order_ID>
+    <Order_Date>17/05/2014</Order_Date>
+    <Ship_Date>21/05/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>PA-19060</Customer_ID>
+    <Customer_Name>Pete Armstrong</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Eau Claire</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54703</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000666</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Surelock Post Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>91.68</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>45.84</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3416</Row_ID>
+    <Order_ID>CA-2016-116540</Order_ID>
+    <Order_Date>09/02/2016</Order_Date>
+    <Ship_Date>09/02/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>SS-20590</Customer_ID>
+    <Customer_Name>Sonia Sunley</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-FA-10002676</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Colored Push Pins</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1.81</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3417</Row_ID>
+    <Order_ID>CA-2016-116540</Order_ID>
+    <Order_Date>09/02/2016</Order_Date>
+    <Ship_Date>09/02/2016</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>SS-20590</Customer_ID>
+    <Customer_Name>Sonia Sunley</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004970</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>ACCOHIDE 3-Ring Binder. Blue. 1"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.26</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3763</Row_ID>
+    <Order_ID>CA-2016-156251</Order_ID>
+    <Order_Date>13/08/2016</Order_Date>
+    <Ship_Date>18/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TS-21160</Customer_ID>
+    <Customer_Name>Theresa Swint</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>West Allis</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53214</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-BO-10001337</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>O'Sullivan Living Dimensions 2-Shelf Bookcases</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>241.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>24.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3764</Row_ID>
+    <Order_ID>CA-2016-156251</Order_ID>
+    <Order_Date>13/08/2016</Order_Date>
+    <Ship_Date>18/08/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TS-21160</Customer_ID>
+    <Customer_Name>Theresa Swint</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>West Allis</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53214</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003529</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Round Ring Poly Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>8.52</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3813</Row_ID>
+    <Order_ID>CA-2017-147753</Order_ID>
+    <Order_Date>03/05/2017</Order_Date>
+    <Ship_Date>03/05/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>PK-19075</Customer_ID>
+    <Customer_Name>Pete Kriz</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003537</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 515</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.06</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3995</Row_ID>
+    <Order_ID>CA-2015-105627</Order_ID>
+    <Order_Date>03/08/2015</Order_Date>
+    <Ship_Date>03/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12895</Customer_ID>
+    <Customer_Name>Dana Kaydos</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Kenosha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-BO-10002916</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Rush Hierlooms Collection 1" Thick Stackable Bookcases</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>512.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>97.46</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3996</Row_ID>
+    <Order_ID>CA-2015-105627</Order_ID>
+    <Order_Date>03/08/2015</Order_Date>
+    <Ship_Date>03/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12895</Customer_ID>
+    <Customer_Name>Dana Kaydos</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Kenosha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10002084</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon Mobius Operator's Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>860.93</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>189.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3997</Row_ID>
+    <Order_ID>CA-2015-105627</Order_ID>
+    <Order_Date>03/08/2015</Order_Date>
+    <Ship_Date>03/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12895</Customer_ID>
+    <Customer_Name>Dana Kaydos</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Kenosha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003012</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Nortel Meridian M3904 Professional Digital phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>769.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>223.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3998</Row_ID>
+    <Order_ID>CA-2015-105627</Order_ID>
+    <Order_Date>03/08/2015</Order_Date>
+    <Ship_Date>03/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12895</Customer_ID>
+    <Customer_Name>Dana Kaydos</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Kenosha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002704</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston 1900 Electric Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.98</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3999</Row_ID>
+    <Order_ID>CA-2015-105627</Order_ID>
+    <Order_Date>03/08/2015</Order_Date>
+    <Ship_Date>03/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12895</Customer_ID>
+    <Customer_Name>Dana Kaydos</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Kenosha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000308</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Deflect-o Glass Clear Studded Chair Mats</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>373.08</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>82.08</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4013</Row_ID>
+    <Order_ID>CA-2015-153612</Order_ID>
+    <Order_Date>22/12/2015</Order_Date>
+    <Ship_Date>27/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BT-11305</Customer_ID>
+    <Customer_Name>Beth Thompson</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Superior</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54880</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000203</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 336</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.96</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4555</Row_ID>
+    <Order_ID>CA-2016-101448</Order_ID>
+    <Order_Date>27/02/2016</Order_Date>
+    <Ship_Date>27/02/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>EB-13930</Customer_ID>
+    <Customer_Name>Eric Barreto</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>La Crosse</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54601</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004738</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Flexible Leather- Look Classic Collection Ring Binder</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>56.82</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>28.41</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4598</Row_ID>
+    <Order_ID>US-2017-169502</Order_ID>
+    <Order_Date>28/08/2017</Order_Date>
+    <Ship_Date>28/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MG-17650</Customer_ID>
+    <Customer_Name>Matthew Grinstein</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-SU-10004115</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acme Stainless Steel Office Snips</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.81</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4599</Row_ID>
+    <Order_ID>US-2017-169502</Order_ID>
+    <Order_Date>28/08/2017</Order_Date>
+    <Ship_Date>28/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MG-17650</Customer_ID>
+    <Customer_Name>Matthew Grinstein</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001947</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Acco 6 Outlet Guardian Premium Plus Surge Suppressor</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>91.6</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>26.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4810</Row_ID>
+    <Order_ID>CA-2015-151589</Order_ID>
+    <Order_Date>27/12/2015</Order_Date>
+    <Ship_Date>30/12/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RE-19450</Customer_ID>
+    <Customer_Name>Richard Eichhorn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Eau Claire</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54703</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003228</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1917</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>195.64</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>91.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4811</Row_ID>
+    <Order_ID>CA-2015-151589</Order_ID>
+    <Order_Date>27/12/2015</Order_Date>
+    <Ship_Date>30/12/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>RE-19450</Customer_ID>
+    <Customer_Name>Richard Eichhorn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Eau Claire</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54703</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004345</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Cisco SPA 502G IP Phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>239.9</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>71.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4831</Row_ID>
+    <Order_ID>CA-2014-120278</Order_ID>
+    <Order_Date>11/07/2014</Order_Date>
+    <Ship_Date>11/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MS-17365</Customer_ID>
+    <Customer_Name>Maribeth Schnelling</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wausau</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001293</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 8 Outlet Surge Protector</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>245.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>68.85</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4832</Row_ID>
+    <Order_ID>CA-2014-120278</Order_ID>
+    <Order_Date>11/07/2014</Order_Date>
+    <Ship_Date>11/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MS-17365</Customer_ID>
+    <Customer_Name>Maribeth Schnelling</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wausau</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004258</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Portable Personal File Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>36.63</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4833</Row_ID>
+    <Order_ID>CA-2014-120278</Order_ID>
+    <Order_Date>11/07/2014</Order_Date>
+    <Ship_Date>11/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MS-17365</Customer_ID>
+    <Customer_Name>Maribeth Schnelling</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wausau</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002214</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>X-Rack File for Hanging Folders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.58</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4834</Row_ID>
+    <Order_ID>CA-2014-120278</Order_ID>
+    <Order_Date>11/07/2014</Order_Date>
+    <Ship_Date>11/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MS-17365</Customer_ID>
+    <Customer_Name>Maribeth Schnelling</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Wausau</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54401</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004970</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>ACCOHIDE 3-Ring Binder. Blue. 1"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.39</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5035</Row_ID>
+    <Order_ID>CA-2015-103954</Order_ID>
+    <Order_Date>08/09/2015</Order_Date>
+    <Ship_Date>08/09/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HR-14770</Customer_ID>
+    <Customer_Name>Hallie Redmond</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-BO-10004690</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>O'Sullivan Cherrywood Estates Traditional Barrister Bookcase</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>687.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>48.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5079</Row_ID>
+    <Order_ID>CA-2017-143217</Order_ID>
+    <Order_Date>11/11/2017</Order_Date>
+    <Ship_Date>17/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CG-12040</Customer_ID>
+    <Customer_Name>Catherine Glotzbach</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002949</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Prestige Round Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.24</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.57</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5280</Row_ID>
+    <Order_ID>US-2017-104094</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>09/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AG-10675</Customer_ID>
+    <Customer_Name>Anna Gayman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002134</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Rosewill 107 Normal Keys USB Wired Standard Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.48</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5620</Row_ID>
+    <Order_ID>US-2016-124163</Order_ID>
+    <Order_Date>25/09/2016</Order_Date>
+    <Ship_Date>30/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20695</Customer_ID>
+    <Customer_Name>Steve Chapman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>La Crosse</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54601</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001908</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech Wireless Headset h800</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>499.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>174.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5621</Row_ID>
+    <Order_ID>US-2016-124163</Order_ID>
+    <Order_Date>25/09/2016</Order_Date>
+    <Ship_Date>30/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20695</Customer_ID>
+    <Customer_Name>Steve Chapman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>La Crosse</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54601</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000817</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Manco Dry-Lighter Erasable Highlighter</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>3.04</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.03</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5622</Row_ID>
+    <Order_ID>US-2016-124163</Order_ID>
+    <Order_Date>25/09/2016</Order_Date>
+    <Ship_Date>30/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20695</Customer_ID>
+    <Customer_Name>Steve Chapman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>La Crosse</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54601</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004218</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Fabric Manager's Chair. Dark Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>201.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>50.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5623</Row_ID>
+    <Order_ID>US-2016-124163</Order_ID>
+    <Order_Date>25/09/2016</Order_Date>
+    <Ship_Date>30/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SC-20695</Customer_ID>
+    <Customer_Name>Steve Chapman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>La Crosse</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54601</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000755</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Expressions Mahogany Wood Desk Collection</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>68.64</Sales>
+    <Quantity>11</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5728</Row_ID>
+    <Order_ID>CA-2017-117324</Order_ID>
+    <Order_Date>12/08/2017</Order_Date>
+    <Ship_Date>13/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JP-15520</Customer_ID>
+    <Customer_Name>Jeremy Pistek</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003023</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech G105 Gaming Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>178.11</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>32.06</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5729</Row_ID>
+    <Order_ID>CA-2017-117324</Order_ID>
+    <Order_Date>12/08/2017</Order_Date>
+    <Ship_Date>13/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JP-15520</Customer_ID>
+    <Customer_Name>Jeremy Pistek</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10003590</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Hoover WindTunnel Plus Canister Vacuum</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1089.75</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>305.13</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5730</Row_ID>
+    <Order_ID>CA-2017-117324</Order_ID>
+    <Order_Date>12/08/2017</Order_Date>
+    <Ship_Date>13/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JP-15520</Customer_ID>
+    <Customer_Name>Jeremy Pistek</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003510</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 4027 File Folder Labels for Dot Matrix Printers. 5000 Labels per Box. White</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>61.06</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>28.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5731</Row_ID>
+    <Order_ID>CA-2017-117324</Order_ID>
+    <Order_Date>12/08/2017</Order_Date>
+    <Ship_Date>13/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JP-15520</Customer_ID>
+    <Customer_Name>Jeremy Pistek</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-BO-10003159</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Sauder Camden County Collection Libraries. Planked Cherry Finish</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>459.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>41.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5732</Row_ID>
+    <Order_ID>CA-2017-117324</Order_ID>
+    <Order_Date>12/08/2017</Order_Date>
+    <Ship_Date>13/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JP-15520</Customer_ID>
+    <Customer_Name>Jeremy Pistek</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Madison</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53711</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002713</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Adams Phone Message Book. 200 Message Capacity. 8 1/16” x 11”</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.52</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>12.66</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6051</Row_ID>
+    <Order_ID>CA-2015-153878</Order_ID>
+    <Order_Date>25/04/2015</Order_Date>
+    <Ship_Date>30/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TS-21655</Customer_ID>
+    <Customer_Name>Trudy Schmidt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000658</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 324</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>57.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6052</Row_ID>
+    <Order_ID>CA-2015-153878</Order_ID>
+    <Order_Date>25/04/2015</Order_Date>
+    <Ship_Date>30/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TS-21655</Customer_ID>
+    <Customer_Name>Trudy Schmidt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001205</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 5 Outlet SurgeMaster Power Centers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>272.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>76.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6683</Row_ID>
+    <Order_ID>CA-2017-154466</Order_ID>
+    <Order_Date>01/01/2017</Order_Date>
+    <Ship_Date>01/02/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>DP-13390</Customer_ID>
+    <Customer_Name>Dennis Pardue</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Franklin</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53132</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002012</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Easy Flow II Sheet Lifters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>3.6</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6691</Row_ID>
+    <Order_ID>US-2017-165869</Order_ID>
+    <Order_Date>31/07/2017</Order_Date>
+    <Ship_Date>31/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LS-17200</Customer_ID>
+    <Customer_Name>Luke Schmidt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003460</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco 3-Hole Punch</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.52</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.41</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6692</Row_ID>
+    <Order_ID>US-2017-165869</Order_ID>
+    <Order_Date>31/07/2017</Order_Date>
+    <Ship_Date>31/07/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>LS-17200</Customer_ID>
+    <Customer_Name>Luke Schmidt</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002472</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>3M Office Air Cleaner</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>155.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>54.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6695</Row_ID>
+    <Order_ID>US-2016-163538</Order_ID>
+    <Order_Date>26/08/2016</Order_Date>
+    <Ship_Date>30/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SS-20515</Customer_ID>
+    <Customer_Name>Shirley Schmidt</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Franklin</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53132</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002006</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Micro Travel Drive 16 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>47.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6851</Row_ID>
+    <Order_ID>US-2016-100461</Order_ID>
+    <Order_Date>01/08/2016</Order_Date>
+    <Ship_Date>01/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JO-15145</Customer_ID>
+    <Customer_Name>Jack O'Briant</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Franklin</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53132</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-BO-10002545</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Atlantic Metals Mobile 3-Shelf Bookcases. Custom Colors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1565.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>407.13</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6852</Row_ID>
+    <Order_ID>US-2016-100461</Order_ID>
+    <Order_Date>01/08/2016</Order_Date>
+    <Ship_Date>01/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JO-15145</Customer_ID>
+    <Customer_Name>Jack O'Briant</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Franklin</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53132</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001460</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Plastic Binding Combs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>106.05</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>49.84</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7254</Row_ID>
+    <Order_ID>CA-2016-152730</Order_ID>
+    <Order_Date>30/05/2016</Order_Date>
+    <Ship_Date>30/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Superior</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54880</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002684</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Acco 7-Outlet Masterpiece Power Center. Wihtout Fax/Phone Line Protection</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>364.74</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>109.42</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7255</Row_ID>
+    <Order_ID>CA-2016-152730</Order_ID>
+    <Order_Date>30/05/2016</Order_Date>
+    <Ship_Date>30/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Superior</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54880</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001037</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Charcoal/Nickel-Tone Document Frame. 5 x 7</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>47.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7256</Row_ID>
+    <Order_ID>CA-2016-152730</Order_ID>
+    <Order_Date>30/05/2016</Order_Date>
+    <Ship_Date>30/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Superior</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54880</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000876</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Eldon Simplefile Box Office</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>49.76</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.93</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7257</Row_ID>
+    <Order_ID>CA-2016-152730</Order_ID>
+    <Order_Date>30/05/2016</Order_Date>
+    <Ship_Date>30/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Superior</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54880</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003732</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 333</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>1.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7258</Row_ID>
+    <Order_ID>CA-2016-152730</Order_ID>
+    <Order_Date>30/05/2016</Order_Date>
+    <Ship_Date>30/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Superior</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54880</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000994</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1915</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>629.1</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>301.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7259</Row_ID>
+    <Order_ID>CA-2016-152730</Order_ID>
+    <Order_Date>30/05/2016</Order_Date>
+    <Ship_Date>30/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Superior</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54880</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000940</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 343</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.7</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7260</Row_ID>
+    <Order_ID>CA-2016-152730</Order_ID>
+    <Order_Date>30/05/2016</Order_Date>
+    <Ship_Date>30/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Superior</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54880</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004888</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 217</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>45.36</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>21.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7261</Row_ID>
+    <Order_ID>CA-2016-152730</Order_ID>
+    <Order_Date>30/05/2016</Order_Date>
+    <Ship_Date>30/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-14140</Customer_ID>
+    <Customer_Name>Eugene Moren</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Superior</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54880</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000441</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>VTech DS6151</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>125.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>35.28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7350</Row_ID>
+    <Order_ID>CA-2017-142125</Order_ID>
+    <Order_Date>21/10/2017</Order_Date>
+    <Ship_Date>27/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JB-15400</Customer_ID>
+    <Customer_Name>Jennifer Braxton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000301</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Instant Report Kit</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>38.82</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.41</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7351</Row_ID>
+    <Order_ID>CA-2017-142125</Order_ID>
+    <Order_Date>21/10/2017</Order_Date>
+    <Ship_Date>27/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JB-15400</Customer_ID>
+    <Customer_Name>Jennifer Braxton</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003460</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco 3-Hole Punch</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7988</Row_ID>
+    <Order_ID>US-2016-117793</Order_ID>
+    <Order_Date>23/08/2016</Order_Date>
+    <Ship_Date>29/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MA-17560</Customer_ID>
+    <Customer_Name>Matt Abelman</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Sheboygan</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53081</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10002945</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Permanent Self-Adhesive File Folder Labels for Typewriters. 1 1/8 x 3 1/2. White</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.2</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7989</Row_ID>
+    <Order_ID>US-2016-117793</Order_ID>
+    <Order_Date>23/08/2016</Order_Date>
+    <Ship_Date>29/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MA-17560</Customer_ID>
+    <Customer_Name>Matt Abelman</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Sheboygan</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53081</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003537</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 515</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>37.59</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7990</Row_ID>
+    <Order_ID>US-2016-117793</Order_ID>
+    <Order_Date>23/08/2016</Order_Date>
+    <Ship_Date>29/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MA-17560</Customer_ID>
+    <Customer_Name>Matt Abelman</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Sheboygan</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53081</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002406</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Pizazz Global Quick File</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.97</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7991</Row_ID>
+    <Order_ID>US-2016-117793</Order_ID>
+    <Order_Date>23/08/2016</Order_Date>
+    <Ship_Date>29/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MA-17560</Customer_ID>
+    <Customer_Name>Matt Abelman</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Sheboygan</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53081</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003433</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell 4.7GB DVD+R 5/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8523</Row_ID>
+    <Order_ID>US-2016-160206</Order_ID>
+    <Order_Date>04/01/2016</Order_Date>
+    <Ship_Date>04/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MY-18295</Customer_ID>
+    <Customer_Name>Muhammed Yedwab</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000148</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Cyber Acoustics AC-202b Speech Recognition Stereo Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>0.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8563</Row_ID>
+    <Order_ID>CA-2016-123540</Order_ID>
+    <Order_Date>04/02/2016</Order_Date>
+    <Ship_Date>04/06/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DJ-13420</Customer_ID>
+    <Customer_Name>Denny Joy</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000847</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Executive Mid-Back Manager's Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1454.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>378.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8639</Row_ID>
+    <Order_ID>CA-2017-118346</Order_ID>
+    <Order_Date>23/07/2017</Order_Date>
+    <Ship_Date>24/07/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>PO-19180</Customer_ID>
+    <Customer_Name>Philisse Overcash</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Kenosha</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53142</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000736</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech G600 MMO Gaming Mouse</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>399.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>143.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8932</Row_ID>
+    <Order_ID>CA-2017-143252</Order_ID>
+    <Order_Date>18/12/2017</Order_Date>
+    <Ship_Date>24/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001057</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tensor Track Tree Floor Lamp</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>99.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>22.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8933</Row_ID>
+    <Order_ID>CA-2017-143252</Order_ID>
+    <Order_Date>18/12/2017</Order_Date>
+    <Ship_Date>24/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>HE-14800</Customer_ID>
+    <Customer_Name>Harold Engle</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002331</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Maxell 74 Minute CDR. 10/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.34</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.86</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8934</Row_ID>
+    <Order_ID>CA-2016-102134</Order_ID>
+    <Order_Date>14/03/2016</Order_Date>
+    <Ship_Date>19/03/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SP-20545</Customer_ID>
+    <Customer_Name>Sibella Parks</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Green Bay</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003724</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Westinghouse Clip-On Gooseneck Lamps</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.74</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.35</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9006</Row_ID>
+    <Order_ID>CA-2017-107825</Order_ID>
+    <Order_Date>18/11/2017</Order_Date>
+    <Ship_Date>18/11/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>NB-18655</Customer_ID>
+    <Customer_Name>Nona Balk</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001321</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Decoflex Hanging Personal Folder File. Blue</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>92.52</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>24.98</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9007</Row_ID>
+    <Order_ID>CA-2017-107825</Order_ID>
+    <Order_Date>18/11/2017</Order_Date>
+    <Ship_Date>18/11/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>NB-18655</Customer_ID>
+    <Customer_Name>Nona Balk</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000777</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Companion Letter/Legal File. Black</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>37.76</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>10.57</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9008</Row_ID>
+    <Order_ID>CA-2017-107825</Order_ID>
+    <Order_Date>18/11/2017</Order_Date>
+    <Ship_Date>18/11/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>NB-18655</Customer_ID>
+    <Customer_Name>Nona Balk</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003720</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 487</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>7.38</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>3.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9009</Row_ID>
+    <Order_ID>CA-2017-107825</Order_ID>
+    <Order_Date>18/11/2017</Order_Date>
+    <Ship_Date>18/11/2017</Ship_Date>
+    <Ship_Mode>Same Day</Ship_Mode>
+    <Customer_ID>NB-18655</Customer_ID>
+    <Customer_Name>Nona Balk</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000206</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>GE General Purpose. Extra Long Life. Showcase &amp; Floodlight Incandescent Bulbs</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>5.82</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>2.74</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9162</Row_ID>
+    <Order_ID>CA-2016-160108</Order_ID>
+    <Order_Date>12/08/2016</Order_Date>
+    <Ship_Date>12/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AG-10900</Customer_ID>
+    <Customer_Name>Arthur Gainer</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Eau Claire</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54703</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-BO-10003450</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Bush Westfield Collection Bookcases. Dark Cherry Finish</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>405.86</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>32.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9163</Row_ID>
+    <Order_ID>CA-2016-160108</Order_ID>
+    <Order_Date>12/08/2016</Order_Date>
+    <Ship_Date>12/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AG-10900</Customer_ID>
+    <Customer_Name>Arthur Gainer</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Eau Claire</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54703</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10002335</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Hon GuestStacker Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>680.01</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>176.8</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9285</Row_ID>
+    <Order_ID>CA-2014-161032</Order_ID>
+    <Order_Date>18/11/2014</Order_Date>
+    <Ship_Date>23/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MK-17905</Customer_ID>
+    <Customer_Name>Michael Kennedy</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Franklin</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53132</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10001482</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Office Star - Mesh Screen back chair with Vinyl seat</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>392.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>43.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9378</Row_ID>
+    <Order_ID>CA-2017-155362</Order_ID>
+    <Order_Date>17/12/2017</Order_Date>
+    <Ship_Date>21/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DP-13105</Customer_ID>
+    <Customer_Name>Dave Poirier</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Eau Claire</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54703</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001031</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Adjustable Personal File Tote</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>32.56</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9501</Row_ID>
+    <Order_ID>CA-2016-149237</Order_ID>
+    <Order_Date>26/05/2016</Order_Date>
+    <Ship_Date>30/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CM-12235</Customer_ID>
+    <Customer_Name>Chris McAfee</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002088</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Nu-Dell Float Frame 11 x 14 1/2</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>26.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.31</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9514</Row_ID>
+    <Order_ID>CA-2016-125220</Order_ID>
+    <Order_Date>14/10/2016</Order_Date>
+    <Ship_Date>19/10/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>BE-11410</Customer_ID>
+    <Customer_Name>Bobby Elias</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Appleton</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54915</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003033</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Plantronics CS510 - Over-the-Head monaural Wireless Headset System</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1649.75</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>544.42</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9721</Row_ID>
+    <Order_ID>CA-2016-119641</Order_ID>
+    <Order_Date>22/09/2016</Order_Date>
+    <Ship_Date>26/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CS-12250</Customer_ID>
+    <Customer_Name>Chris Selesnick</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Green Bay</City>
+    <State>Wisconsin</State>
+    <Postal_Code>54302</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002445</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>DAX Two-Tone Rosewood/Black Document Frame. Desktop. 5 x 7</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>18.96</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.58</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9891</Row_ID>
+    <Order_ID>US-2016-115441</Order_ID>
+    <Order_Date>25/07/2016</Order_Date>
+    <Ship_Date>28/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SH-19975</Customer_ID>
+    <Customer_Name>Sally Hughsby</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004996</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Speediset Carbonless Redi-Letter 7" x 8 1/2"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>20.62</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9892</Row_ID>
+    <Order_ID>US-2016-115441</Order_ID>
+    <Order_Date>25/07/2016</Order_Date>
+    <Ship_Date>28/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SH-19975</Customer_ID>
+    <Customer_Name>Sally Hughsby</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003116</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Froggy Flash Drive 8 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>124.25</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>48.46</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9893</Row_ID>
+    <Order_ID>US-2016-115441</Order_ID>
+    <Order_Date>25/07/2016</Order_Date>
+    <Ship_Date>28/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SH-19975</Customer_ID>
+    <Customer_Name>Sally Hughsby</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002262</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>LG Electronics Tone+ HBS-730 Bluetooth Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>297.55</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>83.31</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9894</Row_ID>
+    <Order_ID>US-2016-115441</Order_ID>
+    <Order_Date>25/07/2016</Order_Date>
+    <Ship_Date>28/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SH-19975</Customer_ID>
+    <Customer_Name>Sally Hughsby</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004626</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Office Star Flex Back Scooter Chair with Aluminum Finish Frame</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>403.56</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>96.85</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9895</Row_ID>
+    <Order_ID>US-2016-115441</Order_ID>
+    <Order_Date>25/07/2016</Order_Date>
+    <Ship_Date>28/07/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>SH-19975</Customer_ID>
+    <Customer_Name>Sally Hughsby</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Milwaukee</City>
+    <State>Wisconsin</State>
+    <Postal_Code>53209</Postal_Code>
+    <Region>Central</Region>
+    <Retail_Sales_People>Kelly Williams</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001756</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Eldon Expressions Desk Accessory. Wood Photo Frame. Mahogany</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>95.2</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>27.61</Profit>
+    </Record>
+  </SalesData>

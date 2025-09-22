@@ -1,0 +1,677 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>872</Row_ID>
+    <Order_ID>CA-2015-131128</Order_ID>
+    <Order_Date>19/10/2015</Order_Date>
+    <Ship_Date>20/10/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TB-21520</Customer_ID>
+    <Customer_Name>Tracy Blumstein</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003591</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Southworth 100% Cotton The Best Paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>34.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>876</Row_ID>
+    <Order_ID>CA-2016-116736</Order_ID>
+    <Order_Date>17/01/2016</Order_Date>
+    <Ship_Date>21/01/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CC-12430</Customer_ID>
+    <Customer_Name>Chuck Clark</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004017</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tenex Contemporary Contur Chairmats for Low and Medium Pile Carpet. Computer. 39" x 49"</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>322.59</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>64.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>877</Row_ID>
+    <Order_ID>CA-2016-116736</Order_ID>
+    <Order_Date>17/01/2016</Order_Date>
+    <Ship_Date>21/01/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CC-12430</Customer_ID>
+    <Customer_Name>Chuck Clark</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003628</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech 910-002974 M325 Wireless Mouse for Web Scrolling</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>29.99</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>878</Row_ID>
+    <Order_ID>CA-2016-116736</Order_ID>
+    <Order_Date>17/01/2016</Order_Date>
+    <Ship_Date>21/01/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CC-12430</Customer_ID>
+    <Customer_Name>Chuck Clark</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002049</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech G19 Programmable Gaming Keyboard</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>371.97</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>66.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1176</Row_ID>
+    <Order_ID>CA-2016-161207</Order_ID>
+    <Order_Date>29/08/2016</Order_Date>
+    <Ship_Date>29/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AB-10060</Customer_ID>
+    <Customer_Name>Adam Bellavance</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-SU-10000381</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acme Forged Steel Scissors with Black Enamel Handles</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.93</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2130</Row_ID>
+    <Order_ID>US-2014-114188</Order_ID>
+    <Order_Date>20/05/2014</Order_Date>
+    <Ship_Date>22/05/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RF-19345</Customer_ID>
+    <Customer_Name>Randy Ferguson</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AP-10000124</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Acco 6 Outlet Guardian Basic Surge Suppressor</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.28</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2131</Row_ID>
+    <Order_ID>US-2014-114188</Order_ID>
+    <Order_Date>20/05/2014</Order_Date>
+    <Ship_Date>22/05/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RF-19345</Customer_ID>
+    <Customer_Name>Randy Ferguson</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004511</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Sanford Colorific Scented Colored Pencils. 12/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>38.52</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2132</Row_ID>
+    <Order_ID>US-2014-114188</Order_ID>
+    <Order_Date>20/05/2014</Order_Date>
+    <Ship_Date>22/05/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RF-19345</Customer_ID>
+    <Customer_Name>Randy Ferguson</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000076</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>24-Hour Round Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>139.86</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>60.14</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4163</Row_ID>
+    <Order_ID>CA-2015-163587</Order_ID>
+    <Order_Date>14/03/2015</Order_Date>
+    <Ship_Date>18/03/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EP-13915</Customer_ID>
+    <Customer_Name>Emily Phan</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-LA-10004484</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 476</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>16.52</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>7.6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4164</Row_ID>
+    <Order_ID>CA-2015-163587</Order_ID>
+    <Order_Date>14/03/2015</Order_Date>
+    <Ship_Date>18/03/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EP-13915</Customer_ID>
+    <Customer_Name>Emily Phan</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003091</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC DocuBind TL200 Manual Binding Machine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>671.94</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>315.81</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4906</Row_ID>
+    <Order_ID>US-2014-146353</Order_ID>
+    <Order_Date>14/10/2014</Order_Date>
+    <Ship_Date>16/10/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JE-15610</Customer_ID>
+    <Customer_Name>Jim Epp</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003476</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Metallic Poly Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.92</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>11</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4907</Row_ID>
+    <Order_ID>US-2014-146353</Order_ID>
+    <Order_Date>14/10/2014</Order_Date>
+    <Ship_Date>16/10/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>JE-15610</Customer_ID>
+    <Customer_Name>Jim Epp</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001469</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Bankers Box Recycled Super Stor/Drawer</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>269.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5546</Row_ID>
+    <Order_ID>CA-2017-102967</Order_ID>
+    <Order_Date>22/09/2017</Order_Date>
+    <Ship_Date>26/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MG-17890</Customer_ID>
+    <Customer_Name>Michael Granlund</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001590</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Tenex Personal Project File with Scoop Front Design. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>67.4</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5597</Row_ID>
+    <Order_ID>CA-2015-159779</Order_ID>
+    <Order_Date>25/09/2015</Order_Date>
+    <Ship_Date>29/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SB-20185</Customer_ID>
+    <Customer_Name>Sarah Brown</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002735</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Prestige Therm-A-Bind Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>68.62</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>32.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6032</Row_ID>
+    <Order_ID>CA-2016-101168</Order_ID>
+    <Order_Date>25/12/2016</Order_Date>
+    <Ship_Date>01/01/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SS-20140</Customer_ID>
+    <Customer_Name>Saphhira Shifley</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Nashua</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3060</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10003142</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Master Big Foot Doorstop. Beige</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.12</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6242</Row_ID>
+    <Order_ID>CA-2017-141572</Order_ID>
+    <Order_Date>28/05/2017</Order_Date>
+    <Ship_Date>31/05/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>LO-17170</Customer_ID>
+    <Customer_Name>Lori Olson</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001185</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Advantus Employee of the Month Certificate Frame. 11 x 13-1/2</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>247.44</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>101.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6399</Row_ID>
+    <Order_ID>CA-2017-151981</Order_ID>
+    <Order_Date>08/06/2017</Order_Date>
+    <Ship_Date>08/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GM-14455</Customer_ID>
+    <Customer_Name>Gary Mitchum</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003601</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Ativa D5772 2-Line 5.8GHz Digital Expandable Corded/Cordless Phone System with Answering &amp; Caller ID/Call Waiting. Black/Silver</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>824.95</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>247.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6400</Row_ID>
+    <Order_ID>CA-2017-151981</Order_ID>
+    <Order_Date>08/06/2017</Order_Date>
+    <Ship_Date>08/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GM-14455</Customer_ID>
+    <Customer_Name>Gary Mitchum</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-LA-10002195</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 481</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.64</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>11.83</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6401</Row_ID>
+    <Order_ID>CA-2017-151981</Order_ID>
+    <Order_Date>08/06/2017</Order_Date>
+    <Ship_Date>08/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GM-14455</Customer_ID>
+    <Customer_Name>Gary Mitchum</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000380</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Hunt PowerHouse Electric Pencil Sharpener. Blue</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>227.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>68.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6724</Row_ID>
+    <Order_ID>US-2017-166394</Order_ID>
+    <Order_Date>09/04/2017</Order_Date>
+    <Ship_Date>09/06/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>VM-21835</Customer_ID>
+    <Customer_Name>Vivian Mathis</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Nashua</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3060</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-FA-10001843</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Staples</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.82</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>6.97</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6744</Row_ID>
+    <Order_ID>CA-2015-156923</Order_ID>
+    <Order_Date>16/02/2015</Order_Date>
+    <Ship_Date>20/02/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SP-20860</Customer_ID>
+    <Customer_Name>Sung Pak</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002751</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1920</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>35.88</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>16.15</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7487</Row_ID>
+    <Order_ID>US-2015-134558</Order_ID>
+    <Order_Date>19/12/2015</Order_Date>
+    <Ship_Date>24/12/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PM-19135</Customer_ID>
+    <Customer_Name>Peter McVee</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001184</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1903</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.9</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0</Discount>
+    <Profit>14.65</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7488</Row_ID>
+    <Order_ID>US-2015-134558</Order_ID>
+    <Order_Date>19/12/2015</Order_Date>
+    <Ship_Date>24/12/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PM-19135</Customer_ID>
+    <Customer_Name>Peter McVee</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004145</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech diNovo Edge Keyboard</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>2249.91</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0</Discount>
+    <Profit>517.48</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7489</Row_ID>
+    <Order_ID>US-2015-134558</Order_ID>
+    <Order_Date>19/12/2015</Order_Date>
+    <Ship_Date>24/12/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>PM-19135</Customer_ID>
+    <Customer_Name>Peter McVee</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-TA-10003473</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Bretford Rectangular Conference Table Tops</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1053.16</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.3</Discount>
+    <Profit>-105.32</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8577</Row_ID>
+    <Order_ID>CA-2017-106747</Order_ID>
+    <Order_Date>07/03/2017</Order_Date>
+    <Ship_Date>07/04/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>TS-21505</Customer_ID>
+    <Customer_Name>Tony Sayre</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004188</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Luxo Professional Combination Clamp-On Lamps</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>102.3</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0</Discount>
+    <Profit>26.6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9557</Row_ID>
+    <Order_ID>CA-2015-156853</Order_ID>
+    <Order_Date>12/03/2015</Order_Date>
+    <Ship_Date>12/05/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>HP-14815</Customer_ID>
+    <Customer_Name>Harold Pawlan</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Concord</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3301</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003656</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1935</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>184.66</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0</Discount>
+    <Profit>84.94</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9750</Row_ID>
+    <Order_ID>CA-2016-158358</Order_ID>
+    <Order_Date>03/04/2016</Order_Date>
+    <Ship_Date>03/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>EM-13810</Customer_ID>
+    <Customer_Name>Eleni McCrary</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Dover</City>
+    <State>New Hampshire</State>
+    <Postal_Code>3820</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002567</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech G602 Wireless Gaming Mouse</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>159.98</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>57.59</Profit>
+    </Record>
+  </SalesData>

@@ -1,0 +1,3102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>96</Row_ID>
+    <Order_ID>US-2017-109484</Order_ID>
+    <Order_Date>11/06/2017</Order_Date>
+    <Ship_Date>11/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RB-19705</Customer_ID>
+    <Customer_Name>Roger Barcio</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004738</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Flexible Leather- Look Classic Collection Ring Binder</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.68</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-3.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>284</Row_ID>
+    <Order_ID>CA-2015-130883</Order_ID>
+    <Order_Date>26/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21520</Customer_ID>
+    <Customer_Name>Tracy Blumstein</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000474</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Easy-staple paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>141.76</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>47.84</Profit>
+    </Record>
+  <Record>
+    <Row_ID>285</Row_ID>
+    <Order_ID>CA-2015-130883</Order_ID>
+    <Order_Date>26/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21520</Customer_ID>
+    <Customer_Name>Tracy Blumstein</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10001956</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Microsoft Arc Touch Mouse</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>239.8</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>47.96</Profit>
+    </Record>
+  <Record>
+    <Row_ID>286</Row_ID>
+    <Order_ID>CA-2015-130883</Order_ID>
+    <Order_Date>26/09/2015</Order_Date>
+    <Ship_Date>26/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21520</Customer_ID>
+    <Customer_Name>Tracy Blumstein</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004100</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 216</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>31.1</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>10.89</Profit>
+    </Record>
+  <Record>
+    <Row_ID>589</Row_ID>
+    <Order_ID>US-2016-156986</Order_ID>
+    <Order_Date>20/03/2016</Order_Date>
+    <Ship_Date>24/03/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ZC-21910</Customer_ID>
+    <Customer_Name>Zuschuss Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003800</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>i.Sound Portable Power - 8000 mAh</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>84.78</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-20.14</Profit>
+    </Record>
+  <Record>
+    <Row_ID>590</Row_ID>
+    <Order_ID>US-2016-156986</Order_ID>
+    <Order_Date>20/03/2016</Order_Date>
+    <Ship_Date>24/03/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ZC-21910</Customer_ID>
+    <Customer_Name>Zuschuss Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002005</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 225</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>20.74</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>7.26</Profit>
+    </Record>
+  <Record>
+    <Row_ID>591</Row_ID>
+    <Order_ID>US-2016-156986</Order_ID>
+    <Order_Date>20/03/2016</Order_Date>
+    <Ship_Date>24/03/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ZC-21910</Customer_ID>
+    <Customer_Name>Zuschuss Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002498</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Clear Mylar Reinforcing Strips</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>16.82</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-12.9</Profit>
+    </Record>
+  <Record>
+    <Row_ID>592</Row_ID>
+    <Order_ID>US-2016-156986</Order_ID>
+    <Order_Date>20/03/2016</Order_Date>
+    <Ship_Date>24/03/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ZC-21910</Customer_ID>
+    <Customer_Name>Zuschuss Carroll</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004101</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1894</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>10.37</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>977</Row_ID>
+    <Order_ID>US-2017-100209</Order_ID>
+    <Order_Date>07/09/2017</Order_Date>
+    <Ship_Date>07/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TD-20995</Customer_ID>
+    <Customer_Name>Tamara Dahlen</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002012</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Easy Flow II Sheet Lifters</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1.08</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-0.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1636</Row_ID>
+    <Order_ID>CA-2014-168984</Order_ID>
+    <Order_Date>26/11/2014</Order_Date>
+    <Ship_Date>26/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NW-18400</Customer_ID>
+    <Customer_Name>Natalie Webber</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Tigard</City>
+    <State>Oregon</State>
+    <Postal_Code>97224</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001166</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 2</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>15.55</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>5.44</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1637</Row_ID>
+    <Order_ID>CA-2014-168984</Order_ID>
+    <Order_Date>26/11/2014</Order_Date>
+    <Ship_Date>26/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NW-18400</Customer_ID>
+    <Customer_Name>Natalie Webber</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Tigard</City>
+    <State>Oregon</State>
+    <Postal_Code>97224</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001097</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Office Impressions Heavy Duty Welded Shelving &amp; Multimedia Storage Drawers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>669.08</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-167.27</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1638</Row_ID>
+    <Order_ID>CA-2014-168984</Order_ID>
+    <Order_Date>26/11/2014</Order_Date>
+    <Ship_Date>26/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>NW-18400</Customer_ID>
+    <Customer_Name>Natalie Webber</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Tigard</City>
+    <State>Oregon</State>
+    <Postal_Code>97224</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000038</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Jawbone MINI JAMBOX Wireless Bluetooth Speaker</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>438.34</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-87.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1825</Row_ID>
+    <Order_ID>CA-2016-167507</Order_ID>
+    <Order_Date>22/12/2016</Order_Date>
+    <Ship_Date>28/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SA-20830</Customer_ID>
+    <Customer_Name>Sue Ann Reed</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Redmond</City>
+    <State>Oregon</State>
+    <Postal_Code>97756</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003694</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery 3 1/2" Diskette Storage Pages. 10/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>31.32</Sales>
+    <Quantity>10</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-25.06</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1826</Row_ID>
+    <Order_ID>CA-2016-167507</Order_ID>
+    <Order_Date>22/12/2016</Order_Date>
+    <Ship_Date>28/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SA-20830</Customer_ID>
+    <Customer_Name>Sue Ann Reed</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Redmond</City>
+    <State>Oregon</State>
+    <Postal_Code>97756</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10001935</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>3M Hangers With Command Adhesive</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.84</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.11</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1827</Row_ID>
+    <Order_ID>CA-2016-167507</Order_ID>
+    <Order_Date>22/12/2016</Order_Date>
+    <Ship_Date>28/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SA-20830</Customer_ID>
+    <Customer_Name>Sue Ann Reed</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Redmond</City>
+    <State>Oregon</State>
+    <Postal_Code>97756</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10002878</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Seth Thomas 14" Day/Date Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.78</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>4.84</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1894</Row_ID>
+    <Order_ID>CA-2016-100083</Order_ID>
+    <Order_Date>24/11/2016</Order_Date>
+    <Ship_Date>29/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CD-11980</Customer_ID>
+    <Customer_Name>Carol Darley</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Medford</City>
+    <State>Oregon</State>
+    <Postal_Code>97504</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000241</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>IBM Multi-Purpose Copy Paper. 8 1/2 x 11". Case</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>24.78</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>7.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1903</Row_ID>
+    <Order_ID>CA-2017-167094</Order_ID>
+    <Order_Date>21/10/2017</Order_Date>
+    <Ship_Date>22/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>DK-12835</Customer_ID>
+    <Customer_Name>Damala Kotsonis</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003953</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 218</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.18</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>1.81</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1904</Row_ID>
+    <Order_ID>CA-2017-167094</Order_ID>
+    <Order_Date>21/10/2017</Order_Date>
+    <Ship_Date>22/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>DK-12835</Customer_ID>
+    <Customer_Name>Damala Kotsonis</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000155</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Comet Stacking Armless Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>478.48</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>47.85</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1905</Row_ID>
+    <Order_ID>CA-2017-167094</Order_ID>
+    <Order_Date>21/10/2017</Order_Date>
+    <Ship_Date>22/10/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>DK-12835</Customer_ID>
+    <Customer_Name>Damala Kotsonis</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10003116</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Memorex Froggy Flash Drive 8 GB</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>28.4</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>6.75</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1979</Row_ID>
+    <Order_ID>CA-2015-109939</Order_ID>
+    <Order_Date>05/08/2015</Order_Date>
+    <Ship_Date>05/12/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>AA-10375</Customer_ID>
+    <Customer_Name>Allen Armold</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000127</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 321</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.25</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>0.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1993</Row_ID>
+    <Order_ID>CA-2017-133648</Order_ID>
+    <Order_Date>25/06/2017</Order_Date>
+    <Ship_Date>25/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17755</Customer_ID>
+    <Customer_Name>Max Ludwig</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003923</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Alphabetical Labels for Top Tab Filing</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>71.04</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>26.64</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1994</Row_ID>
+    <Order_ID>CA-2017-133648</Order_ID>
+    <Order_Date>25/06/2017</Order_Date>
+    <Ship_Date>25/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17755</Customer_ID>
+    <Customer_Name>Max Ludwig</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002257</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Eldon Spacemaker Box. Quick-Snap Lid. Clear</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.34</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>0.73</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1995</Row_ID>
+    <Order_ID>CA-2017-133648</Order_ID>
+    <Order_Date>25/06/2017</Order_Date>
+    <Ship_Date>25/06/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ML-17755</Customer_ID>
+    <Customer_Name>Max Ludwig</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-FA-10004395</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Plymouth Boxed Rubber Bands by Plymouth</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.3</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-2.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2099</Row_ID>
+    <Order_ID>CA-2017-124401</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>09/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19900</Customer_ID>
+    <Customer_Name>Ruben Dartt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10000649</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Hanging Personal Folder File</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>37.68</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>2.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2100</Row_ID>
+    <Order_ID>CA-2017-124401</Order_ID>
+    <Order_Date>09/07/2017</Order_Date>
+    <Ship_Date>09/12/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>RD-19900</Customer_ID>
+    <Customer_Name>Ruben Dartt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002926</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Logitech Wireless Marathon Mouse M705</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>279.94</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>80.48</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2234</Row_ID>
+    <Order_ID>CA-2015-123232</Order_ID>
+    <Order_Date>14/12/2015</Order_Date>
+    <Ship_Date>16/12/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DJ-13630</Customer_ID>
+    <Customer_Name>Doug Jacobs</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001051</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>HTC One</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>319.97</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2802</Row_ID>
+    <Order_ID>US-2015-110163</Order_ID>
+    <Order_Date>11/01/2015</Order_Date>
+    <Ship_Date>11/04/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>GA-14725</Customer_ID>
+    <Customer_Name>Guy Armstrong</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001683</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Lumber Crayons</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.88</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>1.77</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2832</Row_ID>
+    <Order_ID>CA-2014-148915</Order_ID>
+    <Order_Date>11/01/2014</Order_Date>
+    <Ship_Date>11/05/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ND-18370</Customer_ID>
+    <Customer_Name>Natalie DeCherney</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001128</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Carina Mini System Audio Rack. Model AR050B</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>443.92</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-94.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2833</Row_ID>
+    <Order_ID>CA-2014-148915</Order_ID>
+    <Order_Date>11/01/2014</Order_Date>
+    <Ship_Date>11/05/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ND-18370</Customer_ID>
+    <Customer_Name>Natalie DeCherney</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000673</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics Voyager Pro HD - Bluetooth Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>155.98</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>54.59</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2984</Row_ID>
+    <Order_ID>US-2014-112872</Order_ID>
+    <Order_Date>12/06/2014</Order_Date>
+    <Ship_Date>12/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RC-19960</Customer_ID>
+    <Customer_Name>Ryan Crowe</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10002205</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>File Shuttle I and Handi-File</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>53.42</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>4.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>2985</Row_ID>
+    <Order_ID>US-2014-112872</Order_ID>
+    <Order_Date>12/06/2014</Order_Date>
+    <Ship_Date>12/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>RC-19960</Customer_ID>
+    <Customer_Name>Ryan Crowe</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-TA-10003238</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Chromcraft Bull-Nose Wood 48" x 96" Rectangular Conference Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>275.49</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.5</Discount>
+    <Profit>-170.8</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3030</Row_ID>
+    <Order_ID>US-2016-164189</Order_ID>
+    <Order_Date>24/03/2016</Order_Date>
+    <Ship_Date>28/03/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DR-12880</Customer_ID>
+    <Customer_Name>Dan Reichenbach</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Gresham</City>
+    <State>Oregon</State>
+    <Postal_Code>97030</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003691</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>BlackBerry Q10</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>403.17</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>25.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3033</Row_ID>
+    <Order_ID>US-2016-114293</Order_ID>
+    <Order_Date>21/11/2016</Order_Date>
+    <Ship_Date>26/11/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JH-16180</Customer_ID>
+    <Customer_Name>Justin Hirsh</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Gresham</City>
+    <State>Oregon</State>
+    <Postal_Code>97030</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10003833</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Novimex Fabric Task Chair</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>195.14</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-12.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3665</Row_ID>
+    <Order_ID>CA-2014-129364</Order_ID>
+    <Order_Date>12/08/2014</Order_Date>
+    <Ship_Date>13/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21250</Customer_ID>
+    <Customer_Name>Tim Brockman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10001569</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 499</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.89</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>9.06</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3666</Row_ID>
+    <Order_ID>CA-2014-129364</Order_ID>
+    <Order_Date>12/08/2014</Order_Date>
+    <Ship_Date>13/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21250</Customer_ID>
+    <Customer_Name>Tim Brockman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001132</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco PRESSTEX Data Binder with Storage Hooks. Dark Blue. 9 1/2" X 11"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.46</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-4.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3667</Row_ID>
+    <Order_ID>CA-2014-129364</Order_ID>
+    <Order_Date>12/08/2014</Order_Date>
+    <Ship_Date>13/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21250</Customer_ID>
+    <Customer_Name>Tim Brockman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10003095</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Samsung HM1900 Bluetooth Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>52.68</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>19.76</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3668</Row_ID>
+    <Order_ID>CA-2014-129364</Order_ID>
+    <Order_Date>12/08/2014</Order_Date>
+    <Ship_Date>13/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21250</Customer_ID>
+    <Customer_Name>Tim Brockman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-SU-10000432</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acco Side-Punched Conventional Columnar Pads</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.88</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-2.6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3669</Row_ID>
+    <Order_ID>CA-2014-129364</Order_ID>
+    <Order_Date>12/08/2014</Order_Date>
+    <Ship_Date>13/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21250</Customer_ID>
+    <Customer_Name>Tim Brockman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004227</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>SanDisk Ultra 16 GB MicroSDHC Class 10 Memory Card</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>103.92</Sales>
+    <Quantity>10</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-18.19</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3670</Row_ID>
+    <Order_ID>CA-2014-129364</Order_ID>
+    <Order_Date>12/08/2014</Order_Date>
+    <Ship_Date>13/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21250</Customer_ID>
+    <Customer_Name>Tim Brockman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10004409</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 492</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.52</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.74</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3671</Row_ID>
+    <Order_ID>CA-2014-129364</Order_ID>
+    <Order_Date>12/08/2014</Order_Date>
+    <Ship_Date>13/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21250</Customer_ID>
+    <Customer_Name>Tim Brockman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001569</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 232</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>10.37</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>3672</Row_ID>
+    <Order_ID>CA-2014-129364</Order_ID>
+    <Order_Date>12/08/2014</Order_Date>
+    <Ship_Date>13/12/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21250</Customer_ID>
+    <Customer_Name>Tim Brockman</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001031</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Adjustable Personal File Tote</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>39.07</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>2.93</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4081</Row_ID>
+    <Order_ID>CA-2016-140417</Order_ID>
+    <Order_Date>25/09/2016</Order_Date>
+    <Ship_Date>29/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KE-16420</Customer_ID>
+    <Customer_Name>Katrina Edelman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Tigard</City>
+    <State>Oregon</State>
+    <Postal_Code>97224</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000380</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>REDIFORM Incoming/Outgoing Call Register. 11" X 8 1/2". 100 Messages</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>60.05</Sales>
+    <Quantity>9</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>22.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4082</Row_ID>
+    <Order_ID>CA-2016-140417</Order_ID>
+    <Order_Date>25/09/2016</Order_Date>
+    <Ship_Date>29/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KE-16420</Customer_ID>
+    <Customer_Name>Katrina Edelman</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Tigard</City>
+    <State>Oregon</State>
+    <Postal_Code>97224</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004828</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Poly Designer Binding Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.02</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-3.52</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4258</Row_ID>
+    <Order_ID>CA-2015-101924</Order_ID>
+    <Order_Date>09/04/2015</Order_Date>
+    <Ship_Date>09/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KB-16585</Customer_ID>
+    <Customer_Name>Ken Black</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Medford</City>
+    <State>Oregon</State>
+    <Postal_Code>97504</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000962</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Acco Flexible ACCOHIDE Square Ring Data Binder. Dark Blue. 11 1/2" X 14" 7/8"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.76</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-6.83</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4295</Row_ID>
+    <Order_ID>CA-2017-101581</Order_ID>
+    <Order_Date>22/10/2017</Order_Date>
+    <Ship_Date>27/10/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DW-13195</Customer_ID>
+    <Customer_Name>David Wiener</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Redmond</City>
+    <State>Oregon</State>
+    <Postal_Code>97756</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-TA-10002607</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>KI Conference Tables</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>177.23</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.5</Discount>
+    <Profit>-120.51</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4715</Row_ID>
+    <Order_ID>CA-2017-121643</Order_ID>
+    <Order_Date>18/05/2017</Order_Date>
+    <Ship_Date>20/05/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AB-10105</Customer_ID>
+    <Customer_Name>Adrian Barton</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002200</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Aastra 6757i CT Wireless VoIP phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>344.7</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>38.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4847</Row_ID>
+    <Order_ID>CA-2014-164469</Order_ID>
+    <Order_Date>25/06/2014</Order_Date>
+    <Ship_Date>27/06/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GK-14620</Customer_ID>
+    <Customer_Name>Grace Kelly</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10002115</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Plantronics 81402</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>263.96</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>19.8</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4848</Row_ID>
+    <Order_ID>CA-2014-164469</Order_ID>
+    <Order_Date>25/06/2014</Order_Date>
+    <Ship_Date>27/06/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GK-14620</Customer_ID>
+    <Customer_Name>Grace Kelly</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003478</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Avery Hi-Liter EverBold Pen Style Fluorescent Highlighters. 4/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>71.63</Sales>
+    <Quantity>11</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>17.91</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4849</Row_ID>
+    <Order_ID>CA-2014-164469</Order_ID>
+    <Order_Date>25/06/2014</Order_Date>
+    <Ship_Date>27/06/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>GK-14620</Customer_ID>
+    <Customer_Name>Grace Kelly</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000475</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Hunt BOSTON Vista Battery-Operated Pencil Sharpener. Black</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.33</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>0.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4900</Row_ID>
+    <Order_ID>CA-2016-130484</Order_ID>
+    <Order_Date>22/08/2016</Order_Date>
+    <Ship_Date>27/08/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SG-20470</Customer_ID>
+    <Customer_Name>Sheri Gordon</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Gresham</City>
+    <State>Oregon</State>
+    <Postal_Code>97030</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10000088</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Imprintable Covers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>26.35</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-18.45</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5365</Row_ID>
+    <Order_ID>CA-2014-123477</Order_ID>
+    <Order_Date>18/01/2014</Order_Date>
+    <Ship_Date>21/01/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DW-13195</Customer_ID>
+    <Customer_Name>David Wiener</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AP-10000692</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Fellowes Mighty 8 Compact Surge Protector</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>64.86</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>6.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5512</Row_ID>
+    <Order_ID>US-2014-137680</Order_ID>
+    <Order_Date>24/02/2014</Order_Date>
+    <Ship_Date>24/02/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JH-15430</Customer_ID>
+    <Customer_Name>Jennifer Halladay</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Medford</City>
+    <State>Oregon</State>
+    <Postal_Code>97504</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000174</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Message Book. Wirebound. Four 5 1/2" X 4" Forms/Pg.. 200 Dupl. Sets/Book</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>32.9</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>11.1</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5513</Row_ID>
+    <Order_ID>US-2014-137680</Order_ID>
+    <Order_Date>24/02/2014</Order_Date>
+    <Ship_Date>24/02/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JH-15430</Customer_ID>
+    <Customer_Name>Jennifer Halladay</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Medford</City>
+    <State>Oregon</State>
+    <Postal_Code>97504</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000069</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>TOPS 4 x 6 Fluorescent Color Memo Sheets. 500 Sheets per Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.78</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>7.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5655</Row_ID>
+    <Order_ID>CA-2016-145261</Order_ID>
+    <Order_Date>18/12/2016</Order_Date>
+    <Ship_Date>21/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10120</Customer_ID>
+    <Customer_Name>Adrian Hane</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10001670</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Vinyl Sectional Post Binders</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>45.24</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-30.16</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5656</Row_ID>
+    <Order_ID>CA-2016-145261</Order_ID>
+    <Order_Date>18/12/2016</Order_Date>
+    <Ship_Date>21/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10120</Customer_ID>
+    <Customer_Name>Adrian Hane</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10004078</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 312</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>18.69</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>2.34</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5657</Row_ID>
+    <Order_ID>CA-2016-145261</Order_ID>
+    <Order_Date>18/12/2016</Order_Date>
+    <Ship_Date>21/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10120</Customer_ID>
+    <Customer_Name>Adrian Hane</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003036</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Black Print Carbonless 8 1/2" x 8 1/4" Rapid Memo Book</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>11.65</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.79</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5658</Row_ID>
+    <Order_ID>CA-2016-145261</Order_ID>
+    <Order_Date>18/12/2016</Order_Date>
+    <Ship_Date>21/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10120</Customer_ID>
+    <Customer_Name>Adrian Hane</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000991</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Sony Micro Vault Click 8 GB USB 2.0 Flash Drive</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>112.78</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-8.46</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5659</Row_ID>
+    <Order_ID>CA-2016-145261</Order_ID>
+    <Order_Date>18/12/2016</Order_Date>
+    <Ship_Date>21/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10120</Customer_ID>
+    <Customer_Name>Adrian Hane</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-TA-10002530</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Iceberg OfficeWorks 42" Round Tables</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>377.45</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.5</Discount>
+    <Profit>-264.22</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5660</Row_ID>
+    <Order_ID>CA-2016-145261</Order_ID>
+    <Order_Date>18/12/2016</Order_Date>
+    <Ship_Date>21/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10120</Customer_ID>
+    <Customer_Name>Adrian Hane</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10000407</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery White Multi-Purpose Labels</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>15.94</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>5.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5661</Row_ID>
+    <Order_ID>CA-2016-145261</Order_ID>
+    <Order_Date>18/12/2016</Order_Date>
+    <Ship_Date>21/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AH-10120</Customer_ID>
+    <Customer_Name>Adrian Hane</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004833</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Macally Suction Cup Mount</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>28.68</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-7.17</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5721</Row_ID>
+    <Order_ID>CA-2015-138674</Order_ID>
+    <Order_Date>14/11/2015</Order_Date>
+    <Ship_Date>17/11/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>KB-16585</Customer_ID>
+    <Customer_Name>Ken Black</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-FA-10000304</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Fasteners</Sub-Category>
+    <Product_Name>Advantus Push Pins</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>8.72</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>2.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5722</Row_ID>
+    <Order_ID>CA-2015-138674</Order_ID>
+    <Order_Date>14/11/2015</Order_Date>
+    <Ship_Date>17/11/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>KB-16585</Customer_ID>
+    <Customer_Name>Ken Black</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10000358</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>91.18</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>4.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5723</Row_ID>
+    <Order_ID>CA-2015-138674</Order_ID>
+    <Order_Date>14/11/2015</Order_Date>
+    <Ship_Date>17/11/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>KB-16585</Customer_ID>
+    <Customer_Name>Ken Black</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002800</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Plantronics Audio 478 Stereo USB Headset</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>159.97</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>29.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5785</Row_ID>
+    <Order_ID>CA-2017-141117</Order_ID>
+    <Order_Date>10/02/2017</Order_Date>
+    <Ship_Date>10/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-16090</Customer_ID>
+    <Customer_Name>Juliana Krohn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-BO-10001972</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>O'Sullivan 4-Shelf Bookcase in Odessa Pine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>217.76</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-384.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5786</Row_ID>
+    <Order_ID>CA-2017-141117</Order_ID>
+    <Order_Date>10/02/2017</Order_Date>
+    <Ship_Date>10/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-16090</Customer_ID>
+    <Customer_Name>Juliana Krohn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-SU-10004664</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acme Softgrip Scissors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>39.07</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>4.4</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5787</Row_ID>
+    <Order_ID>CA-2017-141117</Order_ID>
+    <Order_Date>10/02/2017</Order_Date>
+    <Ship_Date>10/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-16090</Customer_ID>
+    <Customer_Name>Juliana Krohn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10003676</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>GBC Standard Recycled Report Covers. Clear Plastic Sheets</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.64</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-16.6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>5788</Row_ID>
+    <Order_ID>CA-2017-141117</Order_ID>
+    <Order_Date>10/02/2017</Order_Date>
+    <Ship_Date>10/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JK-16090</Customer_ID>
+    <Customer_Name>Juliana Krohn</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003727</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Berol Giant Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>95.14</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>10.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6119</Row_ID>
+    <Order_ID>CA-2017-143378</Order_ID>
+    <Order_Date>19/09/2017</Order_Date>
+    <Ship_Date>25/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JR-16210</Customer_ID>
+    <Customer_Name>Justin Ritter</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001425</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Mophie Juice Pack Helium for iPhone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>191.98</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>19.2</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6120</Row_ID>
+    <Order_ID>CA-2017-143378</Order_ID>
+    <Order_Date>19/09/2017</Order_Date>
+    <Ship_Date>25/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JR-16210</Customer_ID>
+    <Customer_Name>Justin Ritter</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001915</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Peel-Off China Markers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>23.83</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>6.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6121</Row_ID>
+    <Order_ID>CA-2017-143378</Order_ID>
+    <Order_Date>19/09/2017</Order_Date>
+    <Ship_Date>25/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JR-16210</Customer_ID>
+    <Customer_Name>Justin Ritter</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004864</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Howard Miller 14-1/2" Diameter Chrome Round Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>409.22</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>61.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6122</Row_ID>
+    <Order_ID>CA-2017-143378</Order_ID>
+    <Order_Date>19/09/2017</Order_Date>
+    <Ship_Date>25/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JR-16210</Customer_ID>
+    <Customer_Name>Justin Ritter</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-BO-10001972</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>O'Sullivan 4-Shelf Bookcase in Odessa Pine</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>72.59</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-128.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6185</Row_ID>
+    <Order_ID>CA-2016-143609</Order_ID>
+    <Order_Date>12/11/2016</Order_Date>
+    <Ship_Date>13/12/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>DB-13270</Customer_ID>
+    <Customer_Name>Deborah Brumfield</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004218</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Fabric Manager's Chair. Dark Gray</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>403.92</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>25.25</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6226</Row_ID>
+    <Order_ID>CA-2015-133445</Order_ID>
+    <Order_Date>10/05/2015</Order_Date>
+    <Ship_Date>10/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JF-15490</Customer_ID>
+    <Customer_Name>Jeremy Farry</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-BO-10003660</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Bookcases</Sub-Category>
+    <Product_Name>Bush Cubix Collection Bookcases. Fully Assembled</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>66.29</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-103.86</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6227</Row_ID>
+    <Order_ID>CA-2015-133445</Order_ID>
+    <Order_Date>10/05/2015</Order_Date>
+    <Ship_Date>10/09/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JF-15490</Customer_ID>
+    <Customer_Name>Jeremy Farry</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000422</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Highback Leather Tilter in Burgundy</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>291.17</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-14.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6306</Row_ID>
+    <Order_ID>CA-2016-163328</Order_ID>
+    <Order_Date>11/04/2016</Order_Date>
+    <Ship_Date>11/06/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TP-21565</Customer_ID>
+    <Customer_Name>Tracy Poddar</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Eugene</City>
+    <State>Oregon</State>
+    <Postal_Code>97405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-SU-10002301</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Serrated Blade or Curved Handle Hand Letter Openers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>17.58</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-4.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6307</Row_ID>
+    <Order_ID>CA-2016-163328</Order_ID>
+    <Order_Date>11/04/2016</Order_Date>
+    <Ship_Date>11/06/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TP-21565</Customer_ID>
+    <Customer_Name>Tracy Poddar</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Eugene</City>
+    <State>Oregon</State>
+    <Postal_Code>97405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10003298</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Office Star - Contemporary Task Swivel chair with Loop Arms. Charcoal</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>104.78</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-14.41</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6308</Row_ID>
+    <Order_ID>CA-2016-163328</Order_ID>
+    <Order_Date>11/04/2016</Order_Date>
+    <Ship_Date>11/06/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TP-21565</Customer_ID>
+    <Customer_Name>Tracy Poddar</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Eugene</City>
+    <State>Oregon</State>
+    <Postal_Code>97405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004353</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Southworth 25% Cotton Premium Laser Paper and Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>47.95</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>16.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6309</Row_ID>
+    <Order_ID>CA-2016-163328</Order_ID>
+    <Order_Date>11/04/2016</Order_Date>
+    <Ship_Date>11/06/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TP-21565</Customer_ID>
+    <Customer_Name>Tracy Poddar</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Eugene</City>
+    <State>Oregon</State>
+    <Postal_Code>97405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000229</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Enterprise Series Seating High-Back Swivel/Tilt Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>650.35</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-97.55</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6310</Row_ID>
+    <Order_ID>CA-2016-163328</Order_ID>
+    <Order_Date>11/04/2016</Order_Date>
+    <Ship_Date>11/06/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TP-21565</Customer_ID>
+    <Customer_Name>Tracy Poddar</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Eugene</City>
+    <State>Oregon</State>
+    <Postal_Code>97405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10003930</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Dot Matrix Printer Tape Reel Labels. White. 5000/Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>629.18</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>228.08</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6311</Row_ID>
+    <Order_ID>CA-2016-163328</Order_ID>
+    <Order_Date>11/04/2016</Order_Date>
+    <Ship_Date>11/06/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TP-21565</Customer_ID>
+    <Customer_Name>Tracy Poddar</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Eugene</City>
+    <State>Oregon</State>
+    <Postal_Code>97405</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000176</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1887</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>15.18</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>5.31</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6362</Row_ID>
+    <Order_ID>US-2014-107993</Order_ID>
+    <Order_Date>25/11/2014</Order_Date>
+    <Ship_Date>30/11/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>SE-20110</Customer_ID>
+    <Customer_Name>Sanjit Engle</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003179</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Dixon Ticonderoga Core-Lock Colored Pencils</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>51.02</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>8.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6644</Row_ID>
+    <Order_ID>US-2015-156496</Order_ID>
+    <Order_Date>08/10/2015</Order_Date>
+    <Ship_Date>08/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>WB-21850</Customer_ID>
+    <Customer_Name>William Brown</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Redmond</City>
+    <State>Oregon</State>
+    <Postal_Code>97756</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10000576</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>AT&amp;T 1080 Corded phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>438.37</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>38.36</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6645</Row_ID>
+    <Order_ID>US-2015-156496</Order_ID>
+    <Order_Date>08/10/2015</Order_Date>
+    <Ship_Date>08/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>WB-21850</Customer_ID>
+    <Customer_Name>William Brown</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Redmond</City>
+    <State>Oregon</State>
+    <Postal_Code>97756</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10004188</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>OtterBox Commuter Series Case - Samsung Galaxy S4</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>139.94</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-31.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6646</Row_ID>
+    <Order_ID>US-2015-156496</Order_ID>
+    <Order_Date>08/10/2015</Order_Date>
+    <Ship_Date>08/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>WB-21850</Customer_ID>
+    <Customer_Name>William Brown</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Redmond</City>
+    <State>Oregon</State>
+    <Postal_Code>97756</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001469</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Fellowes 8 Outlet Superior Workstation Surge Protector</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>133.47</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>15.02</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6647</Row_ID>
+    <Order_ID>US-2016-127334</Order_ID>
+    <Order_Date>15/12/2016</Order_Date>
+    <Ship_Date>21/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MP-18175</Customer_ID>
+    <Customer_Name>Mike Pelletier</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-TA-10003473</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Bretford Rectangular Conference Table Tops</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>564.2</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.5</Discount>
+    <Profit>-304.67</Profit>
+    </Record>
+  <Record>
+    <Row_ID>6648</Row_ID>
+    <Order_ID>US-2016-127334</Order_ID>
+    <Order_Date>15/12/2016</Order_Date>
+    <Ship_Date>21/12/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MP-18175</Customer_ID>
+    <Customer_Name>Mike Pelletier</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AP-10001205</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 5 Outlet SurgeMaster Power Centers</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>87.17</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>8.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7063</Row_ID>
+    <Order_ID>CA-2016-157742</Order_ID>
+    <Order_Date>29/12/2016</Order_Date>
+    <Ship_Date>31/12/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>KL-16645</Customer_ID>
+    <Customer_Name>Ken Lonsdale</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-EN-10002592</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Peel &amp; Seel Recycled Catalog Envelopes. Brown</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>27.79</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>10.42</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7064</Row_ID>
+    <Order_ID>CA-2017-127712</Order_ID>
+    <Order_Date>31/08/2017</Order_Date>
+    <Ship_Date>31/08/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MG-17890</Customer_ID>
+    <Customer_Name>Michael Granlund</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-SU-10002522</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Supplies</Sub-Category>
+    <Product_Name>Acme Kleen Earth Office Shears</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>6.21</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>0.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7318</Row_ID>
+    <Order_ID>CA-2017-158120</Order_ID>
+    <Order_Date>17/11/2017</Order_Date>
+    <Ship_Date>21/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16330</Customer_ID>
+    <Customer_Name>Katharine Harms</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Hillsboro</City>
+    <State>Oregon</State>
+    <Postal_Code>97123</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003205</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Wirebound Message Forms. Four 2 3/4 x 5 Forms per Page. Pink Paper</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.61</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>6.62</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7319</Row_ID>
+    <Order_ID>CA-2017-158120</Order_ID>
+    <Order_Date>17/11/2017</Order_Date>
+    <Ship_Date>21/11/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16330</Customer_ID>
+    <Customer_Name>Katharine Harms</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Hillsboro</City>
+    <State>Oregon</State>
+    <Postal_Code>97123</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002813</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Reinforcements for Hole-Punch Pages</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>4.16</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-3.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7412</Row_ID>
+    <Order_ID>CA-2017-121125</Order_ID>
+    <Order_Date>30/05/2017</Order_Date>
+    <Ship_Date>30/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MG-17890</Customer_ID>
+    <Customer_Name>Michael Granlund</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Tigard</City>
+    <State>Oregon</State>
+    <Postal_Code>97224</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001619</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>LG G3</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>156.79</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>17.64</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7413</Row_ID>
+    <Order_ID>CA-2017-121125</Order_ID>
+    <Order_Date>30/05/2017</Order_Date>
+    <Ship_Date>30/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MG-17890</Customer_ID>
+    <Customer_Name>Michael Granlund</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Tigard</City>
+    <State>Oregon</State>
+    <Postal_Code>97224</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002323</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>SanDisk Ultra 32 GB MicroSDHC Class 10 Memory Card</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>35.36</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-3.09</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7414</Row_ID>
+    <Order_ID>CA-2017-121125</Order_ID>
+    <Order_Date>30/05/2017</Order_Date>
+    <Ship_Date>30/05/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MG-17890</Customer_ID>
+    <Customer_Name>Michael Granlund</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Tigard</City>
+    <State>Oregon</State>
+    <Postal_Code>97224</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000820</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Tensor Brushed Steel Torchiere Floor Lamp</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>13.59</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-0.34</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7525</Row_ID>
+    <Order_ID>CA-2014-125731</Order_ID>
+    <Order_Date>09/10/2014</Order_Date>
+    <Ship_Date>09/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CL-12565</Customer_ID>
+    <Customer_Name>Clay Ludtke</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Gresham</City>
+    <State>Oregon</State>
+    <Postal_Code>97030</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-EN-10003072</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Envelopes</Sub-Category>
+    <Product_Name>Peel &amp; Seel Envelopes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>21.73</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>7.6</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7526</Row_ID>
+    <Order_ID>CA-2014-125731</Order_ID>
+    <Order_Date>09/10/2014</Order_Date>
+    <Ship_Date>09/10/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>CL-12565</Customer_ID>
+    <Customer_Name>Clay Ludtke</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Gresham</City>
+    <State>Oregon</State>
+    <Postal_Code>97030</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10003973</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>GuestStacker Chair with Chrome Finish Legs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1487.04</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>148.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7598</Row_ID>
+    <Order_ID>CA-2014-131947</Order_ID>
+    <Order_Date>17/09/2014</Order_Date>
+    <Ship_Date>22/09/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JA-15970</Customer_ID>
+    <Customer_Name>Joseph Airdo</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001473</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Newell 313</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>5.25</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>0.46</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7599</Row_ID>
+    <Order_ID>CA-2014-131947</Order_ID>
+    <Order_Date>17/09/2014</Order_Date>
+    <Ship_Date>22/09/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JA-15970</Customer_ID>
+    <Customer_Name>Joseph Airdo</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000411</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Boston 16701 Slimline Battery Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>38.26</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>4.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7600</Row_ID>
+    <Order_ID>CA-2014-131947</Order_ID>
+    <Order_Date>17/09/2014</Order_Date>
+    <Ship_Date>22/09/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JA-15970</Customer_ID>
+    <Customer_Name>Joseph Airdo</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000246</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Riverleaf Stik-Withit Designer Note Cubes</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>40.24</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>13.08</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7601</Row_ID>
+    <Order_ID>CA-2014-131947</Order_ID>
+    <Order_Date>17/09/2014</Order_Date>
+    <Ship_Date>22/09/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JA-15970</Customer_ID>
+    <Customer_Name>Joseph Airdo</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-MA-10004086</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Machines</Sub-Category>
+    <Product_Name>Plantronics Single Ear Headset</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.93</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-21.95</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7602</Row_ID>
+    <Order_ID>CA-2014-131947</Order_ID>
+    <Order_Date>17/09/2014</Order_Date>
+    <Ship_Date>22/09/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JA-15970</Customer_ID>
+    <Customer_Name>Joseph Airdo</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003039</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1960</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>148.7</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>46.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7603</Row_ID>
+    <Order_ID>CA-2014-131947</Order_ID>
+    <Order_Date>17/09/2014</Order_Date>
+    <Ship_Date>22/09/2014</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>JA-15970</Customer_ID>
+    <Customer_Name>Joseph Airdo</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10004633</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc. 3/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>55.92</Sales>
+    <Quantity>10</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>16.78</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7763</Row_ID>
+    <Order_ID>CA-2017-156391</Order_ID>
+    <Order_Date>26/09/2017</Order_Date>
+    <Ship_Date>28/09/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>SL-20155</Customer_ID>
+    <Customer_Name>Sara Luxemburg</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10003251</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Prang Drawing Pencil Set</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>2.22</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>0.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7768</Row_ID>
+    <Order_ID>CA-2015-169299</Order_ID>
+    <Order_Date>24/08/2015</Order_Date>
+    <Ship_Date>26/08/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>DO-13435</Customer_ID>
+    <Customer_Name>Denny Ordway</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002053</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Premium Writing Pencils. Soft. #2 by Central Association for the Blind</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>7.15</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>0.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7876</Row_ID>
+    <Order_ID>CA-2017-168403</Order_ID>
+    <Order_Date>09/09/2017</Order_Date>
+    <Ship_Date>15/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12835</Customer_ID>
+    <Customer_Name>Damala Kotsonis</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002036</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1930</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>31.1</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>11.28</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7877</Row_ID>
+    <Order_ID>CA-2017-168403</Order_ID>
+    <Order_Date>09/09/2017</Order_Date>
+    <Ship_Date>15/09/2017</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12835</Customer_ID>
+    <Customer_Name>Damala Kotsonis</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AP-10003278</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Belkin 7-Outlet SurgeMaster Home Series</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.18</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>0.84</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7932</Row_ID>
+    <Order_ID>US-2016-168095</Order_ID>
+    <Order_Date>15/07/2016</Order_Date>
+    <Ship_Date>20/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MC-17425</Customer_ID>
+    <Customer_Name>Mark Cousins</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-CH-10004886</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Bevis Steel Folding Chairs</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>230.28</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>23.03</Profit>
+    </Record>
+  <Record>
+    <Row_ID>7933</Row_ID>
+    <Order_ID>US-2016-168095</Order_ID>
+    <Order_Date>15/07/2016</Order_Date>
+    <Ship_Date>20/07/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>MC-17425</Customer_ID>
+    <Customer_Name>Mark Cousins</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10003641</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1909</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>105.52</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>34.29</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8081</Row_ID>
+    <Order_ID>CA-2015-150714</Order_ID>
+    <Order_Date>26/10/2015</Order_Date>
+    <Ship_Date>26/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16690</Customer_ID>
+    <Customer_Name>Kristen Hastings</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-LA-10001474</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Labels</Sub-Category>
+    <Product_Name>Avery 477</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>146.54</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>47.63</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8082</Row_ID>
+    <Order_ID>CA-2015-150714</Order_ID>
+    <Order_Date>26/10/2015</Order_Date>
+    <Ship_Date>26/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16690</Customer_ID>
+    <Customer_Name>Kristen Hastings</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001497</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1914</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>131.9</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>47.82</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8083</Row_ID>
+    <Order_ID>CA-2015-150714</Order_ID>
+    <Order_Date>26/10/2015</Order_Date>
+    <Ship_Date>26/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16690</Customer_ID>
+    <Customer_Name>Kristen Hastings</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AP-10003287</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Tripp Lite TLP810NET Broadband Surge for Modem/Fax</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>203.88</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>20.39</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8084</Row_ID>
+    <Order_ID>CA-2015-150714</Order_ID>
+    <Order_Date>26/10/2015</Order_Date>
+    <Ship_Date>26/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16690</Customer_ID>
+    <Customer_Name>Kristen Hastings</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002982</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Self-Adhesive Photo Pockets for Polaroid Photos</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>14.3</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-10.49</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8085</Row_ID>
+    <Order_ID>CA-2015-150714</Order_ID>
+    <Order_Date>26/10/2015</Order_Date>
+    <Ship_Date>26/10/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>KH-16690</Customer_ID>
+    <Customer_Name>Kristen Hastings</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10001809</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Fellowes Officeware Wire Shelving</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>718.64</Sales>
+    <Quantity>10</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-161.69</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8180</Row_ID>
+    <Order_ID>CA-2015-112767</Order_ID>
+    <Order_Date>08/02/2015</Order_Date>
+    <Ship_Date>08/06/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>DK-12985</Customer_ID>
+    <Customer_Name>Darren Koutras</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-TA-10003469</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Tables</Sub-Category>
+    <Product_Name>Balt Split Level Computer Training Table</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>277.5</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.5</Discount>
+    <Profit>-188.7</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8743</Row_ID>
+    <Order_ID>US-2015-144771</Order_ID>
+    <Order_Date>10/02/2015</Order_Date>
+    <Ship_Date>10/04/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CK-12205</Customer_ID>
+    <Customer_Name>Chloris Kastensmidt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hillsboro</City>
+    <State>Oregon</State>
+    <Postal_Code>97123</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000629</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>9-3/4 Diameter Round Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>11.03</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>3.03</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8744</Row_ID>
+    <Order_ID>US-2015-144771</Order_ID>
+    <Order_Date>10/02/2015</Order_Date>
+    <Ship_Date>10/04/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>CK-12205</Customer_ID>
+    <Customer_Name>Chloris Kastensmidt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Hillsboro</City>
+    <State>Oregon</State>
+    <Postal_Code>97123</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-AC-10002323</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Accessories</Sub-Category>
+    <Product_Name>SanDisk Ultra 32 GB MicroSDHC Class 10 Memory Card</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>53.04</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>-4.64</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8780</Row_ID>
+    <Order_ID>CA-2015-165813</Order_ID>
+    <Order_Date>20/03/2015</Order_Date>
+    <Ship_Date>22/03/2015</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>BM-11785</Customer_ID>
+    <Customer_Name>Bryan Mills</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Salem</City>
+    <State>Oregon</State>
+    <Postal_Code>97301</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-ST-10004258</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Storage</Sub-Category>
+    <Product_Name>Portable Personal File Box</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>29.3</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>2.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8942</Row_ID>
+    <Order_ID>CA-2016-159023</Order_ID>
+    <Order_Date>11/03/2016</Order_Date>
+    <Ship_Date>11/05/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>NW-18400</Customer_ID>
+    <Customer_Name>Natalie Webber</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002813</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Reinforcements for Hole-Punch Pages</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>4.16</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-3.47</Profit>
+    </Record>
+  <Record>
+    <Row_ID>8943</Row_ID>
+    <Order_ID>CA-2016-159023</Order_ID>
+    <Order_Date>11/03/2016</Order_Date>
+    <Ship_Date>11/05/2016</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>NW-18400</Customer_ID>
+    <Customer_Name>Natalie Webber</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-MA-10003337</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Machines</Sub-Category>
+    <Product_Name>Okidata B401 Printer</Product_Name>
+    <Returned>Yes</Returned>
+    <Sales>179.99</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-251.99</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9129</Row_ID>
+    <Order_ID>US-2017-147655</Order_ID>
+    <Order_Date>09/04/2017</Order_Date>
+    <Ship_Date>09/05/2017</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>AS-10045</Customer_ID>
+    <Customer_Name>Aaron Smayling</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Redmond</City>
+    <State>Oregon</State>
+    <Postal_Code>97756</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-BI-10002931</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Avery Trapezoid Extra Heavy Duty 4" Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>88.07</Sales>
+    <Quantity>7</Quantity>
+    <Discount>0.7</Discount>
+    <Profit>-58.72</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9332</Row_ID>
+    <Order_ID>CA-2016-108056</Order_ID>
+    <Order_Date>29/09/2016</Order_Date>
+    <Ship_Date>29/09/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>ES-14080</Customer_ID>
+    <Customer_Name>Erin Smith</Customer_Name>
+    <Segment>Corporate</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001817</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Wilson Electronics DB Pro Signal Booster</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>859.2</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>75.18</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9489</Row_ID>
+    <Order_ID>CA-2015-156566</Order_ID>
+    <Order_Date>10/01/2015</Order_Date>
+    <Ship_Date>10/04/2015</Ship_Date>
+    <Ship_Mode>First Class</Ship_Mode>
+    <Customer_ID>EM-13960</Customer_ID>
+    <Customer_Name>Eric Murdock</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>TEC-PH-10001817</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Phones</Sub-Category>
+    <Product_Name>Wilson Electronics DB Pro Signal Booster</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>572.8</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>50.12</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9600</Row_ID>
+    <Order_ID>CA-2015-116841</Order_ID>
+    <Order_Date>14/04/2015</Order_Date>
+    <Ship_Date>18/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TP-21130</Customer_ID>
+    <Customer_Name>Theone Pippenger</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Springfield</City>
+    <State>Oregon</State>
+    <Postal_Code>97477</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AP-10002403</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Appliances</Sub-Category>
+    <Product_Name>Acco Smartsocket Color-Coded Six-Outlet AC Adapter Model Surge Protectors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>35.21</Sales>
+    <Quantity>1</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>2.64</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9810</Row_ID>
+    <Order_ID>US-2014-139640</Order_ID>
+    <Order_Date>11/07/2014</Order_Date>
+    <Ship_Date>11/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TB-21595</Customer_ID>
+    <Customer_Name>Troy Blackwell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-PA-10000304</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 1995</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>25.92</Sales>
+    <Quantity>5</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>9.07</Profit>
+    </Record>
+  <Record>
+    <Row_ID>9811</Row_ID>
+    <Order_ID>US-2014-139640</Order_ID>
+    <Order_Date>11/07/2014</Order_Date>
+    <Ship_Date>11/11/2014</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TB-21595</Customer_ID>
+    <Customer_Name>Troy Blackwell</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Portland</City>
+    <State>Oregon</State>
+    <Postal_Code>97206</Postal_Code>
+    <Region>West</Region>
+    <Retail_Sales_People>Anna Andreadi</Retail_Sales_People>
+    <Product_ID>OFF-AR-10002240</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Panasonic KP-150 Electric Pencil Sharpener</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>120.77</Sales>
+    <Quantity>4</Quantity>
+    <Discount>0.2</Discount>
+    <Profit>9.06</Profit>
+    </Record>
+  </SalesData>

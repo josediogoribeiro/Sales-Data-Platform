@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SalesData><Record>
+    <Row_ID>1021</Row_ID>
+    <Order_ID>CA-2015-124450</Order_ID>
+    <Order_Date>27/04/2015</Order_Date>
+    <Ship_Date>27/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GT-14710</Customer_ID>
+    <Customer_Name>Greg Tran</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10001166</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>Staples in misc. colors</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>22.74</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>8.87</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1022</Row_ID>
+    <Order_ID>CA-2015-124450</Order_ID>
+    <Order_Date>27/04/2015</Order_Date>
+    <Ship_Date>27/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GT-14710</Customer_ID>
+    <Customer_Name>Greg Tran</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-CH-10000309</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Chairs</Sub-Category>
+    <Product_Name>Global Comet Stacking Arm Chair</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1267.53</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>316.88</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1023</Row_ID>
+    <Order_ID>CA-2015-124450</Order_ID>
+    <Order_Date>27/04/2015</Order_Date>
+    <Ship_Date>27/04/2015</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>GT-14710</Customer_ID>
+    <Customer_Name>Greg Tran</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>TEC-MA-10004212</Product_ID>
+    <Category>Technology</Category>
+    <Sub-Category>Machines</Sub-Category>
+    <Product_Name>Cisco SPA525G2 5-Line IP Phone</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>1379.92</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>648.56</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1639</Row_ID>
+    <Order_ID>CA-2016-157266</Order_ID>
+    <Order_Date>26/05/2016</Order_Date>
+    <Ship_Date>26/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21280</Customer_ID>
+    <Customer_Name>Toby Braunhardt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10002689</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Weyerhaeuser First Choice Laser/Copy Paper (20Lb. and 88 Bright)</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>19.44</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>9.33</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1640</Row_ID>
+    <Order_ID>CA-2016-157266</Order_ID>
+    <Order_Date>26/05/2016</Order_Date>
+    <Ship_Date>26/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21280</Customer_ID>
+    <Customer_Name>Toby Braunhardt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-BI-10004728</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Binders</Sub-Category>
+    <Product_Name>Wilson Jones Turn Tabs Binder Tool for Ring Binders</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>9.64</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>4.43</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1641</Row_ID>
+    <Order_ID>CA-2016-157266</Order_ID>
+    <Order_Date>26/05/2016</Order_Date>
+    <Ship_Date>26/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21280</Customer_ID>
+    <Customer_Name>Toby Braunhardt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10004675</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Telephone Message Books with Fax/Mobile Section. 5 1/2" x 3 3/16"</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>12.7</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>5.84</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1642</Row_ID>
+    <Order_ID>CA-2016-157266</Order_ID>
+    <Order_Date>26/05/2016</Order_Date>
+    <Ship_Date>26/05/2016</Ship_Date>
+    <Ship_Mode>Standard Class</Ship_Mode>
+    <Customer_ID>TB-21280</Customer_ID>
+    <Customer_Name>Toby Braunhardt</Customer_Name>
+    <Segment>Consumer</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10000629</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>9-3/4 Diameter Round Wall Clock</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>41.37</Sales>
+    <Quantity>3</Quantity>
+    <Discount>0</Discount>
+    <Profit>17.38</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1846</Row_ID>
+    <Order_ID>US-2017-158512</Order_ID>
+    <Order_Date>01/12/2017</Order_Date>
+    <Ship_Date>01/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DA-13450</Customer_ID>
+    <Customer_Name>Dianna Arnett</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-PA-10001804</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Paper</Sub-Category>
+    <Product_Name>Xerox 195</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>40.08</Sales>
+    <Quantity>6</Quantity>
+    <Discount>0</Discount>
+    <Profit>19.24</Profit>
+    </Record>
+  <Record>
+    <Row_ID>1847</Row_ID>
+    <Order_ID>US-2017-158512</Order_ID>
+    <Order_Date>01/12/2017</Order_Date>
+    <Ship_Date>01/12/2017</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>DA-13450</Customer_ID>
+    <Customer_Name>Dianna Arnett</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>FUR-FU-10004973</Product_ID>
+    <Category>Furniture</Category>
+    <Sub-Category>Furnishings</Sub-Category>
+    <Product_Name>Flat Face Poster Frame</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>37.68</Sales>
+    <Quantity>2</Quantity>
+    <Discount>0</Discount>
+    <Profit>15.83</Profit>
+    </Record>
+  <Record>
+    <Row_ID>4597</Row_ID>
+    <Order_ID>CA-2016-140564</Order_ID>
+    <Order_Date>12/05/2016</Order_Date>
+    <Ship_Date>12/10/2016</Ship_Date>
+    <Ship_Mode>Second Class</Ship_Mode>
+    <Customer_ID>TC-21475</Customer_ID>
+    <Customer_Name>Tony Chapman</Customer_Name>
+    <Segment>Home Office</Segment>
+    <Country>United States</Country>
+    <City>Washington</City>
+    <State>District of Columbia</State>
+    <Postal_Code>20016</Postal_Code>
+    <Region>East</Region>
+    <Retail_Sales_People>Chuck Magee</Retail_Sales_People>
+    <Product_ID>OFF-AR-10000034</Product_ID>
+    <Category>Office Supplies</Category>
+    <Sub-Category>Art</Sub-Category>
+    <Product_Name>BIC Brite Liner Grip Highlighters. Assorted. 5/Pack</Product_Name>
+    <Returned>Not</Returned>
+    <Sales>33.92</Sales>
+    <Quantity>8</Quantity>
+    <Discount>0</Discount>
+    <Profit>13.23</Profit>
+    </Record>
+  </SalesData>
